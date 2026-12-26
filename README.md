@@ -18,7 +18,7 @@ There are no tasks and no enemies. You walk, run, open doors, sit down, pick thi
 
 ## Install
 
-1. Open the [release](https://github.com/RezAIT00/backyard/releases/tag/v1.0.0) and download **all** `Backyard-Windows` ZIP files (about 12.7 GB together). GitHub does not take files over 2 GB, so the game is cut into seven.
+1. Open the [release](https://github.com/RezAIT00/backyard/releases/tag/v1.0.0) and download **all** `Backyard-Windows` ZIP files (about 12.8 GB together). GitHub does not take files over 2 GB, so the game is cut into seven.
 2. Make a folder, for example `C:\Games\Backyard`.
 3. Extract every ZIP into that **same folder**.
 4. Double-click `Backyard.exe`.
