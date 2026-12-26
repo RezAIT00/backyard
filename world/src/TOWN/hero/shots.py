@@ -1,0 +1,10 @@
+"""cams.json -> shots.json for hero.sh:  python shots.py; cd unreal/tools; ./hero.sh STORE ../../world/src/TOWN/hero/shots.json"""
+import json, sys, numpy as np; R="C:/Backyard/"
+sys.path[:0]=[R+"world",R+"world/src/TOWN"]; import plan, block
+e=block.edge; g=plan.surface if hasattr(plan,"surface") else plan.z
+def c(x,s,o,h,tx,ts,to,th,fov=70):
+    p=e(x,s,o); q=e(tx,ts,to); return dict(pos=[float(p[0]),float(p[1]),float(g(*p))+h],to=[float(q[0]),float(q[1]),float(g(*q))+th],fov=fov,ev=-2.4)
+C=dict(across=c(118.5,"N",7.2,1.65,118.5,"S",8.7,3.3,74), left=c(131.5,"S",6.7,1.65,115,"S",8.7,2.4,74), right=c(107.3,"S",7.2,1.65,121,"S",8.5,2.8,74), wall1m=c(124.9,"S",7.62,1.6,125.1,"S",8.7,1.5,64), up=c(119.5,"S",6.9,1.6,117.2,"S",8.7,6.6,72), door=c(117.3,"S",6.2,1.62,118.0,"S",9.4,1.35,66), dime=c(128,"N",6.0,1.65,131.5,"S",8.7,3.4,64), cob=c(107,"N",3.5,1.65,108.2,"S",8.7,2.3,64), near=c(115.6,"S",7.7,1.65,113.6,"S",8.7,1.35,66), winup=c(121.2,"S",2.5,1.7,121.2,"S",8.7,6.1,26), gable=c(96.5,"S",6.5,1.65,113,"S",12,4.6,60), bike=c(113.6,"S",6.1,1.55,112.35,"S",8.4,.55,62), trolley=c(120.9,"S",6.3,1.5,121.9,"S",8.4,.55,62), shoes=c(105.2,"S",7.6,1.5,106.3,"S",9.05,.75,58), goods=c(134.6,"S",7.4,1.5,135.6,"S",9.1,.85,64), roofp=c(119.3,"S",6.4,1.5,117.4,"S",8.9,3.1,74), base=c(117.6,"S",8.9,1.2,117.0,"S",9.6,.12,50), foot=c(119.2,"S",7.9,1.1,119.45,"S",8.62,.05,50), awn=c(120.7,"S",7.6,1.55,121.2,"S",8.35,2.9,60), rack=c(116.2,"S",7.75,1.5,114.95,"S",5.95,.80,60), box=c(106.5,"S",7.9,1.5,105.4,"S",5.95,.80,64), knob=c(117.95,"S",9.15,1.45,117.55,"S",10.0,1.15,60), porch=c(118.4,"S",6.35,1.6,117.6,"S",9.0,.55,74), oblique=c(131,"N",6.4,1.65,117,"S",8.7,3.2,70))
+json.dump(C,open("cams.json","w"),indent=1); S=[]
+for n,k in C.items(): p,t=np.array(k["pos"]),np.array(k["to"]); d=(t-p)/np.linalg.norm(t-p); S.append(dict(name=n,pos=[round(float(v),4) for v in p],fwd=[round(float(v),5) for v in d],up=[0,0,1],hfov=k["fov"],ev=-2.4))
+json.dump(dict(out=R+"checks/TOWN/hero",settle=240,measure=20,shots=[dict(S[0],name="_warm")]+S),open("shots.json","w"),indent=1); print([s["name"] for s in S])

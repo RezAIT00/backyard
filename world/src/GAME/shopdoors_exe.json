@@ -1,0 +1,199 @@
+{
+"out": "C:/Backyard/checks/GAME/shopdoors/exe",
+"cues": [
+{
+"t": 1.4,
+"key": "Down",
+"say": "Down"
+},
+{
+"t": 1.7,
+"key": "Enter"
+},
+{
+"t": 4.2,
+"say": "stood up"
+},
+{
+"t": 4.6,
+"place": [
+99.8,
+-276.2,
+-5.28,
+90
+]
+},
+{
+"t": 4.9,
+"look": [
+90,
+-4
+]
+},
+{
+"t": 7.4,
+"shot": "bookshop_a.png",
+"say": "bookshop before"
+},
+{
+"t": 7.5,
+"key": "W",
+"hold": 1.2
+},
+{
+"t": 8.9,
+"shot": "bookshop_b.png",
+"say": "bookshop at the door"
+},
+{
+"t": 9.0,
+"key": "E"
+},
+{
+"t": 9.5,
+"shot": "bookshop_c.png",
+"say": "bookshop tried"
+},
+{
+"t": 9.55,
+"key": "LeftShift",
+"hold": 5
+},
+{
+"t": 9.6,
+"key": "W",
+"hold": 5
+},
+{
+"t": 12.1,
+"key": "E"
+},
+{
+"t": 14.7,
+"shot": "bookshop_z.png",
+"say": "bookshop pushed 5 s"
+},
+{
+"t": 15.1,
+"place": [
+195.8,
+-265.5,
+-5.36,
+90
+]
+},
+{
+"t": 15.4,
+"look": [
+90,
+-4
+]
+},
+{
+"t": 17.9,
+"shot": "cafe_a.png",
+"say": "cafe before"
+},
+{
+"t": 18.0,
+"key": "W",
+"hold": 1.2
+},
+{
+"t": 19.4,
+"shot": "cafe_b.png",
+"say": "cafe at the door"
+},
+{
+"t": 19.5,
+"key": "E"
+},
+{
+"t": 20.0,
+"shot": "cafe_c.png",
+"say": "cafe tried"
+},
+{
+"t": 20.05,
+"key": "LeftShift",
+"hold": 5
+},
+{
+"t": 20.1,
+"key": "W",
+"hold": 5
+},
+{
+"t": 22.6,
+"key": "E"
+},
+{
+"t": 25.2,
+"shot": "cafe_z.png",
+"say": "cafe pushed 5 s"
+},
+{
+"t": 25.6,
+"place": [
+176.2,
+-284.3,
+-5.24,
+-90
+]
+},
+{
+"t": 25.9,
+"look": [
+-90,
+-4
+]
+},
+{
+"t": 28.4,
+"shot": "hardware_a.png",
+"say": "hardware before"
+},
+{
+"t": 28.5,
+"key": "W",
+"hold": 1.2
+},
+{
+"t": 29.9,
+"shot": "hardware_b.png",
+"say": "hardware at the door"
+},
+{
+"t": 30.0,
+"key": "E"
+},
+{
+"t": 30.5,
+"shot": "hardware_c.png",
+"say": "hardware tried"
+},
+{
+"t": 30.55,
+"key": "LeftShift",
+"hold": 5
+},
+{
+"t": 30.6,
+"key": "W",
+"hold": 5
+},
+{
+"t": 33.1,
+"key": "E"
+},
+{
+"t": 35.7,
+"shot": "hardware_z.png",
+"say": "hardware pushed 5 s"
+},
+{
+"t": 36.2,
+"say": "end"
+}
+]
+}

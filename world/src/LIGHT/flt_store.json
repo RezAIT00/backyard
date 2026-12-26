@@ -1,0 +1,212 @@
+{
+"out": "C:/Backyard/checks/LIGHT/flt_store",
+"settle": 90,
+"measure": 30,
+"profile": false,
+"shots": [
+{
+"pos": [
+111.0,
+-291.75,
+-3.563
+],
+"fwd": [
+0.4738,
+-0.1597,
+0.866
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"name": "w0",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1"
+],
+"settle": 400,
+"measure": 30,
+"ev": -2.4
+},
+{
+"pos": [
+111.0,
+-291.75,
+-3.563
+],
+"fwd": [
+0.4738,
+-0.1597,
+0.866
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"name": "p11_base",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1"
+],
+"settle": 150,
+"measure": 30,
+"ev": -2.4
+},
+{
+"pos": [
+113.5,
+-287.8,
+-3.55
+],
+"fwd": [
+0.0,
+-0.9994687601077145,
+-0.032591372612208395
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"name": "front_base",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1"
+],
+"settle": 90,
+"measure": 30
+},
+{
+"pos": [
+111.0,
+-291.75,
+-3.563
+],
+"fwd": [
+0.4738,
+-0.1597,
+0.866
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"name": "p11_rtn",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1",
+"r.RayTracing.Nanite.Mode 1"
+],
+"settle": 150,
+"measure": 30,
+"ev": -2.4
+},
+{
+"pos": [
+113.5,
+-287.8,
+-3.55
+],
+"fwd": [
+0.0,
+-0.9994687601077145,
+-0.032591372612208395
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"name": "front_rtn",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1",
+"r.RayTracing.Nanite.Mode 1"
+],
+"settle": 90,
+"measure": 30
+},
+{
+"pos": [
+111.0,
+-291.75,
+-3.563
+],
+"fwd": [
+0.4738,
+-0.1597,
+0.866
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"name": "p11_pool",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1",
+"r.Nanite.Streaming.StreamingPoolSize 2048"
+],
+"settle": 150,
+"measure": 30,
+"ev": -2.4
+},
+{
+"pos": [
+113.5,
+-287.8,
+-3.55
+],
+"fwd": [
+0.0,
+-0.9994687601077145,
+-0.032591372612208395
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"name": "front_pool",
+"cmds": [
+"r.RayTracing.Nanite.Mode 0",
+"r.Nanite.Streaming.StreamingPoolSize 512",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.ScreenTraces 1",
+"r.Nanite.Streaming.StreamingPoolSize 2048"
+],
+"settle": 90,
+"measure": 30
+}
+]
+}

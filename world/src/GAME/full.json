@@ -1,0 +1,50 @@
+{
+"out": "C:/Backyard/checks/GAME/full",
+"cues": [
+{
+"t": 1,
+"shot": "1_full.png",
+"say": "page"
+},
+{
+"t": 1.5,
+"key": "Down",
+"say": "Down"
+},
+{
+"t": 1.9,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 2.2,
+"key": "Escape",
+"say": "Escape does nothing"
+},
+{
+"t": 2.8,
+"key": "Enter",
+"say": "try again, still full"
+},
+{
+"t": 3.8,
+"shot": "2_still.png",
+"say": "still"
+},
+{
+"t": 4.2,
+"key": "Enter",
+"say": "try again, room now"
+},
+{
+"t": 6,
+"shot": "3_loading.png",
+"say": "loading"
+},
+{
+"t": 70,
+"shot": "4_menu.png",
+"say": "menu"
+}
+]
+}

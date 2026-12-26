@@ -1,0 +1,52 @@
+{
+"out": "C:/Backyard/checks/GAME/long",
+"cues": [
+{
+"t": 1.0,
+"shot": "05_here.png",
+"say": "05_here"
+},
+{
+"t": 1.6,
+"key": "W",
+"say": "W",
+"hold": 1.2
+},
+{
+"t": 3.2,
+"key": "Escape",
+"say": "Escape"
+},
+{
+"t": 4.0,
+"key": "Down",
+"say": "Down"
+},
+{
+"t": 4.4,
+"key": "Enter",
+"say": "Enter"
+},
+{
+"t": 5.2,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 5.6,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 6.0,
+"shot": "05_go.png",
+"say": "05_go"
+},
+{
+"t": 6.6,
+"key": "Enter",
+"say": "Enter"
+}
+],
+"after": "C:/Backyard/world/src/GAME/lng_06.json"
+}

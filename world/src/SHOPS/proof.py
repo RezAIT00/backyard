@@ -1,0 +1,22 @@
+"""proof.py OUT.json   the main views of the grocer and one camera (or two) for every fault repaired on 25 Dec, plus the gold letters and hanging signs on the square -> checks/SHOPS/ue/NAME.png"""
+import json, sys, math, numpy as np
+R = "C:/Backyard"; M = np.array(json.load(open(R + "/world/src/TOWN/shells.json"))["grocer"]["matrix_uvw_to_film"]); T = lambda p: (M @ (*p, 1.))[:3]
+def look(n, p, q, fov=60, film=False, ev=None):
+    p, q = (np.array(p, float), np.array(q, float)) if film else (T(p), T(q)); f = (q - p) / np.linalg.norm(q - p); s = dict(name=n, pos=[round(float(x), 4) for x in p], fwd=[round(float(x), 5) for x in f], up=[0, 0, 1], hfov=fov)
+    if ev is not None: s["ev"] = ev
+    return s
+A = json.load(open(R + "/world/src/SHOPS/shots_all.json"))["shots"]; keep = [s for s in A if s["name"] in ("door", "aisle", "counter", "shelf", "veg", "street", "cl1", "cl2", "cl3", "cool", "sdoor", "dooro")]
+def yp(n, u, v, w, y, p, fov): y, p = math.radians(y), math.radians(p); return look(n, (u, v, w), (u + math.sin(y) * math.cos(p), v + math.cos(y) * math.cos(p), w + math.sin(p)), fov)
+L = keep + [yp("produce", 2.25, 3.0, 1.6, -55, -18, 74), yp("bread", 3.72, 7.0, 1.55, -72, -16, 74), yp("prod2", 1.95, 5.2, 1.45, -90, -22, 70), yp("bread2", 1.95, 7.3, 1.5, 70, -20, 74)]
+L += [look("n009", (3.45, 6.6, 1.5), (4.02, 7.30, 1.45), 50), look("n009s", (5.0, -.9, 1.5), (4.02, 7.30, 1.45), 26), look("n012", (9.0, 3.2, .85), (9.72, 3.45, .16), 55), look("n013", (9.45, 2.05, 1.40), (10.10, 2.24, 1.0), 45), look("n016", (9.70, 3.90, 1.28), (10.20, 3.98, 1.0), 45),
+ look("n048", (3.45, 6.0, 1.45), (2.68, 6.55, 1.1), 60), look("n048b", (1.85, 6.3, 1.35), (2.68, 6.55, 1.0), 60), look("n054", (9.55, 8.9, 1.5), (9.95, 10.15, .7), 62), look("n055", (3.45, 4.9, 1.25), (2.68, 5.21, .5), 60), look("n055b", (3.30, 5.0, .52), (2.68, 5.21, .50), 60),
+ look("n056a", (7.25, 6.75, 1.25), (6.95, 7.55, .2), 60), look("n056b", (3.45, 3.5, .55), (2.68, 3.8, .28), 62), look("n056c", (4.9, 2.9, 2.35), (4.35, 1.95, 3.05), 50), look("n056d", (7.0, 2.6, 2.55), (7.25, 3.4, 3.05), 55), look("n085a", (1.95, 3.1, 1.6), (.95, 3.9, .9), 70), look("n085b", (1.95, 6.6, 1.6), (.95, 7.6, .9), 70), look("n085c", (3.45, 3.0, 1.55), (2.68, 3.9, .8), 70),
+ look("n086", (5.31, 4.6, 1.35), (5.85, 5.0, 1.05), 55), look("n086b", (7.25, 5.4, 1.15), (7.78, 5.6, .95), 45), look("n087", (9.5, 4.15, 1.30), (10.10, 4.40, 1.05), 45), look("n046", (7.24, 1.2, 1.6), (7.24, .1, 1.6), 70)]
+F = {f["id"]: f for f in (lambda q: q if isinstance(q, list) else q.get("fronts", q))(json.load(open(R + "/world/src/TOWN/fronts.json")))}
+for i in ("grocer", "bookshop", "dime", "sweets"):
+    f = F.get(i)
+    if not f or not f.get("glass"): print("no front", i, list(F)[:40]); continue
+    a, z = (np.array(f["glass"][0][k], float) for k in "ab"); d = (z - a)[:2] / np.linalg.norm((z - a)[:2]); n = np.array((d[1], -d[0], 0)); mid = (a + z) / 2; mid[2] = max(a[2], z[2]) - abs(z[2] - a[2]) * .30; L += [look("n066_" + i, mid + n * 1.5 + np.array((*d, 0)) * 1.1 - (0, 0, .15), mid, 62, True, -2.4)]
+    if f.get("blade") and i in ("bookshop", "dime"): w = np.array(f["blade"]["film_wall_point"], float); e = w + n * min(f["blade"]["max_out"], .92) + (0, 0, .10); L += [look("n079_" + i, e + n * .9 + np.array((*d, 0)) * .9 - (0, 0, .5), e, 50, True, -2.4)]
+L += [look("n054b", (9.7, 8.6, 1.6), (9.80, 10.2, 1.2), 70), look("n046b", (6.95, .75, 1.55), (7.30, 1.40, 1.55), 60), look("n046c", (7.75, 2.1, 1.6), (7.24, 1.38, 1.55), 60), look("ladder", (1.9, 7.9, 1.6), (1.95, 9.6, .5), 72), look("stool", (10.9, 3.9, 1.5), (11.35, 2.85, .75), 50), look("cards", (1.75, 4.6, 1.25), (1.0, 4.9, .95), 45), look("n009t", (4.3, -.95, 1.35), (4.02, 7.30, 1.45), 34), look("loaves", (3.3, 6.95, 1.6), (2.66, 7.44, 1.45), 45), look("posters", (11.2, 6.2, 1.6), (12.7, 6.75, 1.6), 62), look("wall3", (9.7, 3.3, 1.65), (12.7, 3.3, 1.75), 62), look("till3", (9.45, 2.6, 1.5), (10.35, 3.05, 1.05), 50), look("rail3", (7.05, 4.6, 1.3), (6.55, 4.6, 1.15), 50), look("n096a", (7.25, 1.75, 1.2), (6.25, 2.26, 0), 48), look("n096b", (7.25, 5.4, 1.2), (6.7, 6.16, 0), 48), look("n097", (7.35, 2.9, 1.6), (7.76, 3.42, 1.50), 45), look("flyers", (9.55, 1.8, 1.45), (10.15, 1.86, .95), 45)] + json.load(open(R + "/world/src/SHOPS/insp_cams.json"))
+json.dump(dict(out=R + "/checks/SHOPS/ue", settle=240, measure=5, shots=[dict(L[0], name="_warm")] + L), open(sys.argv[1], "w"), indent=1); print(len(L), "shots", [s["name"] for s in L])

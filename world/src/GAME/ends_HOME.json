@@ -1,0 +1,239 @@
+{
+"out": "C:/Backyard/checks/GAME/ends/HOME",
+"cues": [
+{
+"t": 1.0,
+"shot": "00_menu.png",
+"say": "menu"
+},
+{
+"t": 1.5,
+"key": "Enter"
+},
+{
+"t": 3.9,
+"shot": "00_start.png",
+"say": "start"
+},
+{
+"t": 4.3,
+"place": [
+14.5,
+-17.65,
+-0.27,
+0
+]
+},
+{
+"t": 4.4,
+"look": [
+0,
+-3
+]
+},
+{
+"t": 6.9,
+"shot": "east_pave_a.png",
+"say": "east_pave before"
+},
+{
+"t": 7.0,
+"key": "LeftShift",
+"hold": 4.5
+},
+{
+"t": 7.05,
+"key": "W",
+"hold": 4.4
+},
+{
+"t": 10.9,
+"shot": "east_pave_b.png",
+"say": "east_pave pushed"
+},
+{
+"t": 11.7,
+"place": [
+14.5,
+-23.25,
+-0.27,
+0
+]
+},
+{
+"t": 11.8,
+"look": [
+0,
+-3
+]
+},
+{
+"t": 14.3,
+"shot": "east_road_a.png",
+"say": "east_road before"
+},
+{
+"t": 14.4,
+"key": "LeftShift",
+"hold": 4.5
+},
+{
+"t": 14.45,
+"key": "W",
+"hold": 4.4
+},
+{
+"t": 18.3,
+"shot": "east_road_b.png",
+"say": "east_road pushed"
+},
+{
+"t": 19.1,
+"place": [
+14.5,
+-28.55,
+-0.25,
+0
+]
+},
+{
+"t": 19.2,
+"look": [
+0,
+-3
+]
+},
+{
+"t": 21.7,
+"shot": "east_far_a.png",
+"say": "east_far before"
+},
+{
+"t": 21.8,
+"key": "LeftShift",
+"hold": 4.5
+},
+{
+"t": 21.85,
+"key": "W",
+"hold": 4.4
+},
+{
+"t": 25.7,
+"shot": "east_far_b.png",
+"say": "east_far pushed"
+},
+{
+"t": 26.5,
+"place": [
+-14.5,
+-17.65,
+-0.27,
+180
+]
+},
+{
+"t": 26.6,
+"look": [
+180,
+-3
+]
+},
+{
+"t": 29.1,
+"shot": "west_pave_a.png",
+"say": "west_pave before"
+},
+{
+"t": 29.2,
+"key": "LeftShift",
+"hold": 4.5
+},
+{
+"t": 29.25,
+"key": "W",
+"hold": 4.4
+},
+{
+"t": 33.1,
+"shot": "west_pave_b.png",
+"say": "west_pave pushed"
+},
+{
+"t": 33.9,
+"place": [
+-14.5,
+-23.25,
+-0.27,
+180
+]
+},
+{
+"t": 34.0,
+"look": [
+180,
+-3
+]
+},
+{
+"t": 36.5,
+"shot": "west_road_a.png",
+"say": "west_road before"
+},
+{
+"t": 36.6,
+"key": "LeftShift",
+"hold": 4.5
+},
+{
+"t": 36.65,
+"key": "W",
+"hold": 4.4
+},
+{
+"t": 40.5,
+"shot": "west_road_b.png",
+"say": "west_road pushed"
+},
+{
+"t": 41.3,
+"place": [
+-14.5,
+-28.45,
+-0.25,
+180
+]
+},
+{
+"t": 41.4,
+"look": [
+180,
+-3
+]
+},
+{
+"t": 43.9,
+"shot": "west_far_a.png",
+"say": "west_far before"
+},
+{
+"t": 44.0,
+"key": "LeftShift",
+"hold": 4.5
+},
+{
+"t": 44.05,
+"key": "W",
+"hold": 4.4
+},
+{
+"t": 47.9,
+"shot": "west_far_b.png",
+"say": "west_far pushed"
+},
+{
+"t": 48.7,
+"say": "end"
+}
+]
+}

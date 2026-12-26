@@ -1,0 +1,54 @@
+{
+ "things": [
+  {
+   "type": "look",
+   "parts": [
+    "GROCER_bell"
+   ],
+   "text": "The counter bell. Someone will come, once the cans are straight.",
+   "hold": 0.3
+  },
+  {
+   "type": "read",
+   "at": [
+    115.6709,
+    -294.8274,
+    -4.467
+   ],
+   "text": "NO CREDIT\nexcept Mrs. Quill",
+   "prompt": "Read the card"
+  },
+  {
+   "type": "read",
+   "at": [
+    125.7135,
+    -298.189,
+    -3.547
+   ],
+   "text": "please do not SQUEEZE the peaches\n\nThey have been squeezed.",
+   "prompt": "Read the notice"
+  },
+  {
+   "type": "read",
+   "at": [
+    113.1387,
+    -297.3928,
+    -3.447
+   ],
+   "text": "JUNE. Every day crossed out up to the 14th.\nThe 24th says: delivery.",
+   "prompt": "Look at the calendar",
+   "reach": 2.0
+  },
+  {
+   "type": "read",
+   "at": [
+    116.0132,
+    -291.6602,
+    -3.697
+   ],
+   "text": "LOST CAT\nanswers to Biscuit\ngray, very round\ncall the bakery",
+   "prompt": "Read the notice",
+   "reach": 2.2
+  }
+ ]
+}

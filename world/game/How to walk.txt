@@ -1,0 +1,20 @@
+BACKYARD
+
+Start: double click Backyard.exe. The first start takes a little longer, because the picture is prepared for your graphics card.
+
+                      Keyboard and mouse        Gamepad
+Walk                  W A S D                   Left stick
+Look around           Mouse or arrow keys       Right stick
+Run                   Shift                     Right trigger
+Open, sit, pick up    E or left click           A
+Crouch                C or Ctrl                 B
+Hop                   Space                     Y
+Map                   M                         Back button
+Menu                  Esc                       Start button
+Back to the path      hold R                    hold left bumper
+
+The walk: out of the armchair, through the front door, left along Home Street, down Mill Road, through the town, over the stone bridge, back along the creek and past the mill pond. It is a little over one mile. The map shows where you are, and you can jump to any place on it.
+
+Over remote desktop: the game notices it and uses the pointer directly. If looking around feels wrong, change Settings, Mouse. The arrow keys always work.
+
+Too slow? Settings, Picture quality. Feeling seasick? Settings, Head movement, turn it down.

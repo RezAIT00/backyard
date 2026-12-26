@@ -1,0 +1,7 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+unreal/Backyard/Content/
+__pycache__/
+*.zip

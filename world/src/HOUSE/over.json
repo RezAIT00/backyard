@@ -1,0 +1,290 @@
+{
+ "EXTERIOR_patio": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseSlab",
+    "t": {
+     "dcol": [
+      "assets/ph/granular_concrete/granular_concrete_Diffuse_4k.jpg",
+      "base"
+     ],
+     "dn": [
+      "assets/ph/granular_concrete/granular_concrete_nor_dx_4k.jpg",
+      "n"
+     ]
+    },
+    "s": {
+     "size": 2.0,
+     "grain": 0.7,
+     "bump": 0.9
+    },
+    "v": {
+     "dmean": [
+      0.1558,
+      0.1355,
+      0.102
+     ]
+    }
+   }
+  }
+ },
+ "EXTERIOR_conc": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseSlab",
+    "t": {
+     "dcol": [
+      "assets/ph/granular_concrete/granular_concrete_Diffuse_4k.jpg",
+      "base"
+     ],
+     "dn": [
+      "assets/ph/granular_concrete/granular_concrete_nor_dx_4k.jpg",
+      "n"
+     ]
+    },
+    "s": {
+     "size": 2.0,
+     "grain": 0.5,
+     "bump": 0.7
+    },
+    "v": {
+     "dmean": [
+      0.1558,
+      0.1355,
+      0.102
+     ]
+    }
+   }
+  }
+ },
+ "FRONT_conc": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseSlab",
+    "t": {
+     "dcol": [
+      "assets/ph/granular_concrete/granular_concrete_Diffuse_4k.jpg",
+      "base"
+     ],
+     "dn": [
+      "assets/ph/granular_concrete/granular_concrete_nor_dx_4k.jpg",
+      "n"
+     ]
+    },
+    "s": {
+     "size": 2.0,
+     "grain": 0.6,
+     "bump": 0.8
+    },
+    "v": {
+     "dmean": [
+      0.1558,
+      0.1355,
+      0.102
+     ]
+    }
+   }
+  }
+ },
+ "KITCHEN_base_cabinets": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseUsed",
+    "t": {
+     "used": [
+      "assets/house/used_kitchen.png",
+      "orm"
+     ]
+    },
+    "s": {
+     "amount": 1.0,
+     "grease": 0.24,
+     "door": 0.0
+    }
+   }
+  }
+ },
+ "KITCHEN_wall_cabinets": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseUsed",
+    "t": {
+     "used": [
+      "assets/house/used_kitchen.png",
+      "orm"
+     ]
+    },
+    "s": {
+     "amount": 1.0,
+     "grease": 0.24,
+     "door": 0.0
+    }
+   }
+  }
+ },
+ "DOOR_leaf_all": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseUsed",
+    "t": {
+     "used": [
+      "assets/house/used_door.png",
+      "orm"
+     ]
+    },
+    "s": {
+     "amount": 1.0,
+     "grease": 0.26,
+     "door": 1.0
+    },
+    "v": {
+     "at": [
+      0.38,
+      15.138,
+      102.625
+     ]
+    }
+   },
+   "1": {
+    "parent": "/Game/HOUSE/M_HouseUsed",
+    "t": {
+     "used": [
+      "assets/house/used_door.png",
+      "orm"
+     ]
+    },
+    "s": {
+     "amount": 1.0,
+     "grease": 0.26,
+     "door": 1.0
+    },
+    "v": {
+     "at": [
+      0.38,
+      15.138,
+      102.625
+     ]
+    }
+   }
+  }
+ },
+ "SHELL_dirt": {
+  "mat": {
+   "0": {
+    "s": {
+     "fixed": 1.0,
+     "k_r": 0.026,
+     "k_g": 0.032,
+     "k_b": 0.07,
+     "haze": 0.001
+    },
+    "v": {
+     "light": [
+      15.5,
+      14.3,
+      12.5
+     ]
+    }
+   }
+  }
+ },
+ "SHELL_screens": {
+  "mat": {
+   "0": {
+    "s": {
+     "fixed": 1.0
+    },
+    "v": {
+     "light": [
+      15.5,
+      14.3,
+      12.5
+     ]
+    }
+   }
+  }
+ },
+ "DOOR_dirt_in": {
+  "mat": {
+   "0": {
+    "s": {
+     "fixed": 1.0,
+     "k_r": 0.2,
+     "haze": 0.001
+    },
+    "v": {
+     "light": [
+      15.5,
+      14.3,
+      12.5
+     ]
+    }
+   }
+  }
+ },
+ "DOOR_dirt_out": {
+  "mat": {
+   "0": {
+    "s": {
+     "fixed": 1.0,
+     "k_r": 0.17,
+     "haze": 0.001
+    },
+    "v": {
+     "light": [
+      15.5,
+      14.3,
+      12.5
+     ]
+    }
+   }
+  }
+ },
+ "EXTERIOR_step": {
+  "mat": {
+   "0": {
+    "parent": "/Game/HOUSE/M_HouseSlab",
+    "t": {
+     "dcol": [
+      "assets/ph/granular_concrete/granular_concrete_Diffuse_4k.jpg",
+      "base"
+     ],
+     "dn": [
+      "assets/ph/granular_concrete/granular_concrete_nor_dx_4k.jpg",
+      "n"
+     ]
+    },
+    "s": {
+     "size": 2.0,
+     "grain": 0.5,
+     "bump": 0.7
+    },
+    "v": {
+     "dmean": [
+      0.1558,
+      0.1355,
+      0.102
+     ]
+    }
+   }
+  }
+ },
+ "KITCHEN_rack_glass_1": {
+  "mat": {
+   "0": {
+    "s": {
+     "window": 0.8
+    }
+   }
+  }
+ },
+ "KITCHEN_rack_glass_2": {
+  "mat": {
+   "0": {
+    "s": {
+     "window": 0.8
+    }
+   }
+  }
+ }
+}

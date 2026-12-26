@@ -1,0 +1,7 @@
+#!/bin/bash
+# gfilm.sh FOLDER OUT.mp4 PATH.json|map [HOME|STORE] [more]    films a FINISHED game (build/FOLDER) on a way of my own, 1080p60, walking. Like GAME's game_film.sh, but there "-ByPath=map" stands first and wins, so a second -ByPath is never read.
+# start: cd unreal/tools; LONG=1200 python q.py ue --max 1300 -- "C:/Program Files/Git/bin/bash.exe" ../../world/src/WORLD/inspect/gfilm.sh Home C:/.../x.mp4 C:/.../home_rev.json HOME ; afterwards look at walk.txt: the order of the doors tells the direction
+export MSYS2_ARG_CONV_EXCL='*'; R=C:/Backyard; X=$R/build/$1/Windows/Backyard/Binaries/Win64/Backyard-Win64-Shipping.exe; O=$2; W=$3; M=$4; shift 4 2>/dev/null || shift $#; rm -f "$O"; mkdir -p "$(dirname "$O")"
+[ "$W" = map ] || [ -s "$W" ] || { echo "no way file $W"; exit 1; }
+bash $R/unreal/tools/game_map.sh Film $M; [ -n "$INI" ] && printf "[ConsoleVariables]\n$INI\n[SystemSettings]\n$INI\n" >> "$LOCALAPPDATA/Backyard/Saved_Film/Config/Windows/Engine.ini"   # INI="r.X=1\nr.Y=2": settings from engine start; the pool may ONLY be set this way
+timeout ${LONG:-600} "$X" -ByWalk "-ByPath=$W" -BySpeed=walk "-ByVideo=$O" "-ByFfmpeg=$(which ffmpeg | sed -E 's#^/([a-z])/#\1:/#')" "-ByOut=${O%.mp4}" -saveddirsuffix=Film -RenderOffscreen -windowed -ForceRes -nosound -unattended -ResX=1920 -ResY=1080 "$@" > /dev/null 2>&1; echo "exit $? $(ls -la "$O" | cut -c20-)"; grep DOOR "${O%.mp4}/walk.txt"

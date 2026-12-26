@@ -1,0 +1,4 @@
+#!/bin/bash
+# free.sh COMMAND ...    waits (at most 110 minutes) until the card has been left alone for a minute: no film, no walk, no finished game, nobody waiting for a quiet measurement. Then runs COMMAND. For tests that start a game of their own (rule of 25 Dec 20:25: never beside a film or a start of the finished game). LIGHT
+q=0; for i in $(seq 1 660); do if powershell -NoProfile -c "if(Get-CimInstance Win32_Process | ?{\$_.Name -like 'Backyard*' -or (\$_.Name -eq 'UnrealEditor.exe' -and \$_.CommandLine -match '-By(Walk|Video|Play|Shots)') -or (\$_.Name -eq 'python.exe' -and \$_.CommandLine -match 'q\.py\"? +(quiet|ue) ') -or (\$_.Name -eq 'bash.exe' -and \$_.CommandLine -match 'game_(hang|starts|walk|play)\.sh')}){exit 1}else{exit 0}"; then q=$((q+1)); else q=0; fi; [ $q -ge 6 ] && break; sleep 10; done
+[ $q -lt 6 ] && { echo "the card was never free"; exit 1; }; echo "free at $(date +%T)"; "$@"

@@ -1,0 +1,24 @@
+{
+ "doors": [
+  {
+   "id": "TOWN_grocer",
+   "hinge": [
+    118.6267,
+    -292.5068,
+    -5.143
+   ],
+   "open": 88,
+   "both": false,
+   "parts": [
+    "HS_TOWN_door_grocer",
+    "HS_TOWN_door_grocer_glass",
+    "HS_TOWN_door_grocer_paint",
+    "HS_TOWN_door_grocer_peel",
+    "SIGNS_door_grocer"
+   ],
+   "kind": "shop",
+   "weight": 1.6,
+   "autoclose": 4
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "things": [
+  {
+   "type": "look",
+   "parts": [
+    "HARDWARE_bell"
+   ],
+   "text": "A shop bell, rubbed bright by impatient palms.",
+   "hold": 0.3
+  },
+  {
+   "type": "read",
+   "at": [
+    170.2116,
+    -289.6225,
+    -3.587
+   ],
+   "text": "BORROWED TOOLS\ncome home by Friday.\n\n(Otis, this means you.)",
+   "prompt": "Read the note"
+  },
+  {
+   "type": "read",
+   "at": [
+    183.2133,
+    -289.6871,
+    -3.607
+   ],
+   "text": "Three hundred little drawers. Cup hooks. Sash lifts. Left-over keys. String, short. One of them only says DO NOT OPEN, and it has been opened a great deal.",
+   "prompt": "Look at the drawers"
+  },
+  {
+   "type": "read",
+   "at": [
+    176.9275,
+    -297.6801,
+    -3.957
+   ],
+   "text": "HARROW & FINCH\nSixty honest colors. Bring us a leaf, a button or a bit of old wall and we will match it, more or less.",
+   "prompt": "Look at the colors"
+  }
+ ]
+}

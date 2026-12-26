@@ -1,0 +1,31 @@
+{
+ "doors": [
+  {
+   "id": "TOWN_cafe",
+   "hinge": [
+    195.3667,
+    -263.6709,
+    -5.335
+   ],
+   "open": 88,
+   "both": false,
+   "parts": [
+    "TOWN_door_cafe",
+    "TOWN_door_cafe_glass",
+    "SIGNS_door_cafe",
+    "TOWN_door_cafe_closed"
+   ],
+   "kind": "shop",
+   "weight": 1.6,
+   "autoclose": 4,
+   "needs": "CAFE",
+   "iflocked": [
+    "TOWN_door_cafe_closed",
+    "TOWN_closed_cafe"
+   ],
+   "ifopen": [
+    "SIGNS_door_cafe"
+   ]
+  }
+ ]
+}

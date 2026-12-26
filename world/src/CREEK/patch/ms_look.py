@@ -1,0 +1,7 @@
+"""the Megascans rocks and their loose pieces, quick picture without Blender -> checks/CREEK/crops/ms_rocks.jpg.   WORLD_py ms_look.py"""
+import sys, os, re, numpy as np, cv2; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); from rayview import picture; from PIL import Image
+R = "C:/Backyard/"; Z = np.load(R + "assets/ms/_made/CREEK/rocks.npz"); s = open(H + "/pmat.py", encoding="utf8").read(); exec(s[s.index("def pieces("):s.index("def water(")]); I = []
+for k in ("xjijbgx", "tjmudcfda", "tixkdaafa", "xjijdiz"):
+    P, T, U = Z[k + "|P"].astype(float), Z[k + "|T"], Z[k + "|U"]; l = pieces(P, T); n = np.bincount(l); print(k, "pieces", len(n), "tris of the biggest", n[:8].tolist(), "sizes", [np.ptp(P[T[l == i]].reshape(-1, 3), axis=0).round(2).tolist() for i in range(min(4, len(n)))])
+    c = cv2.imread(R + f"assets/ms/_made/CREEK/{k}_b.jpg")[..., ::-1] / 255.; c = c ** 2.2; h, w = c.shape[:2]; V = P[T].reshape(-1, 3); u = U.reshape(-1, 2) % 1; C = c[np.clip(((1 - u[:, 1]) * h).astype(int), 0, h - 1), np.clip((u[:, 0] * w).astype(int), 0, w - 1)]; F = np.arange(len(V)).reshape(-1, 3); V = V - [np.ptp(P[:, 0]) / 2 + P[:, 0].min(), np.ptp(P[:, 1]) / 2 + P[:, 1].min(), 0]; m = np.ptp(V, axis=0).max(); I.append(np.vstack([picture(V, F, C * 2.2, np.array([np.cos(a), np.sin(a), .75]) * m * .95, (0, 0, .1 * m), (480, 400), 50) for a in (.7, 3.4)]))
+Image.fromarray(np.hstack(I)).save(R + "checks/CREEK/crops/ms_rocks.jpg", quality=90)

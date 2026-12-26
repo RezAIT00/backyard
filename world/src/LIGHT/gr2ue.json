@@ -1,0 +1,360 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/gr2ue",
+ "settle": 170,
+ "measure": 24,
+ "profile": false,
+ "shots": [
+  {
+   "name": "w",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ],
+   "ev": 0.4,
+   "settle": 300
+  },
+  {
+   "name": "door_day",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "aisle_day",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "counter_day",
+   "pos": [
+    116.498,
+    -293.5784,
+    -3.487
+   ],
+   "fwd": [
+    -0.7879,
+    -0.5796,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "shelf_day",
+   "pos": [
+    118.4692,
+    -296.3779,
+    -3.567
+   ],
+   "fwd": [
+    -0.9884,
+    -0.1098,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 60,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "veg_day",
+   "pos": [
+    123.4552,
+    -292.8054,
+    -3.487
+   ],
+   "fwd": [
+    0.3078,
+    -0.9285,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "street_day",
+   "pos": [
+    121.0036,
+    -288.852,
+    -3.517
+   ],
+   "fwd": [
+    -0.0289,
+    -0.999,
+    -0.0349
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6,
+   "cmds": [
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ]
+  },
+  {
+   "name": "w2",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4,
+   "settle": 260
+  },
+  {
+   "name": "door_all",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "aisle_all",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "counter_all",
+   "pos": [
+    116.498,
+    -293.5784,
+    -3.487
+   ],
+   "fwd": [
+    -0.7879,
+    -0.5796,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "shelf_all",
+   "pos": [
+    118.4692,
+    -296.3779,
+    -3.567
+   ],
+   "fwd": [
+    -0.9884,
+    -0.1098,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 60,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "veg_all",
+   "pos": [
+    123.4552,
+    -292.8054,
+    -3.487
+   ],
+   "fwd": [
+    0.3078,
+    -0.9285,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "street_all",
+   "pos": [
+    121.0036,
+    -288.852,
+    -3.517
+   ],
+   "fwd": [
+    -0.0289,
+    -0.999,
+    -0.0349
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ]
+  }
+ ]
+}

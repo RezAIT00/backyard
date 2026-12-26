@@ -1,0 +1,121 @@
+{
+"out": "C:/Backyard/checks/GAME/homeset2",
+"cues": [
+{
+"t": 1.0,
+"shot": "01_start.png",
+"say": "01_start"
+},
+{
+"t": 1.2,
+"key": "Down",
+"say": "one row more"
+},
+{
+"t": 1.5,
+"key": "Down"
+},
+{
+"t": 1.85,
+"key": "Down"
+},
+{
+"t": 2.2,
+"key": "Enter"
+},
+{
+"t": 3.0,
+"shot": "02_settings_kept.png",
+"say": "02_settings_kept"
+},
+{
+"t": 3.5,
+"key": "Escape"
+},
+{
+"t": 4.0,
+"key": "Down",
+"say": "one row more"
+},
+{
+"t": 4.3,
+"key": "Down"
+},
+{
+"t": 4.65,
+"key": "Down"
+},
+{
+"t": 5.0,
+"key": "Down"
+},
+{
+"t": 5.35,
+"key": "Enter"
+},
+{
+"t": 6.15,
+"shot": "03_how_to_move.png",
+"say": "03_how_to_move"
+},
+{
+"t": 6.65,
+"key": "Escape"
+},
+{
+"t": 7.45,
+"key": "Enter"
+},
+{
+"t": 10.45,
+"key": "W",
+"hold": 2.5
+},
+{
+"t": 13.45,
+"shot": "04_walk.png",
+"say": "04_walk"
+},
+{
+"t": 13.95,
+"key": "Escape"
+},
+{
+"t": 14.75,
+"key": "Down"
+},
+{
+"t": 15.1,
+"key": "Down"
+},
+{
+"t": 15.45,
+"key": "Down"
+},
+{
+"t": 15.8,
+"key": "Down"
+},
+{
+"t": 16.15,
+"key": "Enter"
+},
+{
+"t": 17.65,
+"shot": "05_back_on_the_path.png",
+"say": "05_back_on_the_path"
+},
+{
+"t": 18.15,
+"key": "Escape"
+},
+{
+"t": 18.95,
+"key": "Up"
+},
+{
+"t": 19.35,
+"key": "Enter"
+}
+]
+}

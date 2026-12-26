@@ -1,0 +1,144 @@
+{
+"out": "C:/Backyard/checks/GAME/pad",
+"cues": [
+{
+"t": 1,
+"shot": "01_start.png"
+},
+{
+"t": 1.2,
+"key": "Gamepad_DPad_Down"
+},
+{
+"t": 1.5,
+"key": "Gamepad_DPad_Up"
+},
+{
+"t": 1.8,
+"key": "Gamepad_FaceButton_Bottom",
+"say": "start walking"
+},
+{
+"t": 3,
+"say": "before"
+},
+{
+"t": 3.1,
+"key": "Gamepad_LeftY",
+"value": 1,
+"hold": 3
+},
+{
+"t": 6,
+"say": "walk full stick"
+},
+{
+"t": 6.6,
+"say": "stopped"
+},
+{
+"t": 7,
+"key": "Gamepad_LeftY",
+"value": 0.45,
+"hold": 2
+},
+{
+"t": 8.9,
+"say": "slow half stick"
+},
+{
+"t": 9.5,
+"key": "Gamepad_RightX",
+"value": 1,
+"hold": 1
+},
+{
+"t": 10.6,
+"say": "turned right"
+},
+{
+"t": 11,
+"key": "Gamepad_RightTriggerAxis",
+"value": 1,
+"hold": 3
+},
+{
+"t": 11.1,
+"key": "Gamepad_LeftY",
+"value": 1,
+"hold": 2.8
+},
+{
+"t": 13.7,
+"say": "run with trigger"
+},
+{
+"t": 14.8,
+"place": [
+-1.53,
+2.6,
+0,
+90
+],
+"look": [
+90,
+-12
+]
+},
+{
+"t": 15.6,
+"shot": "02_pad_prompt.png",
+"say": "prompt says button"
+},
+{
+"t": 15.8,
+"key": "Gamepad_FaceButton_Bottom",
+"say": "open door"
+},
+{
+"t": 17.6,
+"say": "opened"
+},
+{
+"t": 18,
+"key": "Gamepad_FaceButton_Right",
+"say": "crouch"
+},
+{
+"t": 19,
+"say": "crouched"
+},
+{
+"t": 19.2,
+"key": "Gamepad_FaceButton_Right"
+},
+{
+"t": 20,
+"key": "Gamepad_Special_Left"
+},
+{
+"t": 20.8,
+"shot": "03_pad_map.png"
+},
+{
+"t": 21,
+"key": "Gamepad_FaceButton_Right"
+},
+{
+"t": 21.6,
+"key": "Gamepad_Special_Right"
+},
+{
+"t": 22.4,
+"shot": "04_pad_pause.png"
+},
+{
+"t": 22.6,
+"key": "Gamepad_FaceButton_Bottom"
+},
+{
+"t": 23.4,
+"say": "back in game"
+}
+]
+}

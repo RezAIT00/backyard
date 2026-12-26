@@ -1,0 +1,43 @@
+{
+ "things": [
+  {
+   "type": "look",
+   "parts": [
+    "BOOKS_bell"
+   ],
+   "text": "A brass bell. The card says: ring for attention, or cough politely.",
+   "hold": 0.3
+  },
+  {
+   "type": "read",
+   "at": [
+    96.5374,
+    -261.8083,
+    -4.839
+   ],
+   "text": "A SLOW TRAIN TO ELLERY\nChapter seven, in which a clock is carried\n\nThe road to Ellery runs beside the river for as long as it can bear to, and then, at the third mill, it turns away uphill without so much as a goodbye. I was carrying the clock. It had stopped at the bottom of the lane, out of sympathy I think, and for the rest of that long afternoon it was exactly ten past four.",
+   "prompt": "Read a page"
+  },
+  {
+   "type": "read",
+   "at": [
+    96.9164,
+    -259.5326,
+    -4.552
+   ],
+   "text": "A cat, deeply asleep. The card on the desk says he is not for sale, and not to ask him.",
+   "prompt": "Look at the cat"
+  },
+  {
+   "type": "read",
+   "at": [
+    103.7205,
+    -272.259,
+    -3.302
+   ],
+   "text": "A new chart of the Lantern Coast, corrected by E. Pemberley, and twice by weather.",
+   "prompt": "Look at the chart",
+   "reach": 2.5
+  }
+ ]
+}

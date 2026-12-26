@@ -1,0 +1,930 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/rc",
+ "settle": 110,
+ "measure": 40,
+ "profile": false,
+ "shots": [
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "warm",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ],
+   "settle": 240
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "warm_base",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ],
+   "settle": 90
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_base",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_base2",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ],
+   "settle": 7,
+   "measure": 1
+  },
+  {
+   "name": "south_base",
+   "pos": [
+    1.6,
+    -1.2,
+    1.5
+   ],
+   "fwd": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "name": "f1500_base",
+   "pos": [
+    -0.058,
+    0.07395,
+    1.49583
+   ],
+   "fwd": [
+    -0.31056824260000004,
+    -0.9320825320000001,
+    -0.18651562859999993
+   ],
+   "up": [
+    -0.05573796399999997,
+    -0.17804727240000015,
+    0.9824557624000001
+   ],
+   "hfov": 78.0,
+   "ev": -0.74,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "name": "f1500_base2",
+   "pos": [
+    -0.058,
+    0.07395,
+    1.49583
+   ],
+   "fwd": [
+    -0.31056824260000004,
+    -0.9320825320000001,
+    -0.18651562859999993
+   ],
+   "up": [
+    -0.05573796399999997,
+    -0.17804727240000015,
+    0.9824557624000001
+   ],
+   "hfov": 78.0,
+   "ev": -0.74,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ],
+   "settle": 7,
+   "measure": 1
+  },
+  {
+   "name": "f0005_base",
+   "pos": [
+    -1.75684,
+    -4.17811,
+    1.11154
+   ],
+   "fwd": [
+    -0.1313036534,
+    0.7756380574,
+    -0.6173627676000001
+   ],
+   "up": [
+    -0.12166377219999999,
+    0.6054383910000001,
+    0.7865328086
+   ],
+   "hfov": 78.0,
+   "ev": 1.177,
+   "open": [],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "name": "f1757_base",
+   "pos": [
+    -0.4374,
+    -2.8383,
+    1.66555
+   ],
+   "fwd": [
+    0.121164772,
+    0.9776697552,
+    -0.17170214520000013
+   ],
+   "up": [
+    0.026680700999999994,
+    0.1697064102000001,
+    0.9851337752
+   ],
+   "hfov": 78.0,
+   "ev": 0.774,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "name": "f1240_base",
+   "pos": [
+    -1.30966,
+    7.4612,
+    1.47431
+   ],
+   "fwd": [
+    0.4024815224,
+    -0.9139017110000001,
+    -0.0529759957999999
+   ],
+   "up": [
+    0.008865903999999952,
+    -0.05399158499999995,
+    0.998509927
+   ],
+   "hfov": 78.0,
+   "ev": -2.261,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "name": "street_base",
+   "pos": [
+    -5.0,
+    -17.8,
+    1.406
+   ],
+   "fwd": [
+    0.9891,
+    -0.0495,
+    -0.1385
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6,
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "warm_norc",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ],
+   "settle": 90
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_norc",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_norc2",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ],
+   "settle": 7,
+   "measure": 1
+  },
+  {
+   "name": "south_norc",
+   "pos": [
+    1.6,
+    -1.2,
+    1.5
+   ],
+   "fwd": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "name": "f1500_norc",
+   "pos": [
+    -0.058,
+    0.07395,
+    1.49583
+   ],
+   "fwd": [
+    -0.31056824260000004,
+    -0.9320825320000001,
+    -0.18651562859999993
+   ],
+   "up": [
+    -0.05573796399999997,
+    -0.17804727240000015,
+    0.9824557624000001
+   ],
+   "hfov": 78.0,
+   "ev": -0.74,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "name": "f1500_norc2",
+   "pos": [
+    -0.058,
+    0.07395,
+    1.49583
+   ],
+   "fwd": [
+    -0.31056824260000004,
+    -0.9320825320000001,
+    -0.18651562859999993
+   ],
+   "up": [
+    -0.05573796399999997,
+    -0.17804727240000015,
+    0.9824557624000001
+   ],
+   "hfov": 78.0,
+   "ev": -0.74,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ],
+   "settle": 7,
+   "measure": 1
+  },
+  {
+   "name": "f0005_norc",
+   "pos": [
+    -1.75684,
+    -4.17811,
+    1.11154
+   ],
+   "fwd": [
+    -0.1313036534,
+    0.7756380574,
+    -0.6173627676000001
+   ],
+   "up": [
+    -0.12166377219999999,
+    0.6054383910000001,
+    0.7865328086
+   ],
+   "hfov": 78.0,
+   "ev": 1.177,
+   "open": [],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "name": "f1757_norc",
+   "pos": [
+    -0.4374,
+    -2.8383,
+    1.66555
+   ],
+   "fwd": [
+    0.121164772,
+    0.9776697552,
+    -0.17170214520000013
+   ],
+   "up": [
+    0.026680700999999994,
+    0.1697064102000001,
+    0.9851337752
+   ],
+   "hfov": 78.0,
+   "ev": 0.774,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "name": "f1240_norc",
+   "pos": [
+    -1.30966,
+    7.4612,
+    1.47431
+   ],
+   "fwd": [
+    0.4024815224,
+    -0.9139017110000001,
+    -0.0529759957999999
+   ],
+   "up": [
+    0.008865903999999952,
+    -0.05399158499999995,
+    0.998509927
+   ],
+   "hfov": 78.0,
+   "ev": -2.261,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "name": "street_norc",
+   "pos": [
+    -5.0,
+    -17.8,
+    1.406
+   ],
+   "fwd": [
+    0.9891,
+    -0.0495,
+    -0.1385
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6,
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "warm_fine",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ],
+   "settle": 90
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_fine",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_fine2",
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ],
+   "settle": 7,
+   "measure": 1
+  },
+  {
+   "name": "south_fine",
+   "pos": [
+    1.6,
+    -1.2,
+    1.5
+   ],
+   "fwd": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  },
+  {
+   "name": "f1500_fine",
+   "pos": [
+    -0.058,
+    0.07395,
+    1.49583
+   ],
+   "fwd": [
+    -0.31056824260000004,
+    -0.9320825320000001,
+    -0.18651562859999993
+   ],
+   "up": [
+    -0.05573796399999997,
+    -0.17804727240000015,
+    0.9824557624000001
+   ],
+   "hfov": 78.0,
+   "ev": -0.74,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  },
+  {
+   "name": "f1500_fine2",
+   "pos": [
+    -0.058,
+    0.07395,
+    1.49583
+   ],
+   "fwd": [
+    -0.31056824260000004,
+    -0.9320825320000001,
+    -0.18651562859999993
+   ],
+   "up": [
+    -0.05573796399999997,
+    -0.17804727240000015,
+    0.9824557624000001
+   ],
+   "hfov": 78.0,
+   "ev": -0.74,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ],
+   "settle": 7,
+   "measure": 1
+  },
+  {
+   "name": "f0005_fine",
+   "pos": [
+    -1.75684,
+    -4.17811,
+    1.11154
+   ],
+   "fwd": [
+    -0.1313036534,
+    0.7756380574,
+    -0.6173627676000001
+   ],
+   "up": [
+    -0.12166377219999999,
+    0.6054383910000001,
+    0.7865328086
+   ],
+   "hfov": 78.0,
+   "ev": 1.177,
+   "open": [],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  },
+  {
+   "name": "f1757_fine",
+   "pos": [
+    -0.4374,
+    -2.8383,
+    1.66555
+   ],
+   "fwd": [
+    0.121164772,
+    0.9776697552,
+    -0.17170214520000013
+   ],
+   "up": [
+    0.026680700999999994,
+    0.1697064102000001,
+    0.9851337752
+   ],
+   "hfov": 78.0,
+   "ev": 0.774,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  },
+  {
+   "name": "f1240_fine",
+   "pos": [
+    -1.30966,
+    7.4612,
+    1.47431
+   ],
+   "fwd": [
+    0.4024815224,
+    -0.9139017110000001,
+    -0.0529759957999999
+   ],
+   "up": [
+    0.008865903999999952,
+    -0.05399158499999995,
+    0.998509927
+   ],
+   "hfov": 78.0,
+   "ev": -2.261,
+   "open": [
+    "HOUSE_back"
+   ],
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  },
+  {
+   "name": "street_fine",
+   "pos": [
+    -5.0,
+    -17.8,
+    1.406
+   ],
+   "fwd": [
+    0.9891,
+    -0.0495,
+    -0.1385
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6,
+   "cmds": [
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 2500",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 4",
+    "ShowFlag.DirectionalLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache.ClipmapWorldExtent 1250",
+    "r.Lumen.ScreenProbeGather.RadianceCache.NumClipmaps 5"
+   ]
+  }
+ ]
+}

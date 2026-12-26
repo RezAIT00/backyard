@@ -1,0 +1,918 @@
+{
+"out": "C:/Backyard/checks/LIGHT/pf7",
+"settle": 60,
+"measure": 60,
+"profile": true,
+"shots": [
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+0.0,
+-0.01,
+1.557
+],
+"fwd": [
+0.0,
+1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_back"
+],
+"name": "kdoor_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+0.0,
+-0.01,
+1.557
+],
+"fwd": [
+0.0,
+1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_back"
+],
+"name": "kdoor_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+0.0,
+-0.01,
+1.557
+],
+"fwd": [
+0.0,
+1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_back"
+],
+"name": "kdoor_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+0.0,
+-0.01,
+1.557
+],
+"fwd": [
+0.0,
+1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_back"
+],
+"name": "kdoor_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-3.437,
+5.443,
+1.43
+],
+"fwd": [
+-0.8742,
+0.4856,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "lawn_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+-3.437,
+5.443,
+1.43
+],
+"fwd": [
+-0.8742,
+0.4856,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "lawn_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-3.437,
+5.443,
+1.43
+],
+"fwd": [
+-0.8742,
+0.4856,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "lawn_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+-3.437,
+5.443,
+1.43
+],
+"fwd": [
+-0.8742,
+0.4856,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "lawn_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-1.904,
+14.916,
+1.43
+],
+"fwd": [
+0.9988,
+0.0499,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "garden_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+-1.904,
+14.916,
+1.43
+],
+"fwd": [
+0.9988,
+0.0499,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "garden_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-1.904,
+14.916,
+1.43
+],
+"fwd": [
+0.9988,
+0.0499,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "garden_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+-1.904,
+14.916,
+1.43
+],
+"fwd": [
+0.9988,
+0.0499,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "garden_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+1.2,
+-14.114,
+1.35
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "porch_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+1.2,
+-14.114,
+1.35
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "porch_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+1.2,
+-14.114,
+1.35
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "porch_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+1.2,
+-14.114,
+1.35
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "porch_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+15.868,
+-28.6,
+1.35
+],
+"fwd": [
+-1.0,
+0.0081,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "street_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+15.868,
+-28.6,
+1.35
+],
+"fwd": [
+-1.0,
+0.0081,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "street_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+15.868,
+-28.6,
+1.35
+],
+"fwd": [
+-1.0,
+0.0081,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "street_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+15.868,
+-28.6,
+1.35
+],
+"fwd": [
+-1.0,
+0.0081,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "street_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-1.1,
+-31.63,
+1.37
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "road_ship",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+-1.1,
+-31.63,
+1.37
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "road_g8",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-1.1,
+-31.63,
+1.37
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "road_g8l2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 60
+},
+{
+"pos": [
+-1.1,
+-31.63,
+1.37
+],
+"fwd": [
+0.0,
+-1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "road_shipb",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 8",
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_g8l2m2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2",
+"r.Lumen.HardwareRayTracing.LightingMode 2"
+],
+"settle": 200
+},
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_g8l2m0",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2",
+"r.Lumen.HardwareRayTracing.LightingMode 0"
+],
+"settle": 90
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_g8l2m2",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2",
+"r.Lumen.HardwareRayTracing.LightingMode 2"
+],
+"settle": 200
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_g8l2m0",
+"cmds": [
+"r.Lumen.ScreenProbeGather.TracingOctahedronResolution 6",
+"r.Shadow.Virtual.SMRT.RayCountLocal 2",
+"r.Lumen.HardwareRayTracing.LightingMode 0"
+],
+"settle": 90
+}
+]
+}

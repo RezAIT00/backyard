@@ -1,0 +1,21 @@
+"""own textures of the hero house (made here, CC0) -> assets/STREET/STREET_{siding,leafdry,shingle..}_*.png     python hero/tex.py"""
+import os; exec(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tex.py")).read().split("# paint on wood")[0]); N = 2048
+def nz(seed, fx, fy, p=1.): return noise(seed, fx, fy, p, N)
+# siding, 1 m tile, .5 mm per pixel: pressed wood grain = long shallow wavy grooves along U, as in checks/STREET/photos/d_siding_close.jpg, with dust in the grooves, specks, faint runs
+y = np.linspace(0, 1, N, endpoint=False)[:, None]; wv = nz(1, 1.6, 2.2, 1.7); f1 = np.sin(2 * np.pi * (y * 150 + 1.15 * wv + .35 * nz(2, 4, 9, 1.2))); mod = ss(-.6, 1.2, nz(3, 2.5, 14, 1.0)); gro = ss(.55, .98, f1) * mod; fine = nz(4, 3, 170, .6); spk = ss(3.1, 3.5, nz(5, 200, 200, .15)); spk2 = ss(3.0, 3.6, nz(6, 70, 70, .5)); run = nz(7, 60, 1.6, .9); cloud = nz(8, 4, 4, 1.6)
+b = .87 + .012 * fine + .022 * cloud - .055 * gro - .016 * np.clip(run, 0, 3); b *= 1 - .5 * spk - .35 * spk2; tint = .5 * gro + .35 * np.clip(run, 0, 2) * .2; save("siding", np.stack([b, b * (1 - .018 * tint), b * (1 - .06 * tint)], 2), .47 + .06 * cloud + .10 * gro + .02 * fine, -1.0 * gro + .10 * fine + .5 * spk, 1 - .25 * gro, depth=.16)
+# dry leaf, .33 m tile: veins and blotches
+v = np.abs(np.sin(np.pi * (nz(11, 9, 9, 1.1) * .6 + y * 40))); bl = nz(12, 24, 24, 1.1); save("leafdry", .82 + .10 * bl - .16 * ss(.12, 0, v), .72 + .05 * bl, -ss(.12, 0, v) + .4 * bl, depth=.14)
+# old car enamel under weeks of dust, 1 m tile: pollen and dust film (rough), dried water spots with clean middles, fine polishing scratches; colour near white, Col gives the paint
+r_ = np.random.default_rng(5); X_, Y_ = np.meshgrid(np.arange(N), np.arange(N)); film = np.clip(.5 + .30 * nz(21, 5, 5, 1.4) + .16 * nz(22, 40, 40, 1.0), 0, 1); spot = np.zeros((N, N)); clean = np.zeros((N, N))
+for _ in range(2600):
+    x, y_, q = r_.integers(N), r_.integers(N), r_.lognormal(1.75, .45); k = int(q * 2 + 4); a, b = np.meshgrid(np.arange(-k, k + 1), np.arange(-k, k + 1)); d = np.hypot(a, b * r_.uniform(.8, 1.2)) / q; ix = ((y_ + b) % N, (x + a) % N); s = r_.uniform(.3, 1); np.maximum.at(spot, ix, np.exp(-((d - 1) / .16) ** 2) * s); np.maximum.at(clean, ix, (d < .9) * .7 * s)
+grit = ss(2.5, 3.4, nz(23, 330, 330, .1)); dust = np.clip(film * .62 * (1 - .75 * clean) + .55 * spot + .5 * grit, 0, 1); b = .93 - .10 * dust + .008 * nz(24, 160, 160, .4); save("carpaint", np.stack([b, b * (1 - .012 * dust), b * (1 - .05 * dust)], 2), .13 + .42 * dust, .5 * grit + .06 * nz(25, 28, 28, 1.6), depth=.05)
+# old chrome, .5 m tile: haze, pits, brown pinholes
+pit = ss(2.9, 3.5, nz(31, 150, 150, .3)); pit2 = ss(1.6, 2.6, nz(32, 9, 9, 1.0)) * ss(1.2, 2.2, nz(33, 210, 210, .2)); h_ = np.clip(.4 + .3 * nz(34, 7, 7, 1.2), 0, 1); p_ = np.clip(pit + pit2, 0, 1)[..., None]; c_ = np.array([.80, .79, .77]) * (1 - .10 * h_[..., None]); save("oldchrome", c_ * (1 - p_) + np.array([.30, .17, .09]) * p_, .09 + .16 * h_ + .55 * p_[..., 0], -.6 * p_[..., 0], metal=1 - .8 * p_[..., 0], depth=.05) if "metal" in save.__code__.co_varnames else print("save has no metal")
+# tyre side, .4 m tile: dry rubber with brown dust
+save("tyre", np.stack([(.048 + .010 * nz(41, 6, 6, 1.4) + .020 * ss(.4, 1.8, nz(42, 60, 60, .8))) * k for k in (1.06, 1.0, .92)], 2), .74 + .06 * nz(43, 30, 30, .8), .3 * nz(44, 260, 260, .3), depth=.06)
+
+# asphalt shingle seen close, .5 m tile: mineral grains 1.5 mm, white, green and black ones mixed, in clumps of 1 to 2 cm, some rubbed bare
+g1, g2, c1, c2, c3 = nz(51, 300, 300, .1), nz(52, 280, 280, .1), nz(53, 62, 62, .45), nz(54, 52, 52, .45), nz(55, 9, 9, 1.2); c4, c5 = nz(57, 30, 30, .7), nz(58, 26, 26, .7); wh = ss(.30, 1.5, .62 * g1 + .80 * c1 + .55 * c4); dk = ss(.30, 1.5, .62 * g2 + .80 * c2 + .55 * c5); bare = ss(2.5, 3.1, nz(56, 60, 60, .6)); c_ = np.full((N, N, 3), .74) * (1 + .050 * c3[..., None]) * np.array([.985, 1.01, .98]); mx = lambda c, k, q: c * (1 - k[..., None]) + np.array(q) * k[..., None]
+c_ = mx(mx(mx(c_, wh * .80, (1., 1., .97)), dk * .80, (.27, .30, .265)), bare * .7, (.22, .22, .20)); save("shingle", c_, .94 + .02 * g1, .5 * g1 + .4 * g2 + .3 * c1 - .8 * bare, depth=.24)

@@ -1,0 +1,77 @@
+{
+"out": "C:/Backyard/checks/GAME/two/a",
+"cues": [
+{
+"t": 1.0,
+"shot": "01_start.png",
+"say": "01_start"
+},
+{
+"t": 1.6,
+"key": "Enter",
+"say": "Enter"
+},
+{
+"t": 4.6,
+"shot": "02_house.png",
+"say": "02_house"
+},
+{
+"t": 5.2,
+"key": "W",
+"say": "W",
+"hold": 2.5
+},
+{
+"t": 8.2,
+"shot": "03_walked.png",
+"say": "03_walked"
+},
+{
+"t": 8.8,
+"key": "Escape",
+"say": "Escape"
+},
+{
+"t": 9.6,
+"shot": "04_pause.png",
+"say": "04_pause"
+},
+{
+"t": 10.2,
+"key": "Down",
+"say": "Down"
+},
+{
+"t": 10.6,
+"key": "Enter",
+"say": "Enter"
+},
+{
+"t": 11.4,
+"shot": "05_places.png",
+"say": "05_places"
+},
+{
+"t": 12.0,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 12.4,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 12.8,
+"shot": "06_on_the_store.png",
+"say": "06_on_the_store"
+},
+{
+"t": 13.4,
+"key": "Enter",
+"say": "Enter"
+}
+],
+"after": "C:/Backyard/world/src/GAME/two_b.json"
+}

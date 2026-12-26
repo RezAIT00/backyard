@@ -1,0 +1,23 @@
+{
+"out": "C:/Backyard/checks/GAME/boom",
+"cues": [
+{
+"t": 1,
+"shot": "start.png",
+"say": "menu is there"
+},
+{
+"t": 1.25,
+"key": "Down"
+},
+{
+"t": 1.5,
+"key": "Enter"
+},
+{
+"t": 4,
+"shot": "in.png",
+"say": "stands"
+}
+]
+}

@@ -1,0 +1,158 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/shopd",
+ "settle": 110,
+ "measure": 60,
+ "profile": false,
+ "shots": [
+  {
+   "name": "w",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "settle": 300,
+   "cmds": [
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+   ]
+  },
+  {
+   "name": "aisle",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "settle": 300,
+   "cmds": [
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+   ]
+  },
+  {
+   "name": "shelf",
+   "pos": [
+    118.4692,
+    -296.3779,
+    -3.567
+   ],
+   "fwd": [
+    -0.9884,
+    -0.1098,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 60,
+   "settle": 150,
+   "cmds": [
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+   ]
+  },
+  {
+   "name": "counter",
+   "pos": [
+    116.498,
+    -293.5784,
+    -3.487
+   ],
+   "fwd": [
+    -0.7879,
+    -0.5796,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "settle": 150,
+   "cmds": [
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+   ]
+  },
+  {
+   "name": "veg",
+   "pos": [
+    123.4552,
+    -292.8054,
+    -3.487
+   ],
+   "fwd": [
+    0.3078,
+    -0.9285,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "settle": 150,
+   "cmds": [
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+   ]
+  },
+  {
+   "name": "door",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "settle": 150,
+   "cmds": [
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+   ]
+  }
+ ]
+}

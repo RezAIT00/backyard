@@ -1,0 +1,6 @@
+"""C:/Python314/python.exe prev_s5.py house|paving OUT.jpg [dir=folder with trial copies] x y z tx ty tz hfov ...    quick look at S5's walls or slabs without Blender (house: its own metres, paving: film metres)"""
+import sys, os; H = "C:/Backyard/world/src/STREET/hero"; d = [a[4:] for a in sys.argv if a.startswith("dir=")]; sys.path[:0] = d + [H]; import prev, gl, numpy as np, time
+sys.path[:0] = d; A = [a for a in sys.argv[1:] if not a.startswith("dir=")]; t = time.time(); PG = prev.M; ow = dict(siding=(prev.A and "STREET/STREET_siding_base.png", .5, 0, 1, 1), smooth=(None, .5, 0, 1, 1), alu=(None, .5, 0, 1, 1), concrete=(None, .8, 0, 1, 1), dark=(None, .9, 0, 1, 1), glass=(None, .05, 0, .3, .3), crack=(None, 1., 0, 1, 1), patio=(None, .95, 0, 1, .8), drive=(None, .95, 0, 1, .8)); PG.update(ow); PG["granule"] = ("STREET/STREET_shingle_base.png", .95, 0, 1, 1); PG["siding"] = PG["siding"] if os.path.exists(prev.A + PG["siding"][0]) else (None, .5, 0, 1, 1)
+if A[0] == "house": import house1 as M; M.make(); B = [M.W, M.B_, M.R]
+else: import garden1 as M; M.paving(); B = [M.P]
+print("made", round(time.time() - t, 1), "s"); v = list(map(float, A[2:])); L = prev.batches(B); import moderngl; gl.draw(L, [v[i:i + 7] for i in range(0, len(v), 7)], A[1], cols=2)

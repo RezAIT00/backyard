@@ -1,0 +1,85 @@
+{
+ "doors": [
+  {
+   "id": "KIT_A",
+   "hinge": [
+    -1.99,
+    5.88,
+    0.03
+   ],
+   "open": -100,
+   "parts": [
+    "KIT_doorA"
+   ],
+   "handles": [
+    {
+     "parts": [
+      "KIT_leverA"
+     ],
+     "pivot": [
+      -1.11,
+      5.83,
+      1.01
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "turn": 40
+    }
+   ],
+   "kind": "wood"
+  },
+  {
+   "id": "KIT_B",
+   "hinge": [
+    1.075,
+    8.0,
+    0.03
+   ],
+   "open": 92,
+   "both": true,
+   "parts": [
+    "KIT_doorB"
+   ],
+   "kind": "shop",
+   "autoclose": 4,
+   "weight": 2
+  },
+  {
+   "id": "KIT_S",
+   "hinge": [
+    -2.2,
+    11.04,
+    0.03
+   ],
+   "slide": [
+    -1.15,
+    0,
+    0
+   ],
+   "parts": [
+    "KIT_slide"
+   ],
+   "kind": "glass"
+  },
+  {
+   "id": "KIT_D",
+   "hinge": [
+    -3.5,
+    10.55,
+    0.6
+   ],
+   "slide": [
+    0.35,
+    0,
+    0
+   ],
+   "parts": [
+    "KIT_drawer"
+   ],
+   "kind": "drawer"
+  }
+ ]
+}

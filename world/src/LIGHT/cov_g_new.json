@@ -1,0 +1,379 @@
+{
+"out": "C:/Backyard/checks/LIGHT/cov_g_new",
+"settle": 200,
+"measure": 24,
+"profile": false,
+"shots": [
+{
+"name": "front_pic",
+"pos": [
+117.985,
+-275.806,
+-3.516
+],
+"fwd": [
+0.0466,
+-0.9988,
+-0.018
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": -2.6,
+"cmds": [
+"r.Lumen.Visualize 0"
+]
+},
+{
+"name": "front_cov",
+"pos": [
+117.985,
+-275.806,
+-3.516
+],
+"fwd": [
+0.0466,
+-0.9988,
+-0.018
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": -2.6,
+"cmds": [
+"r.Lumen.Visualize 5"
+]
+},
+{
+"name": "near_cov",
+"pos": [
+122.877,
+-288.141,
+-3.519
+],
+"fwd": [
+-0.7647,
+-0.6423,
+-0.0516
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": -2.6,
+"cmds": [
+"r.Lumen.Visualize 5"
+]
+},
+{
+"name": "door_cov",
+"pos": [
+118.298,
+-293.479,
+-3.487
+],
+"fwd": [
+0.10982704194930916,
+-0.988439399456201,
+-0.10452846326765347
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 5"
+]
+},
+{
+"name": "low_cov",
+"pos": [
+120.1533,
+-297.4988,
+-4.167
+],
+"fwd": [
+-0.5377965950952968,
+-0.8076194734032396,
+-0.24192189559966773
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 5"
+]
+},
+{
+"name": "low_pic",
+"pos": [
+120.1533,
+-297.4988,
+-4.167
+],
+"fwd": [
+-0.5377965950952968,
+-0.8076194734032396,
+-0.24192189559966773
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0"
+]
+},
+{
+"name": "veg_cov",
+"pos": [
+121.5999,
+-294.2189,
+-3.517
+],
+"fwd": [
+0.6798226380213056,
+-0.6487402874293592,
+-0.3420201433256687
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 5"
+]
+},
+{
+"name": "door_day",
+"pos": [
+118.298,
+-293.479,
+-3.487
+],
+"fwd": [
+0.10982704194930916,
+-0.988439399456201,
+-0.10452846326765347
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 0",
+"ShowFlag.SpotLights 0",
+"ShowFlag.RectLights 0",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+},
+{
+"name": "back_day",
+"pos": [
+120.33,
+-303.6167,
+-3.487
+],
+"fwd": [
+-0.11016299319829304,
+0.9914629485284351,
+-0.0697564737441253
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 0",
+"ShowFlag.SpotLights 0",
+"ShowFlag.RectLights 0",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+},
+{
+"name": "veg_day",
+"pos": [
+121.5999,
+-294.2189,
+-3.517
+],
+"fwd": [
+0.6798226380213056,
+-0.6487402874293592,
+-0.3420201433256687
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 0",
+"ShowFlag.SpotLights 0",
+"ShowFlag.RectLights 0",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+},
+{
+"name": "right_day",
+"pos": [
+117.3373,
+-297.5098,
+-3.567
+],
+"fwd": [
+-0.8354302206334119,
+-0.5087530639029271,
+-0.20791169081775934
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 0",
+"ShowFlag.SpotLights 0",
+"ShowFlag.RectLights 0",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+},
+{
+"name": "win_day",
+"pos": [
+118.552,
+-299.3871,
+-3.487
+],
+"fwd": [
+0.23099563278286636,
+0.9504811156532517,
+-0.20791169081775934
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 0",
+"ShowFlag.SpotLights 0",
+"ShowFlag.RectLights 0",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+},
+{
+"name": "door_all",
+"pos": [
+118.298,
+-293.479,
+-3.487
+],
+"fwd": [
+0.10982704194930916,
+-0.988439399456201,
+-0.10452846326765347
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 1",
+"ShowFlag.SpotLights 1",
+"ShowFlag.RectLights 1",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+},
+{
+"name": "back_all",
+"pos": [
+120.33,
+-303.6167,
+-3.487
+],
+"fwd": [
+-0.11016299319829304,
+0.9914629485284351,
+-0.0697564737441253
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.4,
+"cmds": [
+"r.Lumen.Visualize 0",
+"ShowFlag.PointLights 1",
+"ShowFlag.SpotLights 1",
+"ShowFlag.RectLights 1",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.DiffuseIndirect.Allow 1",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.LumenScene.Radiosity.ProbeSpacing 4"
+]
+}
+]
+}

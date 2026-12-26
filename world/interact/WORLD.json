@@ -1,0 +1,62 @@
+{
+ "things": [
+  {
+   "id": "WORLD_bench0",
+   "type": "sit",
+   "eye": [
+    144.95,
+    -15.79,
+    0.19354298489280097
+   ],
+   "yaw": -90.0,
+   "stand": [
+    144.95,
+    -16.49
+   ]
+  },
+  {
+   "id": "WORLD_bench1",
+   "type": "sit",
+   "eye": [
+    266.60693143594216,
+    -107.96822638686906,
+    -2.4338950146703553
+   ],
+   "yaw": -171.2,
+   "stand": [
+    265.91523805150615,
+    -108.07574504537752
+   ]
+  },
+  {
+   "id": "WORLD_timetable",
+   "type": "read",
+   "at": [
+    143.1,
+    -16.099999999999998,
+    0.4563427328737013
+   ],
+   "text": "Route 4, Town to Lake. The last bus left at 18:56, and it was not very full."
+  },
+  {
+   "id": "WORLD_notices",
+   "type": "read",
+   "at": [
+    146.1,
+    -16.099999999999998,
+    0.4385369913353514
+   ],
+   "text": "Lost: grey cat, answers to Biscuit when he feels like it."
+  },
+  {
+   "id": "WORLD_trail",
+   "type": "read",
+   "at": [
+    -26.925246062938157,
+    -292.6109415275475,
+    -4.860217889253489
+   ],
+   "text": "Mill Pond Path. Footbridge 0.2 mi, Mill Pond 0.4 mi, Orchard Lane 0.5 mi."
+  }
+ ]
+}

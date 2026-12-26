@@ -1,0 +1,303 @@
+{
+"out": "C:/Backyard/checks/LIGHT/kerb",
+"settle": 100,
+"measure": 1,
+"profile": false,
+"shots": [
+{
+"name": "base",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1"
+],
+"settle": 300
+},
+{
+"name": "hist100",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"r.TSR.History.ScreenPercentage 100"
+],
+"settle": 100
+},
+{
+"name": "taa",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"r.AntiAliasingMethod 2"
+],
+"settle": 100
+},
+{
+"name": "nopp",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"ShowFlag.PostProcessMaterial 0"
+],
+"settle": 100
+},
+{
+"name": "sharp0",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"r.Tonemapper.Sharpen 0"
+],
+"settle": 100
+},
+{
+"name": "flick0",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"r.TSR.ShadingRejection.Flickering 0"
+],
+"settle": 100
+},
+{
+"name": "none",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"r.AntiAliasingMethod 0"
+],
+"settle": 100
+},
+{
+"name": "contact0",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1",
+"r.ContactShadows 0"
+],
+"settle": 100
+},
+{
+"name": "base2",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"ev": -2.4,
+"cmds": [
+"r.TSR.History.ScreenPercentage 200",
+"r.AntiAliasingMethod 4",
+"ShowFlag.PostProcessMaterial 1",
+"r.Tonemapper.Sharpen -1",
+"r.TSR.RejectionAntiAliasingQuality 2",
+"r.TSR.ShadingRejection.Flickering 1",
+"r.Nanite.MaxPixelsPerEdge 1",
+"r.SceneColorFringeQuality 1",
+"r.ContactShadows 1"
+],
+"settle": 100
+}
+]
+}

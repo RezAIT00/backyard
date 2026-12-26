@@ -1,0 +1,2036 @@
+{
+"out": "C:/Backyard/checks/LIGHT/qp_store",
+"settle": 110,
+"measure": 10,
+"profile": false,
+"shots": [
+{
+"name": "aisle_base",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 300,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_loc4",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_adapt",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_chk",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 2",
+"r.Lumen.Reflections.DownsampleCheckerboard 1",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_rough3",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_gi2",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 2",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_int2",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 2",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 2",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_front0",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_mega",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 1",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_sp77",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 77",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_sp87",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 87",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_hist100",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 100",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "aisle_base2",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_base",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 300,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_loc4",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_adapt",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_chk",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 2",
+"r.Lumen.Reflections.DownsampleCheckerboard 1",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_rough3",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_gi2",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 2",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_int2",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 2",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 2",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_front0",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_mega",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 1",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_sp77",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 77",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_sp87",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 87",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_hist100",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 100",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "veg_base2",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 110,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+]
+},
+{
+"name": "outB_base",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 300,
+"ev": -0.4
+},
+{
+"name": "outB_loc4",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_adapt",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_chk",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 2",
+"r.Lumen.Reflections.DownsampleCheckerboard 1",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_rough3",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_gi2",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 2",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_int2",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 2",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 2",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_front0",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_mega",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 1",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_sp77",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 77",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_sp87",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 87",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_hist100",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 100",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "outB_base2",
+"pos": [
+118.2,
+-295.2,
+-3.4800000000000004
+],
+"fwd": [
+-0.05,
+1,
+-0.03
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -0.4
+},
+{
+"name": "stE_base",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 300,
+"ev": -2.2
+},
+{
+"name": "stE_loc4",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_adapt",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_chk",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 2",
+"r.Lumen.Reflections.DownsampleCheckerboard 1",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_rough3",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 0.3",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_gi2",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 2",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_int2",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 2",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 2",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_front0",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_mega",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 1",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_sp77",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 77",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_sp87",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 87",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_hist100",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 100",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+},
+{
+"name": "stE_base2",
+"pos": [
+112.3,
+-289.65,
+-3.4800000000000004
+],
+"fwd": [
+1,
+0.05,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 8",
+"r.Shadow.Virtual.SMRT.RayCountDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.ResolutionLodBiasDirectional -1.5",
+"r.Shadow.Virtual.ResolutionLodBiasDirectionalMoving -1.5",
+"r.Lumen.Reflections.DownsampleFactor 1",
+"r.Lumen.Reflections.DownsampleCheckerboard 0",
+"r.Lumen.Reflections.MaxRoughnessToTraceClamp 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1",
+"r.ScreenPercentage 100",
+"r.TSR.History.ScreenPercentage 200",
+"r.MegaLights.EnableForProject 0",
+"r.Lumen.Reflections.AsyncCompute 0"
+],
+"settle": 110,
+"ev": -2.2
+}
+]
+}

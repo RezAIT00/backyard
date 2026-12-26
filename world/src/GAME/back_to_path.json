@@ -1,0 +1,259 @@
+{
+"out": "C:/Backyard/checks/GAME/topath",
+"cues": [
+{
+"t": 1.0,
+"key": "Enter"
+},
+{
+"t": 5.0,
+"place": [
+-1.77,
+-0.45,
+0,
+90
+]
+},
+{
+"t": 5.8,
+"key": "R",
+"hold": 1.0,
+"say": "backdoor before"
+},
+{
+"t": 8.2,
+"shot": "backdoor_a.png",
+"say": "backdoor after"
+},
+{
+"t": 10.0,
+"shot": "backdoor_b.png",
+"say": "backdoor end"
+},
+{
+"t": 10.6,
+"place": [
+0,
+-0.7,
+0,
+90
+]
+},
+{
+"t": 11.4,
+"key": "R",
+"hold": 1.0,
+"say": "doorline before"
+},
+{
+"t": 13.8,
+"shot": "doorline_a.png",
+"say": "doorline after"
+},
+{
+"t": 15.6,
+"shot": "doorline_b.png",
+"say": "doorline end"
+},
+{
+"t": 16.2,
+"place": [
+0.9,
+0.6,
+-0.1,
+90
+]
+},
+{
+"t": 17.0,
+"key": "R",
+"hold": 1.0,
+"say": "outside before"
+},
+{
+"t": 19.4,
+"shot": "outside_a.png",
+"say": "outside after"
+},
+{
+"t": 21.2,
+"shot": "outside_b.png",
+"say": "outside end"
+},
+{
+"t": 21.8,
+"place": [
+1.2,
+-8.6,
+0,
+90
+]
+},
+{
+"t": 22.6,
+"key": "R",
+"hold": 1.0,
+"say": "frontdoor before"
+},
+{
+"t": 25.0,
+"shot": "frontdoor_a.png",
+"say": "frontdoor after"
+},
+{
+"t": 26.8,
+"shot": "frontdoor_b.png",
+"say": "frontdoor end"
+},
+{
+"t": 27.4,
+"place": [
+1.2,
+-9.9,
+-0.1,
+90
+]
+},
+{
+"t": 28.2,
+"key": "R",
+"hold": 1.0,
+"say": "front_out before"
+},
+{
+"t": 30.6,
+"shot": "front_out_a.png",
+"say": "front_out after"
+},
+{
+"t": 32.4,
+"shot": "front_out_b.png",
+"say": "front_out end"
+},
+{
+"t": 33.0,
+"place": [
+-6.4,
+-1.9,
+-0.2,
+90
+]
+},
+{
+"t": 33.8,
+"key": "R",
+"hold": 1.0,
+"say": "sidegate before"
+},
+{
+"t": 36.2,
+"shot": "sidegate_a.png",
+"say": "sidegate after"
+},
+{
+"t": 38.0,
+"shot": "sidegate_b.png",
+"say": "sidegate end"
+},
+{
+"t": 38.6,
+"place": [
+0.2,
+-7.2,
+0,
+90
+]
+},
+{
+"t": 39.4,
+"key": "R",
+"hold": 1.0,
+"say": "hall before"
+},
+{
+"t": 41.8,
+"shot": "hall_a.png",
+"say": "hall after"
+},
+{
+"t": 43.6,
+"shot": "hall_b.png",
+"say": "hall end"
+},
+{
+"t": 44.2,
+"place": [
+5,
+9,
+-0.2,
+90
+]
+},
+{
+"t": 45.0,
+"key": "R",
+"hold": 1.0,
+"say": "lawn before"
+},
+{
+"t": 47.4,
+"shot": "lawn_a.png",
+"say": "lawn after"
+},
+{
+"t": 49.2,
+"shot": "lawn_b.png",
+"say": "lawn end"
+},
+{
+"t": 49.8,
+"place": [
+12,
+-23,
+-0.27,
+90
+]
+},
+{
+"t": 50.6,
+"key": "R",
+"hold": 1.0,
+"say": "street before"
+},
+{
+"t": 53.0,
+"shot": "street_a.png",
+"say": "street after"
+},
+{
+"t": 54.8,
+"shot": "street_b.png",
+"say": "street end"
+},
+{
+"t": 55.4,
+"place": [
+3.1,
+-1.5,
+0,
+90
+]
+},
+{
+"t": 56.2,
+"key": "R",
+"hold": 1.0,
+"say": "kitchen before"
+},
+{
+"t": 58.6,
+"shot": "kitchen_a.png",
+"say": "kitchen after"
+},
+{
+"t": 60.4,
+"shot": "kitchen_b.png",
+"say": "kitchen end"
+}
+]
+}

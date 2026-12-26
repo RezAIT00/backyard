@@ -1,0 +1,1267 @@
+{
+"out": "C:/Backyard/checks/LIGHT/hallm",
+"settle": 70,
+"measure": 5,
+"shots": [
+{
+"name": "in00",
+"pos": [
+1.2,
+-13.858,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 240,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in01",
+"pos": [
+1.2,
+-13.358,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in02",
+"pos": [
+1.2,
+-12.858,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in03",
+"pos": [
+1.2,
+-12.358,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in04",
+"pos": [
+1.2,
+-11.858,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in05",
+"pos": [
+1.2,
+-11.358,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in06",
+"pos": [
+1.2,
+-10.858,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in07",
+"pos": [
+1.2,
+-10.358,
+1.35
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in08",
+"pos": [
+1.2,
+-9.858,
+1.4
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in09",
+"pos": [
+1.2,
+-9.358,
+1.456
+],
+"fwd": [
+0.0,
+0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in10",
+"pos": [
+1.2,
+-8.858,
+1.512
+],
+"fwd": [
+-0.0695,
+0.9958,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in11",
+"pos": [
+1.2,
+-8.358,
+1.568
+],
+"fwd": [
+-0.3331,
+0.941,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in12",
+"pos": [
+1.186,
+-7.861,
+1.62
+],
+"fwd": [
+-0.8537,
+0.5174,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in13",
+"pos": [
+1.015,
+-7.391,
+1.62
+],
+"fwd": [
+-0.9292,
+0.3648,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in14",
+"pos": [
+0.543,
+-7.35,
+1.62
+],
+"fwd": [
+-0.6281,
+0.7759,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in15",
+"pos": [
+0.142,
+-7.204,
+1.62
+],
+"fwd": [
+-0.2363,
+0.9698,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in16",
+"pos": [
+-0.044,
+-6.74,
+1.62
+],
+"fwd": [
+-0.1096,
+0.9922,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in17",
+"pos": [
+-0.125,
+-6.252,
+1.62
+],
+"fwd": [
+-0.0366,
+0.9975,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in18",
+"pos": [
+-0.161,
+-5.753,
+1.62
+],
+"fwd": [
+0.0847,
+0.9946,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in19",
+"pos": [
+-0.196,
+-5.254,
+1.62
+],
+"fwd": [
+0.2039,
+0.9772,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "in20",
+"pos": [
+-0.103,
+-4.765,
+1.62
+],
+"fwd": [
+0.2165,
+0.9744,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out00",
+"pos": [
+0.2,
+-3.4,
+1.62
+],
+"fwd": [
+-0.2165,
+-0.9744,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 240,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out01",
+"pos": [
+0.092,
+-3.888,
+1.62
+],
+"fwd": [
+-0.2165,
+-0.9744,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out02",
+"pos": [
+-0.017,
+-4.376,
+1.62
+],
+"fwd": [
+-0.1326,
+-0.9894,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out03",
+"pos": [
+-0.125,
+-4.864,
+1.62
+],
+"fwd": [
+-0.0112,
+-0.9981,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out04",
+"pos": [
+-0.189,
+-5.356,
+1.62
+],
+"fwd": [
+0.0712,
+-0.9957,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out05",
+"pos": [
+-0.153,
+-5.854,
+1.62
+],
+"fwd": [
+0.1862,
+-0.9807,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out06",
+"pos": [
+-0.117,
+-6.353,
+1.62
+],
+"fwd": [
+0.4199,
+-0.9056,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out07",
+"pos": [
+-0.006,
+-6.834,
+1.62
+],
+"fwd": [
+0.8538,
+-0.5172,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out08",
+"pos": [
+0.179,
+-7.299,
+1.62
+],
+"fwd": [
+0.9268,
+-0.3707,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out09",
+"pos": [
+0.645,
+-7.35,
+1.62
+],
+"fwd": [
+0.5646,
+-0.8232,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out10",
+"pos": [
+1.049,
+-7.486,
+1.62
+],
+"fwd": [
+0.127,
+-0.9901,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out11",
+"pos": [
+1.2,
+-7.96,
+1.613
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out12",
+"pos": [
+1.2,
+-8.46,
+1.557
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out13",
+"pos": [
+1.2,
+-8.96,
+1.501
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out14",
+"pos": [
+1.2,
+-9.46,
+1.445
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out15",
+"pos": [
+1.2,
+-9.96,
+1.388
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out16",
+"pos": [
+1.2,
+-10.46,
+1.35
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out17",
+"pos": [
+1.2,
+-10.96,
+1.35
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out18",
+"pos": [
+1.2,
+-11.46,
+1.35
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out19",
+"pos": [
+1.2,
+-11.96,
+1.35
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+},
+{
+"name": "out20",
+"pos": [
+1.2,
+-12.46,
+1.35
+],
+"fwd": [
+0.0,
+-0.9982,
+-0.0599
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0,
+"open": [
+"HOUSE_front",
+"HOUSE_back"
+],
+"settle": 70,
+"cmds": [
+"r.BufferVisualizationDumpFrames 1",
+"r.BufferVisualizationDumpFramesAsHDR 1",
+"r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal"
+]
+}
+]
+}

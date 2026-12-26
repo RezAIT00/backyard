@@ -1,0 +1,33 @@
+{
+ "things": [
+  {
+   "type": "look",
+   "parts": [
+    "CAFE_bell"
+   ],
+   "text": "A brass counter bell. It has been polished by a thousand impatient fingers.",
+   "hold": 0.3
+  },
+  {
+   "type": "read",
+   "at": [
+    198.5448,
+    -262.6588,
+    -4.585
+   ],
+   "text": "THE VALLEY CLARION\n\nBandstand to be green again. The winning shade was found under eleven layers of paint by a retired decorator with a pocket knife.\n\nClock starts by itself. It is four minutes slow. The manager has asked the public not to interfere.",
+   "prompt": "Read the paper"
+  },
+  {
+   "type": "read",
+   "at": [
+    199.637,
+    -258.1808,
+    -2.735
+   ],
+   "text": "Coffee, tea and other comforts.\n\nToday's soup: leek & potato\nToday's cake: cherry pie\nToday's weather: look outside",
+   "prompt": "Read the menu",
+   "reach": 4
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+#!/bin/bash
+# ue.sh script.py args...    runs a Python script inside the Unreal editor without a window, through the machine queue. Prints only our own lines (start them with "BY ") and errors. Full log: ue_SCRIPT_ARG1.log
+export MSYS2_ARG_CONV_EXCL='*'; E=$(cygpath -m "/c/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Cmd.exe"); T="$HOME/demos/backyard-pov/unreal/tools"; W=$(cygpath -m "$T"); P=$(cygpath -m "$HOME/demos/backyard-pov/unreal/Backyard/Backyard.uproject"); L="$T/ue_${1%.py}_$2.log"; s="$W/$1"; shift
+python "$W/q.py" ue --max ${MAXS:-1500} -- "$E" "$P" -run=pythonscript "-script=$s $*" -unattended -nosplash -nopause -stdout -FullStdOutLogOutput > "$L" 2>&1; echo "exit $?"; grep -E "LogBy|BY |LogPython: Error|Fatal|Assertion failed|^\[q\]" "$L" | sed -E 's/^\[[^]]*\]\[ *[0-9]*\]//' | cut -c1-260 | tail -${TAIL:-25}
+N=$(grep -oE "LogSavePackage: Error: Error saving '[^']*'" "$L" | sed -E "s/.*Content.//;s/'//" | sort -u); [ -n "$N" ] && echo "!! NOT SAVED, the old files are still there (another job had them open, python held.py names it): $(echo $N | cut -c1-500)"; true

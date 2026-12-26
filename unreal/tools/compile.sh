@@ -1,0 +1,3 @@
+#!/bin/bash
+# compile.sh [Development|Shipping]   only checks that the C++ compiles, with the Windows game as target. Goes through the queue only for its memory. Run it before build.sh. Only GAME
+export MSYS2_ARG_CONV_EXCL='*'; python "$(cygpath -m "$HOME/demos/backyard-pov/unreal/tools/q.py")" cc --max 900 -- cmd.exe /c "C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Build\\BatchFiles\\Build.bat" Backyard Win64 ${1:-Development} "-Project=$(cygpath -w $HOME/demos/backyard-pov/unreal/Backyard/Backyard.uproject)" -WaitMutex -MaxParallelActions=5 2>&1 | grep -E "error|Result|fatal|Total exec|Source.Backyard.*warning" | grep -v "Engine.Source.*C4996" | sort -u | cut -c1-300 | head -40

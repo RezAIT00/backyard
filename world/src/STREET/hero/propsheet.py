@@ -1,0 +1,4 @@
+import bpy, sys, math; sys.path[:0] = ["C:/Backyard/world/src/SHOPS", "C:/Backyard/unreal/tools"]
+import bring, numpy as np
+K = "painted_wooden_bench painted_wooden_chair_01 painted_wooden_chair_02 side_table_01 small_wooden_table_01 planter_pot_clay potted_plant_01 potted_plant_02 potted_plant_04 watering_can_metal_01 wicker_basket_01 wooden_broom plastic_broom rubber_boots garden_hose_wall_mounted_01 metal_trash_can trashbag wooden_ladder wooden_ladder_02 wooden_crate_01 garden_gloves_01 seeding_tray_01 compost_bags exterior_aircon_unit propane_tank rusted_spade_01 wooden_bucket_01 metal_toolbox planter_box_01 folding_wooden_stool wooden_stool_01 dustpan cardboard_box_01 plastic_crate_01 hand_truck Rockingchair_01 WoodenChair_01 metal_jerrycan_green standing_chalkboard_01 weed_plant_02".split()
+bring.sheet("C:/Backyard/checks/STREET/tmp/ph_props.jpg", ["ph:" + k for k in K], 8)

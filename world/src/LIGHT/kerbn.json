@@ -1,0 +1,131 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/kerbn",
+ "settle": 200,
+ "measure": 30,
+ "shots": [
+  {
+   "name": "wide_nan1",
+   "pos": [
+    112.0,
+    -288.75,
+    -3.561
+   ],
+   "fwd": [
+    0.3849,
+    -0.1746,
+    -0.9063
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 72,
+   "cmds": [
+    "r.AntiAliasingMethod 4",
+    "r.ScreenPercentage 100",
+    "r.TemporalAASamples 8",
+    "r.TSR.History.SampleCount 16",
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal",
+    "r.Nanite 1"
+   ],
+   "settle": 300,
+   "ev": -2.4
+  },
+  {
+   "name": "near_nan1",
+   "pos": [
+    112.43117048063819,
+    -288.6153858445833,
+    -4.787717368086148
+   ],
+   "fwd": [
+    0.3298338405755432,
+    0.10297621444589701,
+    -0.9384058486974491
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 40,
+   "cmds": [
+    "r.AntiAliasingMethod 4",
+    "r.ScreenPercentage 100",
+    "r.TemporalAASamples 8",
+    "r.TSR.History.SampleCount 16",
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal",
+    "r.Nanite 1"
+   ],
+   "settle": 150,
+   "ev": -2.4
+  },
+  {
+   "name": "wide_nan0",
+   "pos": [
+    112.0,
+    -288.75,
+    -3.561
+   ],
+   "fwd": [
+    0.3849,
+    -0.1746,
+    -0.9063
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 72,
+   "cmds": [
+    "r.AntiAliasingMethod 4",
+    "r.ScreenPercentage 100",
+    "r.TemporalAASamples 8",
+    "r.TSR.History.SampleCount 16",
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal",
+    "r.Nanite 0"
+   ],
+   "settle": 300,
+   "ev": -2.4
+  },
+  {
+   "name": "near_nan0",
+   "pos": [
+    112.43117048063819,
+    -288.6153858445833,
+    -4.787717368086148
+   ],
+   "fwd": [
+    0.3298338405755432,
+    0.10297621444589701,
+    -0.9384058486974491
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 40,
+   "cmds": [
+    "r.AntiAliasingMethod 4",
+    "r.ScreenPercentage 100",
+    "r.TemporalAASamples 8",
+    "r.TSR.History.SampleCount 16",
+    "r.BufferVisualizationDumpFrames 1",
+    "r.BufferVisualizationDumpFramesAsHDR 1",
+    "r.BufferVisualizationOverviewTargets BaseColor,SceneColor,PreTonemapHDRColor,WorldNormal",
+    "r.Nanite 0"
+   ],
+   "settle": 150,
+   "ev": -2.4
+  }
+ ]
+}

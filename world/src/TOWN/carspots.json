@@ -1,0 +1,74 @@
+[
+ {
+  "id": "park_f0",
+  "x": 109.903,
+  "y": -296.173,
+  "z": -5.388,
+  "rz": 186.34,
+  "note": "car park, front row, nose to the street"
+ },
+ {
+  "id": "park_f2",
+  "x": 104.5,
+  "y": -296.773,
+  "z": -5.406,
+  "rz": 186.34,
+  "note": "car park, front row, nose to the street"
+ },
+ {
+  "id": "park_f7",
+  "x": 90.992,
+  "y": -298.274,
+  "z": -5.48,
+  "rz": 186.34,
+  "note": "car park, front row, nose to the street"
+ },
+ {
+  "id": "park_b1",
+  "x": 109.023,
+  "y": -312.872,
+  "z": -5.651,
+  "rz": 6.34,
+  "note": "car park, back row, nose to the back"
+ },
+ {
+  "id": "park_b2",
+  "x": 106.322,
+  "y": -313.172,
+  "z": -5.656,
+  "rz": 6.34,
+  "note": "car park, back row, nose to the back"
+ },
+ {
+  "id": "park_b4",
+  "x": 100.919,
+  "y": -313.772,
+  "z": -5.633,
+  "rz": 6.34,
+  "note": "car park, back row, nose to the back"
+ },
+ {
+  "id": "park_b5",
+  "x": 98.217,
+  "y": -314.073,
+  "z": -5.679,
+  "rz": 6.34,
+  "note": "car park, back row, nose to the back"
+ },
+ {
+  "id": "park_b7",
+  "x": 92.814,
+  "y": -314.673,
+  "z": -5.757,
+  "rz": 6.34,
+  "note": "car park, back row, nose to the back"
+ },
+ {
+  "id": "station_side",
+  "x": 26.541,
+  "y": -318.465,
+  "z": -5.932,
+  "rz": 6.34,
+  "note": "petrol station, beside the office"
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "map": {
+  "bed_main": "dirt",
+  "bed_house": "dirt",
+  "vegsoil": "dirt",
+  "potsoil": "dirt",
+  "vegbox": "planks",
+  "chips": "leaves",
+  "shed_step": "concrete",
+  "pavers": "stone",
+  "spare_slabs": "stone",
+  "butt_blocks": "concrete",
+  "side_stone": "stone",
+  "junk_timber": "planks",
+  "crate": "planks",
+  "compost_heap": "dirt",
+  "shed_liner": "planks",
+  "pot_": "stone"
+ }
+}

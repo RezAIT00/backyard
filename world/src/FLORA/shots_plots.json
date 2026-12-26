@@ -1,0 +1,776 @@
+{
+ "out": "C:/Backyard/checks/FLORA/plots",
+ "settle": 110,
+ "measure": 60,
+ "profile": true,
+ "shots": [
+  {
+   "name": "warm",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "ShowFlag.DynamicShadows 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "empty_edge",
+   "pos": [
+    0.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "empty_in",
+   "pos": [
+    0.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_edge",
+   "pos": [
+    600.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_in",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "wild_edge",
+   "pos": [
+    1200.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "wild_in",
+   "pos": [
+    1200.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "meadow_edge",
+   "pos": [
+    1800.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "meadow_in",
+   "pos": [
+    1800.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees_edge",
+   "pos": [
+    2400.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees_in",
+   "pos": [
+    2400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_edge",
+   "pos": [
+    3000.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_in",
+   "pos": [
+    3000.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "bushes_edge",
+   "pos": [
+    3600.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "bushes_in",
+   "pos": [
+    3600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "ferns_edge",
+   "pos": [
+    4200.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "ferns_in",
+   "pos": [
+    4200.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "flowers_edge",
+   "pos": [
+    4800.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "flowers_in",
+   "pos": [
+    4800.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_edge",
+   "pos": [
+    5400.0,
+    -54,
+    1.68
+   ],
+   "fwd": [
+    0.05,
+    1,
+    -0.03
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_in",
+   "pos": [
+    5400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_in.base",
+   "pos": [
+    3000.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_in.base",
+   "pos": [
+    5400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_in.base",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_in.wind0",
+   "pos": [
+    3000.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.ProgrammableRaster 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_in.wind0",
+   "pos": [
+    5400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.ProgrammableRaster 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_in.wind0",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.ProgrammableRaster 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_in.px2",
+   "pos": [
+    3000.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.ProgrammableRaster 1",
+    "r.Nanite.MaxPixelsPerEdge 2"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_in.px2",
+   "pos": [
+    5400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.ProgrammableRaster 1",
+    "r.Nanite.MaxPixelsPerEdge 2"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_in.px2",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.ProgrammableRaster 1",
+    "r.Nanite.MaxPixelsPerEdge 2"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_in.vsm+1",
+   "pos": [
+    3000.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.MaxPixelsPerEdge 1",
+    "r.Shadow.Virtual.ResolutionLodBiasDirectional 1"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_in.vsm+1",
+   "pos": [
+    5400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.MaxPixelsPerEdge 1",
+    "r.Shadow.Virtual.ResolutionLodBiasDirectional 1"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_in.vsm+1",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "r.Nanite.MaxPixelsPerEdge 1",
+    "r.Shadow.Virtual.ResolutionLodBiasDirectional 1"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "trees+mown_in.sh0",
+   "pos": [
+    3000.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "ShowFlag.DynamicShadows 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "creek_wood_in.sh0",
+   "pos": [
+    5400.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "ShowFlag.DynamicShadows 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  },
+  {
+   "name": "mown_in.sh0",
+   "pos": [
+    600.5,
+    -3,
+    1.68
+   ],
+   "fwd": [
+    0.4,
+    1,
+    0
+   ],
+   "cmds": [
+    "ShowFlag.DynamicShadows 0"
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "ev": -2.6
+  }
+ ]
+}

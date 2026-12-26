@@ -1,0 +1,22 @@
+{
+ "doors": [
+  {
+   "id": "YARD_sidegate",
+   "hinge": [
+    -6.944,
+    -0.156,
+    -0.19
+   ],
+   "open": -100,
+   "parts": [
+    "YARD_sidegate_gate",
+    "YARD_sidegate_gate_iron",
+    "YARD_sidegate_latch",
+    "YARD_sidegate_pull"
+   ],
+   "kind": "gate",
+   "prompt": "Open the gate",
+   "weight": 1.1
+  }
+ ]
+}

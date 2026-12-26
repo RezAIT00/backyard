@@ -1,0 +1,3 @@
+#!/bin/bash
+# h.sh PATCH [names..]   standard pictures of a hero patch in Cycles + sheet
+cd ~/demos/backyard-pov/world/src/FLORA; python looks.py; P=$1; shift; cd ../../../unreal/tools; ./bl.sh - ../../world/src/FLORA/cyc.py ../../world/src/FLORA/job_$P.json w=${W:-960} s=${S:-48} "$@" 2>&1 | grep -E "^CY|Error|missing|error" | cut -c1-300; cd ../../checks/FLORA; F=""; for n in $(python -c "import json;print(*[s['name'] for s in json.load(open('../../world/src/FLORA/job_$P.json'))['shots']])"); do { [ $# = 0 ] || [[ " $* " == *" $n "* ]]; } && F="$F cy/$P/$n.jpg"; done; python ../../world/src/FLORA/mont.py cy/_$P.jpg 2 960 $F

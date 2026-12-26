@@ -1,0 +1,5 @@
+#!/bin/bash
+# game_long.sh FOLDER [cues.json]    GAME: long play of a finished game, 30 changes House <-> Store in one go (world/src/GAME/long.py 30, "long.py read" prints the seconds of each). SND= in front: with sound. Memory of the card and of the game every 5 s: checks/GAME/long/mem.txt. Start: python q.py ue --max 1500 -- "C:/Program Files/Git/bin/bash.exe" game_long.sh Both
+export MSYS2_ARG_CONV_EXCL='*'; R=C:/Backyard; O=$R/checks/GAME/long; mkdir -p $O; rm -f $O/*.png $O/mem.txt; rm -rf "$LOCALAPPDATA/Backyard/Saved_Robot"
+timeout 1400 "$R/build/$1/Windows/Backyard.exe" -ByPlay=${2:-$R/world/src/GAME/lng_00.json} -saveddirsuffix=Robot -RenderOffscreen -windowed -ForceRes ${SND--nosound} -unattended -ResX=2560 -ResY=1440 > /dev/null 2>&1 & P=$!
+while kill -0 $P 2>/dev/null; do echo "$(date +%H:%M:%S) card $(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits) MB, game $(tasklist //FI 'IMAGENAME eq Backyard-Win64-Shipping.exe' //FO CSV //NH 2>/dev/null | tr -d '",K' | awk '{print $NF}' | head -1)" >> $O/mem.txt; sleep 5; done; wait $P; echo "exit $?"

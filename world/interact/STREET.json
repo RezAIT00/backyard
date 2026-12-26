@@ -1,0 +1,865 @@
+{
+"things": [
+{
+"id": "STREET_bell_N1_0",
+"type": "read",
+"at": [
+-73.19,
+-9.63,
+0.85
+],
+"text": "Somewhere inside a radio is playing. Nobody answers.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N2_0",
+"type": "read",
+"at": [
+-51.47,
+-10.53,
+1.12
+],
+"text": "You ring. A clock ticks behind the door.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N3_0",
+"type": "read",
+"at": [
+-35.09,
+-8.73,
+1.34
+],
+"text": "No answer. The kettle inside clicks off.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_A_0",
+"type": "read",
+"at": [
+-19.22,
+-9.76,
+1.26
+],
+"text": "The bell works. The house stays quiet.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_B_0",
+"type": "read",
+"at": [
+17.33,
+0.63,
+1.15
+],
+"text": "No answer. There is a smell of toast.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N5_0",
+"type": "read",
+"at": [
+41.7,
+-9.83,
+1.37
+],
+"text": "You ring. A child shouts that somebody is at the door. Nobody opens.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N6_0",
+"type": "read",
+"at": [
+63.19,
+-8.23,
+1.27
+],
+"text": "You ring. A dog barks twice, then thinks better of it.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N7_0",
+"type": "read",
+"at": [
+83.83,
+-10.23,
+1.04
+],
+"text": "You ring. A curtain upstairs moves, or it does not.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N8_0",
+"type": "read",
+"at": [
+109.35,
+-8.93,
+0.9
+],
+"text": "A note on the door frame: back at six.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N9_0",
+"type": "read",
+"at": [
+130.31,
+-10.43,
+0.95
+],
+"text": "You ring. Nobody comes.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N10_0",
+"type": "read",
+"at": [
+151.22,
+-8.13,
+1.23
+],
+"text": "Somewhere inside a radio is playing. Nobody answers.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N11_0",
+"type": "read",
+"at": [
+174.49,
+-9.93,
+0.69
+],
+"text": "You ring. A clock ticks behind the door.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N12_0",
+"type": "read",
+"at": [
+200.69,
+-8.93,
+0.24
+],
+"text": "No answer. The kettle inside clicks off.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_N13_0",
+"type": "read",
+"at": [
+249.8,
+-10.08,
+0.47
+],
+"text": "The bell works. The house stays quiet.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S1_0",
+"type": "read",
+"at": [
+-84.47,
+-33.46,
+0.74
+],
+"text": "The shop has been shut for a long time.",
+"reach": 1.7,
+"prompt": "Look"
+},
+{
+"id": "STREET_bell_S1_1",
+"type": "read",
+"at": [
+-90.67,
+-31.82,
+0.66
+],
+"text": "The shop has been shut for a long time.",
+"reach": 1.7,
+"prompt": "Look"
+},
+{
+"id": "STREET_bell_S2_0",
+"type": "read",
+"at": [
+-65.07,
+-35.57,
+1.26
+],
+"text": "No answer. There is a smell of toast.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S3_0",
+"type": "read",
+"at": [
+-43.63,
+-36.57,
+1.19
+],
+"text": "You ring. A child shouts that somebody is at the door. Nobody opens.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S4_0",
+"type": "read",
+"at": [
+-25.48,
+-35.17,
+1.23
+],
+"text": "You ring. A dog barks twice, then thinks better of it.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S5_0",
+"type": "read",
+"at": [
+-1.29,
+-35.97,
+1.42
+],
+"text": "You ring. A curtain upstairs moves, or it does not.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S6_0",
+"type": "read",
+"at": [
+21.8,
+-34.97,
+1.22
+],
+"text": "A note on the door frame: back at six.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S8_0",
+"type": "read",
+"at": [
+76.69,
+-35.97,
+0.98
+],
+"text": "You ring. Nobody comes.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S9_0",
+"type": "read",
+"at": [
+98.08,
+-35.27,
+0.67
+],
+"text": "Somewhere inside a radio is playing. Nobody answers.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S10_0",
+"type": "read",
+"at": [
+121.53,
+-36.97,
+0.55
+],
+"text": "Mind the wet paint.",
+"reach": 1.7,
+"prompt": "Look"
+},
+{
+"id": "STREET_bell_S11_0",
+"type": "read",
+"at": [
+144.94,
+-35.57,
+0.4
+],
+"text": "You ring. A clock ticks behind the door.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S12_0",
+"type": "read",
+"at": [
+168.97,
+-36.57,
+0.5
+],
+"text": "No answer. The kettle inside clicks off.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S13_0",
+"type": "read",
+"at": [
+193.91,
+-35.17,
+0.13
+],
+"text": "The bell works. The house stays quiet.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_S14_0",
+"type": "read",
+"at": [
+237.18,
+-39.27,
+-0.16
+],
+"text": "A list of times for the choir and the jumble sale. The door is locked.",
+"reach": 1.7,
+"prompt": "Look"
+},
+{
+"id": "STREET_bell_E1_0",
+"type": "read",
+"at": [
+276.81,
+-54.04,
+-0.37
+],
+"text": "No answer. There is a smell of toast.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E2_0",
+"type": "read",
+"at": [
+281.12,
+-77.06,
+-0.8
+],
+"text": "You ring. A child shouts that somebody is at the door. Nobody opens.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E3_0",
+"type": "read",
+"at": [
+285.92,
+-95.55,
+-1.29
+],
+"text": "You ring. A dog barks twice, then thinks better of it.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E4_0",
+"type": "read",
+"at": [
+287.07,
+-117.91,
+-1.64
+],
+"text": "You ring. A curtain upstairs moves, or it does not.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E5_0",
+"type": "read",
+"at": [
+289.76,
+-140.46,
+-1.94
+],
+"text": "A note on the door frame: back at six.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E6_0",
+"type": "read",
+"at": [
+292.57,
+-163.02,
+-2.23
+],
+"text": "You ring. Nobody comes.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E7_0",
+"type": "read",
+"at": [
+294.93,
+-180.3,
+-2.54
+],
+"text": "Somewhere inside a radio is playing. Nobody answers.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E7_1",
+"type": "read",
+"at": [
+295.2,
+-181.78,
+-2.54
+],
+"text": "You ring. A clock ticks behind the door.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_E8_0",
+"type": "read",
+"at": [
+297.77,
+-200.6,
+-2.33
+],
+"text": "No answer. The kettle inside clicks off.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_K1_0",
+"type": "read",
+"at": [
+-78.23,
+14.19,
+0.99
+],
+"text": "The bell works. The house stays quiet.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_K2_0",
+"type": "read",
+"at": [
+-77.63,
+35.15,
+1.36
+],
+"text": "No answer. There is a smell of toast.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_C1_0",
+"type": "read",
+"at": [
+-20.01,
+41.67,
+1.75
+],
+"text": "You ring. A child shouts that somebody is at the door. Nobody opens.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_C2_0",
+"type": "read",
+"at": [
+3.89,
+40.11,
+1.57
+],
+"text": "You ring. A dog barks twice, then thinks better of it.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_C3_0",
+"type": "read",
+"at": [
+19.83,
+41.99,
+1.7
+],
+"text": "You ring. A curtain upstairs moves, or it does not.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_C0_0",
+"type": "read",
+"at": [
+-37.04,
+41.26,
+1.63
+],
+"text": "A note on the door frame: back at six.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_C4_0",
+"type": "read",
+"at": [
+36.91,
+42.69,
+1.78
+],
+"text": "You ring. Nobody comes.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_C5_0",
+"type": "read",
+"at": [
+53.69,
+40.73,
+1.91
+],
+"text": "Somewhere inside a radio is playing. Nobody answers.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D0_0",
+"type": "read",
+"at": [
+-66.09,
+59.42,
+1.47
+],
+"text": "You ring. A clock ticks behind the door.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D1_0",
+"type": "read",
+"at": [
+-49.17,
+60.98,
+1.28
+],
+"text": "No answer. The kettle inside clicks off.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D2_0",
+"type": "read",
+"at": [
+-28.3,
+62.18,
+1.27
+],
+"text": "The bell works. The house stays quiet.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D3_0",
+"type": "read",
+"at": [
+-11.18,
+64.43,
+1.28
+],
+"text": "No answer. There is a smell of toast.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D4_0",
+"type": "read",
+"at": [
+8.54,
+61.63,
+1.34
+],
+"text": "You ring. A child shouts that somebody is at the door. Nobody opens.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D5_0",
+"type": "read",
+"at": [
+25.31,
+63.97,
+1.55
+],
+"text": "You ring. A dog barks twice, then thinks better of it.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_D6_0",
+"type": "read",
+"at": [
+44.34,
+62.55,
+1.47
+],
+"text": "You ring. A curtain upstairs moves, or it does not.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_X1_0",
+"type": "read",
+"at": [
+-115.92,
+-9.43,
+0.42
+],
+"text": "A note on the door frame: back at six.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_X2_0",
+"type": "read",
+"at": [
+-144.66,
+-10.39,
+-0.28
+],
+"text": "You ring. Nobody comes.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_bell_X3_0",
+"type": "read",
+"at": [
+-118.31,
+-35.77,
+0.69
+],
+"text": "Somewhere inside a radio is playing. Nobody answers.",
+"reach": 1.7,
+"prompt": "Ring",
+"sound": "/Game/SOUND/Doors/S_bell_01"
+},
+{
+"id": "STREET_seat0_0",
+"type": "sit",
+"eye": [
+51.91,
+-41.62,
+0.54
+],
+"yaw": 101,
+"pitch": -3,
+"stand": [
+51.76,
+-40.88
+]
+},
+{
+"id": "STREET_seat0_1",
+"type": "sit",
+"eye": [
+51.09,
+-41.78,
+0.54
+],
+"yaw": 101,
+"pitch": -3,
+"stand": [
+50.94,
+-41.05
+]
+},
+{
+"id": "STREET_seat1_0",
+"type": "sit",
+"eye": [
+40.77,
+-36.1,
+0.75
+],
+"yaw": 61,
+"pitch": -3,
+"stand": [
+41.13,
+-35.44
+]
+},
+{
+"id": "STREET_seat1_1",
+"type": "sit",
+"eye": [
+40.03,
+-35.7,
+0.75
+],
+"yaw": 61,
+"pitch": -3,
+"stand": [
+40.39,
+-35.04
+]
+},
+{
+"id": "STREET_seat2_0",
+"type": "sit",
+"eye": [
+61.27,
+-43.19,
+0.47
+],
+"yaw": 170,
+"pitch": -3,
+"stand": [
+60.53,
+-43.06
+]
+},
+{
+"id": "STREET_seat2_1",
+"type": "sit",
+"eye": [
+61.13,
+-44.01,
+0.47
+],
+"yaw": 170,
+"pitch": -3,
+"stand": [
+60.39,
+-43.89
+]
+},
+{
+"id": "STREET_seat3_0",
+"type": "sit",
+"eye": [
+236.37,
+-37.8,
+-0.61
+],
+"yaw": 45,
+"pitch": -3,
+"stand": [
+236.9,
+-37.27
+]
+},
+{
+"id": "STREET_seat3_1",
+"type": "sit",
+"eye": [
+235.78,
+-37.2,
+-0.61
+],
+"yaw": 45,
+"pitch": -3,
+"stand": [
+236.31,
+-36.67
+]
+},
+{
+"id": "STREET_seat4_0",
+"type": "sit",
+"eye": [
+240.9,
+-42.32,
+-0.85
+],
+"yaw": 45,
+"pitch": -3,
+"stand": [
+241.43,
+-41.79
+]
+},
+{
+"id": "STREET_seat4_1",
+"type": "sit",
+"eye": [
+240.3,
+-41.73,
+-0.85
+],
+"yaw": 45,
+"pitch": -3,
+"stand": [
+240.83,
+-41.2
+]
+}
+]
+}

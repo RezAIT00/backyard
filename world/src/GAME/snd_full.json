@@ -1,0 +1,30 @@
+{
+"out": "C:/Backyard/checks/GAME/sound/full",
+"cues": [
+{
+"t": 1.5,
+"key": "Down",
+"say": "Down"
+},
+{
+"t": 2.2,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 3,
+"key": "Enter",
+"say": "still full"
+},
+{
+"t": 4.5,
+"key": "Enter",
+"say": "room now"
+},
+{
+"t": 36,
+"shot": "menu.png",
+"say": "menu"
+}
+]
+}

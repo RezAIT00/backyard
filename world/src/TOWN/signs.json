@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "bank",
+  "name": "Harrow Valley Savings",
+  "trade": "bank",
+  "number": "141",
+  "year": 1915,
+  "paint": null,
+  "fascia": {
+   "film_center": [
+    110.311,
+    -274.6458,
+    -0.924
+   ],
+   "width": 10.87,
+   "height": 1.63
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    115.8521,
+    -273.9296,
+    0.511
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "bookshop",
+  "name": "",
+  "trade": "SHOP",
+  "number": "137",
+  "year": 1898,
+  "paint": "green",
+  "fascia": {
+   "film_center": [
+    99.911,
+    -275.8014,
+    -1.412
+   ],
+   "width": 8.06,
+   "height": 0.78
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    104.0521,
+    -275.2407,
+    -0.402
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "toys",
+  "name": "Pinwheel Toys",
+  "trade": "toys",
+  "number": "133",
+  "year": 1909,
+  "paint": "oxblood",
+  "fascia": {
+   "film_center": [
+    90.011,
+    -276.9014,
+    -1.489
+   ],
+   "width": 9.87,
+   "height": 0.73
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    95.0521,
+    -276.2407,
+    -0.504
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "florist",
+  "name": "Dell & Daughter Florists",
+  "trade": "florist",
+  "number": "127",
+  "year": 1893,
+  "paint": "sage",
+  "fascia": {
+   "film_center": [
+    76.011,
+    -278.457,
+    -1.662
+   ],
+   "width": 7.85,
+   "height": 0.53
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    80.0521,
+    -277.9073,
+    -0.777
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "radio",
+  "name": "Brandt Radio & TV Repair",
+  "trade": "radio",
+  "number": "123",
+  "year": 1936,
+  "paint": "alu",
+  "fascia": {
+   "film_center": [
+    66.711,
+    -279.4903,
+    -1.763
+   ],
+   "width": 8.86,
+   "height": 0.43
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    71.2521,
+    -278.8851,
+    -0.928
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "tailor",
+  "name": "Ostrow & Sons Tailors",
+  "trade": "tailor",
+  "number": "119",
+  "year": 1902,
+  "paint": "black",
+  "fascia": {
+   "film_center": [
+    56.411,
+    -280.6347,
+    -1.688
+   ],
+   "width": 9.87,
+   "height": 0.73
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    61.4521,
+    -279.974,
+    -0.703
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "barber",
+  "name": "Corner Chair Barbers",
+  "trade": "barber",
+  "number": "115",
+  "year": 1888,
+  "paint": "white",
+  "fascia": {
+   "film_center": [
+    46.811,
+    -281.7014,
+    -1.943
+   ],
+   "width": 7.45,
+   "height": 0.43
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    50.6521,
+    -281.174,
+    -1.108
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "laundry",
+  "name": "Suds & Duds Coin Laundry",
+  "trade": "laundry",
+  "number": "107",
+  "year": 1957,
+  "paint": "alu",
+  "fascia": {
+   "film_center": [
+    32.511,
+    -283.2903,
+    -1.991
+   ],
+   "width": 9.26,
+   "height": 0.53
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    37.2521,
+    -282.6629,
+    -1.106
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "hotel",
+  "name": "Linden House",
+  "trade": "hotel",
+  "number": "155",
+  "year": 1911,
+  "paint": "cream",
+  "fascia": {
+   "film_center": [
+    180.011,
+    -266.9014,
+    -1.265
+   ],
+   "width": 10.27,
+   "height": 1.03
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    185.2521,
+    -266.2184,
+    -0.13
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "shoes",
+  "name": "Quick Heel Shoe Repair",
+  "trade": "shoes",
+  "number": "157",
+  "year": 1904,
+  "paint": "navy",
+  "fascia": {
+   "film_center": [
+    188.411,
+    -265.9681,
+    -1.571
+   ],
+   "width": 4.63,
+   "height": 0.53
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    190.8521,
+    -265.5962,
+    -0.686
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "cafe",
+  "name": "",
+  "trade": "SHOP",
+  "number": "161",
+  "year": 1896,
+  "paint": "teal",
+  "fascia": {
+   "film_center": [
+    196.011,
+    -265.1236,
+    -1.52
+   ],
+   "width": 8.66,
+   "height": 0.73
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    200.4521,
+    -264.5296,
+    -0.535
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "antiques",
+  "name": "Attic & Cellar Antiques",
+  "trade": "antiques",
+  "number": "165",
+  "year": 1907,
+  "paint": "black",
+  "fascia": {
+   "film_center": [
+    206.111,
+    -264.0014,
+    -1.603
+   ],
+   "width": 9.67,
+   "height": 0.63
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    211.0521,
+    -263.3518,
+    -0.668
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "music",
+  "name": "Halfstep Music",
+  "trade": "music",
+  "number": "171",
+  "year": 1901,
+  "paint": "oxblood",
+  "fascia": {
+   "film_center": [
+    219.311,
+    -262.5347,
+    -1.521
+   ],
+   "width": 9.67,
+   "height": 0.73
+  },
+  "rot_z_deg": 6.34,
+  "blade": {
+   "film_wall_point": [
+    224.2521,
+    -261.8851,
+    -0.536
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "bakery",
+  "name": "Morning Loaf Bakery",
+  "trade": "bakery",
+  "number": "175",
+  "year": 1899,
+  "paint": "mustard",
+  "fascia": {
+   "film_center": [
+    228.9108,
+    -261.4784,
+    -1.544
+   ],
+   "width": 7.65,
+   "height": 0.53
+  },
+  "rot_z_deg": 6.205,
+  "blade": {
+   "film_wall_point": [
+    232.8521,
+    -260.9493,
+    -0.659
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "drygoods",
+  "name": "Fenn's Dry Goods",
+  "trade": "clothes",
+  "number": "179",
+  "year": 1912,
+  "paint": "green",
+  "fascia": {
+   "film_center": [
+    238.8106,
+    -260.4165,
+    -1.389
+   ],
+   "width": 10.26,
+   "height": 0.63
+  },
+  "rot_z_deg": 6.059,
+  "blade": {
+   "film_wall_point": [
+    244.052,
+    -259.7596,
+    -0.454
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "paper",
+  "name": "The Valley Clarion",
+  "trade": "newspaper",
+  "number": "183",
+  "year": 1905,
+  "paint": "navy",
+  "fascia": {
+   "film_center": [
+    249.1106,
+    -259.3233,
+    -1.354
+   ],
+   "width": 8.45,
+   "height": 0.53
+  },
+  "rot_z_deg": 6.059,
+  "blade": {
+   "film_wall_point": [
+    253.452,
+    -258.7619,
+    -0.469
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "pharmacy",
+  "name": "Millroad Pharmacy",
+  "trade": "pharmacy",
+  "number": "201",
+  "year": 1908,
+  "paint": "green",
+  "fascia": {
+   "film_center": [
+    282.2119,
+    -255.6324,
+    -0.924
+   ],
+   "width": 12.29,
+   "height": 0.83
+  },
+  "rot_z_deg": 6.83,
+  "blade": {
+   "film_wall_point": [
+    288.4525,
+    -254.7843,
+    0.111
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "feed",
+  "name": "Two Wheels Cycles",
+  "trade": "bikes",
+  "number": "202",
+  "year": 1900,
+  "paint": "navy",
+  "fascia": {
+   "film_center": [
+    287.4877,
+    -272.3226,
+    -0.888
+   ],
+   "width": 10.89,
+   "height": 0.83
+  },
+  "rot_z_deg": -172.933,
+  "blade": {
+   "film_wall_point": [
+    281.9473,
+    -273.1103,
+    0.147
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "vacant",
+  "name": "",
+  "trade": "vacant",
+  "number": "198",
+  "year": 1931,
+  "paint": "cream",
+  "fascia": {
+   "film_center": [
+    276.9887,
+    -273.5772,
+    -1.188
+   ],
+   "width": 8.26,
+   "height": 0.53
+  },
+  "rot_z_deg": -173.511,
+  "blade": {
+   "film_wall_point": [
+    272.7478,
+    -274.1602,
+    -0.303
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "fabric",
+  "name": "Thimble & Thread",
+  "trade": "fabric",
+  "number": "194",
+  "year": 1894,
+  "paint": "teal",
+  "fascia": {
+   "film_center": [
+    266.889,
+    -274.7085,
+    -1.216
+   ],
+   "width": 10.07,
+   "height": 0.63
+  },
+  "rot_z_deg": -173.69,
+  "blade": {
+   "film_wall_point": [
+    261.7479,
+    -275.3775,
+    -0.281
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "tavern",
+  "name": "The Copper Kettle",
+  "trade": "tavern",
+  "number": "190",
+  "year": 1906,
+  "paint": "oxblood",
+  "fascia": {
+   "film_center": [
+    256.9894,
+    -275.7836,
+    -1.323
+   ],
+   "width": 7.85,
+   "height": 0.53
+  },
+  "rot_z_deg": -173.941,
+  "blade": {
+   "film_wall_point": [
+    252.948,
+    -276.3131,
+    -0.438
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "lodge",
+  "name": "Farther Travel",
+  "trade": "travel",
+  "number": "184",
+  "year": 1891,
+  "paint": "black",
+  "fascia": {
+   "film_center": [
+    243.8894,
+    -277.1741,
+    -1.258
+   ],
+   "width": 9.66,
+   "height": 0.83
+  },
+  "rot_z_deg": -173.941,
+  "blade": {
+   "film_wall_point": [
+    238.948,
+    -277.7991,
+    -0.223
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "records",
+  "name": "Side B Records",
+  "trade": "records",
+  "number": "180",
+  "year": 1903,
+  "paint": "mustard",
+  "fascia": {
+   "film_center": [
+    233.8894,
+    -278.2398,
+    -1.51
+   ],
+   "width": 8.45,
+   "height": 0.53
+  },
+  "rot_z_deg": -173.889,
+  "blade": {
+   "film_wall_point": [
+    229.548,
+    -278.8052,
+    -0.625
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "dentist",
+  "name": "Clearwater Opticians",
+  "trade": "optician",
+  "number": "176",
+  "year": 1954,
+  "paint": "alu",
+  "fascia": {
+   "film_center": [
+    224.389,
+    -279.2764,
+    -1.702
+   ],
+   "width": 8.66,
+   "height": 0.33
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    219.9479,
+    -279.8704,
+    -0.917
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "cinema",
+  "name": "ORIEL",
+  "trade": "cinema",
+  "number": "170",
+  "year": 1928,
+  "paint": "cream",
+  "fascia": {
+   "film_center": [
+    211.489,
+    -280.7097,
+    -1.2
+   ],
+   "width": 15.3,
+   "height": 1.43
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    203.7479,
+    -281.6704,
+    0.135
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "flowers2",
+  "name": "Pots & Pans",
+  "trade": "kitchen",
+  "number": "164",
+  "year": 1897,
+  "paint": "sage",
+  "fascia": {
+   "film_center": [
+    198.489,
+    -282.1542,
+    -1.573
+   ],
+   "width": 8.86,
+   "height": 0.63
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    193.9479,
+    -282.7593,
+    -0.638
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "hardware",
+  "name": "",
+  "trade": "SHOP",
+  "number": "156",
+  "year": 1904,
+  "paint": "green",
+  "fascia": {
+   "film_center": [
+    176.289,
+    -284.6208,
+    -1.342
+   ],
+   "width": 12.88,
+   "height": 0.83
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    169.7479,
+    -285.4482,
+    -0.307
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "insurance",
+  "name": "Prudence & Lake Insurance",
+  "trade": "insurance",
+  "number": "160",
+  "year": 1910,
+  "paint": "navy",
+  "fascia": {
+   "film_center": [
+    188.389,
+    -283.2764,
+    -1.457
+   ],
+   "width": 9.46,
+   "height": 0.73
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    183.5479,
+    -283.9149,
+    -0.472
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "music2",
+  "name": "Hearth & Hall Furniture",
+  "trade": "furniture",
+  "number": "150",
+  "year": 1895,
+  "paint": "oxblood",
+  "fascia": {
+   "film_center": [
+    163.989,
+    -285.9875,
+    -1.325
+   ],
+   "width": 9.87,
+   "height": 0.83
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    158.9479,
+    -286.6482,
+    -0.29
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "camera",
+  "name": "Lumen Camera Shop",
+  "trade": "camera",
+  "number": "146",
+  "year": 1908,
+  "paint": "black",
+  "fascia": {
+   "film_center": [
+    153.889,
+    -287.1097,
+    -1.458
+   ],
+   "width": 8.46,
+   "height": 0.53
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    149.5479,
+    -287.6927,
+    -0.573
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "lawyer",
+  "name": "Marrow's Sweets",
+  "trade": "sweets",
+  "number": "142",
+  "year": 1899,
+  "paint": "cream",
+  "fascia": {
+   "film_center": [
+    143.889,
+    -288.2208,
+    -1.346
+   ],
+   "width": 9.67,
+   "height": 0.73
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    138.9479,
+    -288.8704,
+    -0.361
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "dime",
+  "name": "Penny & Dime",
+  "trade": "dime",
+  "number": "136",
+  "year": 1929,
+  "paint": "crimson",
+  "fascia": {
+   "film_center": [
+    131.889,
+    -289.5542,
+    -1.355
+   ],
+   "width": 12.48,
+   "height": 0.73
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    125.5479,
+    -290.3593,
+    -0.37
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "grocer",
+  "name": "",
+  "trade": "SHOP",
+  "number": "130",
+  "year": 1901,
+  "paint": "green",
+  "fascia": {
+   "film_center": [
+    118.689,
+    -291.0208,
+    -1.402
+   ],
+   "width": 12.08,
+   "height": 0.63
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    112.5479,
+    -291.8038,
+    -0.467
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "workwear",
+  "name": "Tarrant Work Clothes",
+  "trade": "workwear",
+  "number": "116",
+  "year": 1890,
+  "paint": "navy",
+  "fascia": {
+   "film_center": [
+    82.189,
+    -295.0764,
+    -1.538
+   ],
+   "width": 10.27,
+   "height": 0.73
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    76.9479,
+    -295.7593,
+    -0.553
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "printer",
+  "name": "Inkwell Printers",
+  "trade": "printer",
+  "number": "112",
+  "year": 1906,
+  "paint": "black",
+  "fascia": {
+   "film_center": [
+    71.689,
+    -296.243,
+    -1.696
+   ],
+   "width": 8.86,
+   "height": 0.53
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    67.1479,
+    -296.8482,
+    -0.811
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "firehouse",
+  "name": "Engine Company No. 1",
+  "trade": "fire",
+  "number": "108",
+  "year": 1913,
+  "paint": "crimson",
+  "fascia": {
+   "film_center": [
+    60.289,
+    -297.5097,
+    -1.369
+   ],
+   "width": 12.08,
+   "height": 1.33
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    54.1479,
+    -298.2927,
+    -0.084
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "garage",
+  "name": "Westend Motor Repair",
+  "trade": "garage",
+  "number": "104",
+  "year": 1924,
+  "paint": "green",
+  "fascia": {
+   "film_center": [
+    47.689,
+    -298.9097,
+    -1.652
+   ],
+   "width": 11.28,
+   "height": 1.03
+  },
+  "rot_z_deg": -173.66,
+  "blade": {
+   "film_wall_point": [
+    41.9479,
+    -299.6482,
+    -0.517
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "townhall",
+  "name": "Town Hall",
+  "trade": "townhall",
+  "number": "1",
+  "year": 1897,
+  "paint": null,
+  "fascia": {
+   "film_center": [
+    145.0,
+    -229.6,
+    0.699
+   ],
+   "width": 22.0,
+   "height": 1.43
+  },
+  "rot_z_deg": 0.0,
+  "blade": {
+   "film_wall_point": [
+    156.15,
+    -229.5,
+    2.034
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "library",
+  "name": "Free Library",
+  "trade": "library",
+  "number": "3",
+  "year": 1912,
+  "paint": null,
+  "fascia": {
+   "film_center": [
+    111.9,
+    -242.5,
+    -0.091
+   ],
+   "width": 14.0,
+   "height": 1.43
+  },
+  "rot_z_deg": -90.0,
+  "blade": {
+   "film_wall_point": [
+    112.0,
+    -249.65,
+    1.244
+   ],
+   "sticks_out_max": 0.95
+  }
+ },
+ {
+  "id": "post",
+  "name": "Post Office",
+  "trade": "post",
+  "number": "2",
+  "year": 1934,
+  "paint": null,
+  "fascia": {
+   "film_center": [
+    178.5,
+    -236.1,
+    -0.468
+   ],
+   "width": 14.0,
+   "height": 1.23
+  },
+  "rot_z_deg": 90.0,
+  "blade": {
+   "film_wall_point": [
+    178.4,
+    -228.95,
+    0.767
+   ],
+   "sticks_out_max": 0.95
+  }
+ }
+]

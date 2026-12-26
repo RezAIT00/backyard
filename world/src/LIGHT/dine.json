@@ -1,0 +1,594 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/dine",
+ "settle": 130,
+ "measure": 8,
+ "profile": false,
+ "shots": [
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "warm",
+   "settle": 260,
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_nosun",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.DirectionalLights 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_nosky",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.SkyLighting 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_nolamp",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.PointLights 0",
+    "ShowFlag.SpotLights 0",
+    "ShowFlag.RectLights 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_norc",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "r.Lumen.ScreenProbeGather.RadianceCache 0"
+   ]
+  },
+  {
+   "pos": [
+    1.0,
+    -2.3,
+    1.35
+   ],
+   "fwd": [
+    0.75,
+    -0.75,
+    -0.42
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 50,
+   "ev": 0.9,
+   "name": "dine_norad",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "r.LumenScene.Radiosity 0"
+   ]
+  },
+  {
+   "pos": [
+    2.6,
+    -5.3,
+    1.2
+   ],
+   "fwd": [
+    -0.12,
+    1,
+    0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "back",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1"
+   ]
+  },
+  {
+   "pos": [
+    2.6,
+    -5.3,
+    1.2
+   ],
+   "fwd": [
+    -0.12,
+    1,
+    0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "back_scene",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "r.Lumen.Visualize 1"
+   ]
+  },
+  {
+   "pos": [
+    2.6,
+    -5.3,
+    1.2
+   ],
+   "fwd": [
+    -0.12,
+    1,
+    0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "back_cards",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "r.Lumen.Visualize 5"
+   ]
+  },
+  {
+   "pos": [
+    2.6,
+    -5.3,
+    1.2
+   ],
+   "fwd": [
+    -0.12,
+    1,
+    0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "back_nosun",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.DirectionalLights 0"
+   ]
+  },
+  {
+   "pos": [
+    2.6,
+    -5.3,
+    1.2
+   ],
+   "fwd": [
+    -0.12,
+    1,
+    0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "back_nosky",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.SkyLighting 0"
+   ]
+  },
+  {
+   "pos": [
+    3.2,
+    -5.0,
+    1.5
+   ],
+   "fwd": [
+    -1,
+    0.12,
+    0.05
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "side",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1"
+   ]
+  },
+  {
+   "pos": [
+    3.2,
+    -5.0,
+    1.5
+   ],
+   "fwd": [
+    -1,
+    0.12,
+    0.05
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.3,
+   "name": "side_scene",
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "r.Lumen.Visualize 1"
+   ]
+  },
+  {
+   "name": "east",
+   "pos": [
+    1.0,
+    -4.6,
+    1.5
+   ],
+   "fwd": [
+    1,
+    0.1,
+    0.05
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1"
+   ]
+  },
+  {
+   "name": "east_scene",
+   "pos": [
+    1.0,
+    -4.6,
+    1.5
+   ],
+   "fwd": [
+    1,
+    0.1,
+    0.05
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "r.Lumen.Visualize 1"
+   ]
+  },
+  {
+   "name": "east_nosun",
+   "pos": [
+    1.0,
+    -4.6,
+    1.5
+   ],
+   "fwd": [
+    1,
+    0.1,
+    0.05
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.DirectionalLights 0"
+   ]
+  },
+  {
+   "name": "south",
+   "pos": [
+    1.6,
+    -1.2,
+    1.5
+   ],
+   "fwd": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1"
+   ]
+  },
+  {
+   "name": "south_nosun",
+   "pos": [
+    1.6,
+    -1.2,
+    1.5
+   ],
+   "fwd": [
+    0.2,
+    -1,
+    0.1
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 95,
+   "ev": 0.9,
+   "cmds": [
+    "ShowFlag.DirectionalLights 1",
+    "ShowFlag.SkyLighting 1",
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "r.Lumen.Visualize 0",
+    "r.Lumen.ScreenProbeGather.RadianceCache 1",
+    "r.LumenScene.Radiosity 1",
+    "ShowFlag.DirectionalLights 0"
+   ]
+  }
+ ]
+}

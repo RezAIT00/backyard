@@ -1,0 +1,264 @@
+{
+"out": "C:/Backyard/checks/GAME/homeset1",
+"cues": [
+{
+"t": 1.0,
+"shot": "01_start.png",
+"say": "01_start"
+},
+{
+"t": 1.5,
+"key": "Down"
+},
+{
+"t": 1.85,
+"key": "Down"
+},
+{
+"t": 2.2,
+"key": "Enter"
+},
+{
+"t": 3.0,
+"shot": "02_settings_before.png",
+"say": "02_settings_before"
+},
+{
+"t": 3.5,
+"key": "Right"
+},
+{
+"t": 4.2,
+"shot": "03_row00.png",
+"say": "03_row00"
+},
+{
+"t": 4.7,
+"key": "Down"
+},
+{
+"t": 5.0,
+"key": "Right"
+},
+{
+"t": 5.7,
+"key": "Down"
+},
+{
+"t": 6.0,
+"key": "Right"
+},
+{
+"t": 6.7,
+"shot": "03_row02.png",
+"say": "03_row02"
+},
+{
+"t": 7.2,
+"key": "Down"
+},
+{
+"t": 7.5,
+"key": "Right"
+},
+{
+"t": 8.2,
+"key": "Down"
+},
+{
+"t": 8.5,
+"key": "Right"
+},
+{
+"t": 9.2,
+"key": "Down"
+},
+{
+"t": 9.5,
+"key": "Right"
+},
+{
+"t": 10.2,
+"shot": "03_row05.png",
+"say": "03_row05"
+},
+{
+"t": 10.7,
+"key": "Down"
+},
+{
+"t": 11.0,
+"key": "Right"
+},
+{
+"t": 11.7,
+"key": "Down"
+},
+{
+"t": 12.0,
+"key": "Right"
+},
+{
+"t": 12.7,
+"key": "Down"
+},
+{
+"t": 13.0,
+"key": "Right"
+},
+{
+"t": 13.7,
+"key": "Down"
+},
+{
+"t": 14.0,
+"key": "Right"
+},
+{
+"t": 14.7,
+"key": "Down"
+},
+{
+"t": 15.0,
+"key": "Right"
+},
+{
+"t": 15.7,
+"key": "Down"
+},
+{
+"t": 16.0,
+"key": "Right"
+},
+{
+"t": 16.7,
+"shot": "03_row11.png",
+"say": "03_row11"
+},
+{
+"t": 17.2,
+"key": "Down"
+},
+{
+"t": 17.5,
+"key": "Right"
+},
+{
+"t": 18.2,
+"key": "Down"
+},
+{
+"t": 18.5,
+"key": "Right"
+},
+{
+"t": 19.2,
+"key": "Down"
+},
+{
+"t": 19.5,
+"key": "Right"
+},
+{
+"t": 20.2,
+"key": "Down"
+},
+{
+"t": 20.5,
+"key": "Right"
+},
+{
+"t": 21.2,
+"key": "Down"
+},
+{
+"t": 21.5,
+"key": "Right"
+},
+{
+"t": 22.2,
+"shot": "03_row16.png",
+"say": "03_row16"
+},
+{
+"t": 22.7,
+"key": "Down"
+},
+{
+"t": 23.0,
+"shot": "04_settings_all.png",
+"say": "04_settings_all"
+},
+{
+"t": 23.5,
+"key": "Escape"
+},
+{
+"t": 24.3,
+"shot": "05_start_again.png",
+"say": "05_start_again"
+},
+{
+"t": 24.8,
+"key": "Enter"
+},
+{
+"t": 27.8,
+"shot": "06_stood_up.png",
+"say": "06_stood_up"
+},
+{
+"t": 28.3,
+"key": "W",
+"hold": 2.0
+},
+{
+"t": 30.9,
+"shot": "07_walked.png",
+"say": "07_walked"
+},
+{
+"t": 31.4,
+"key": "Escape"
+},
+{
+"t": 32.2,
+"shot": "08_pause.png",
+"say": "08_pause"
+},
+{
+"t": 32.7,
+"key": "Down"
+},
+{
+"t": 33.05,
+"key": "Down"
+},
+{
+"t": 33.4,
+"key": "Enter"
+},
+{
+"t": 34.2,
+"shot": "09_settings_in_game.png",
+"say": "09_settings_in_game"
+},
+{
+"t": 34.7,
+"key": "Escape"
+},
+{
+"t": 35.5,
+"key": "Up"
+},
+{
+"t": 35.9,
+"shot": "10_on_quit.png",
+"say": "10_on_quit"
+},
+{
+"t": 36.4,
+"key": "Enter"
+}
+]
+}

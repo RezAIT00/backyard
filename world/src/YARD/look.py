@@ -1,0 +1,25 @@
+"""look.py (in Blender): quick Cycles picture of meshes out of my exports, with their own pictures and the sun of the game.   bl.sh - look.py OUT.png x,y,z tx,ty,tz lens AREA:NAME*[,NAME*] ..."""
+import bpy,sys,json,fnmatch,numpy as np,math; from mathutils import Vector,Matrix; R="C:/Backyard/"; E=R+"unreal/export/"; A=sys.argv[sys.argv.index("--")+1:]; out,pos,to,lens=A[0],[float(v) for v in A[1].split(",")],[float(v) for v in A[2].split(",")],float(A[3])
+bpy.ops.wm.read_factory_settings(use_empty=True); S=bpy.context.scene; mt={}
+def mat(k,n):
+    if (k,n) in mt: return mt[k,n]
+    m=bpy.data.materials.new(n); m.use_nodes=True; t=m.node_tree; b=next(q for q in t.nodes if q.type=="BSDF_PRINCIPLED")
+    if k.startswith("atlas"):
+        def im(s,c): i=t.nodes.new("ShaderNodeTexImage"); i.image=bpy.data.images.load((lambda q: q if "new" in A and __import__("os").path.exists(q) else f"{E}tex/{n}_{s}.png")(__import__("os").environ["TEMP"]+f"/narrow_{n}_{s}.png")); i.image.colorspace_settings.name=c; return i
+        t.links.new(im("base","sRGB").outputs[0],b.inputs["Base Color"]); o=t.nodes.new("ShaderNodeSeparateColor"); t.links.new(im("orm","Non-Color").outputs[0],o.inputs[0]); t.links.new(o.outputs[1],b.inputs["Roughness"]); t.links.new(o.outputs[2],b.inputs["Metallic"]); q=im("n","Non-Color"); s=t.nodes.new("ShaderNodeSeparateColor"); c=t.nodes.new("ShaderNodeCombineColor"); v=t.nodes.new("ShaderNodeMath"); v.operation="SUBTRACT"; v.inputs[0].default_value=1; t.links.new(q.outputs[0],s.inputs[0]); t.links.new(s.outputs[0],c.inputs[0]); t.links.new(s.outputs[1],v.inputs[1]); t.links.new(v.outputs[0],c.inputs[1]); t.links.new(s.outputs[2],c.inputs[2]); nm=t.nodes.new("ShaderNodeNormalMap"); t.links.new(c.outputs[0],nm.inputs["Color"]); t.links.new(nm.outputs[0],b.inputs["Normal"])
+    else: v=t.nodes.new("ShaderNodeVertexColor"); v.layer_name="C"; t.links.new(v.outputs[0],b.inputs["Base Color"]); b.inputs["Roughness"].default_value=.7
+    mt[k,n]=m; return m
+for a in [q for q in A[4:] if ':' in q]:
+    ar,pt=a.split(":"); J=json.load(open(E+ar+".json")); f=open(E+ar+".bin","rb")
+    for m in J["meshes"]:
+        if not any(fnmatch.fnmatch(m["name"],p) for p in pt.split(",")) or m["slots"][0][0]=="glass": continue
+        f.seek(m["off"]); nv,nt=m["nv"],m["nt"]; P=(np.fromfile(f,np.float32,nv*3).reshape(-1,3)+m.get("at",[0,0,0]))*[.01,-.01,.01]; T=np.fromfile(f,np.int32,nt*3).reshape(-1,3); N=np.fromfile(f,np.float32,nt*9).reshape(-1,3)*[1,-1,1]; U=np.fromfile(f,np.float32,nt*6).reshape(-1,2); f.seek(m["off"]+nv*12+nt*(48+24*(m.get("nuv") or 1))); C=np.fromfile(f,np.float32,nt*12).reshape(-1,4); I=np.fromfile(f,np.int32,nt)
+        me=bpy.data.meshes.new(m["name"]); me.from_pydata(P.tolist(),[],T.tolist()); u=me.uv_layers.new(name="U"); U[:,1]=1-U[:,1]; u.data.foreach_set("uv",U.ravel()); c=me.color_attributes.new("C","FLOAT_COLOR","CORNER"); c.data.foreach_set("color",C.ravel()); me.normals_split_custom_set(N.tolist()); [me.materials.append(mat(*s)) for s in m["slots"]]; me.polygons.foreach_set("material_index",I); XF=[None] if "at" in m else np.fromfile(E+m["name"]+".inst",np.float32).reshape(-1,4,4).astype(float)
+        for X in XF:
+            o=bpy.data.objects.new(m["name"],me); S.collection.objects.link(o)
+            if X is not None: Y=X.copy(); G=np.diag([1.,-1.,1.]); Y[:3,:3]=G@X[:3,:3]@G; Y[:3,3]=X[:3,3]*[.01,-.01,.01]; o.matrix_world=Matrix(Y.tolist())
+if "ground" in A:
+    sys.path.insert(0,R+"world"); import plan; A.remove("ground"); g=np.linspace(-14,14,113); gx,gy=np.meshgrid(float(A[2].split(",")[0])+g,float(A[2].split(",")[1])+g); gz=np.asarray(plan.surface(gx,gy),float); me=bpy.data.meshes.new("g"); n=len(g); me.from_pydata(np.stack([gx.ravel(),gy.ravel(),gz.ravel()],1).tolist(),[],[(i*n+j,i*n+j+1,(i+1)*n+j+1,(i+1)*n+j) for i in range(n-1) for j in range(n-1)]); mm=bpy.data.materials.new("g"); mm.use_nodes=True; next(q for q in mm.node_tree.nodes if q.type=="BSDF_PRINCIPLED").inputs["Base Color"].default_value=(.10,.13,.05,1); me.materials.append(mm); S.collection.objects.link(bpy.data.objects.new("g",me))
+c=bpy.data.objects.new("c",bpy.data.cameras.new("c")); S.collection.objects.link(c); c.data.lens=lens; c.data.clip_start=.01; c.location=pos; c.rotation_euler=(Vector(to)-Vector(pos)).to_track_quat("-Z","Y").to_euler(); S.camera=c
+s=bpy.data.objects.new("s",bpy.data.lights.new("s","SUN")); s.data.energy=5; s.data.angle=.009; s.data.color=(1,.93,.82); s.rotation_euler=Vector((-.62,-.35,.70)).to_track_quat("Z","Y").to_euler(); S.collection.objects.link(s); w=bpy.data.worlds.new("w"); S.world=w; w.use_nodes=True; w.node_tree.nodes["Background"].inputs[0].default_value=(.45,.6,.85,1); w.node_tree.nodes["Background"].inputs[1].default_value=.8
+S.render.engine="CYCLES"; S.cycles.samples=40; S.cycles.use_denoising=True; S.render.resolution_x,S.render.resolution_y=1500,850; S.view_settings.view_transform="AgX"; S.render.filepath=out; bpy.ops.render.render(write_still=True); print("LOOK",out,len(bpy.data.objects))

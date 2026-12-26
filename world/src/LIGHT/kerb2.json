@@ -1,0 +1,230 @@
+{
+"out": "C:/Backyard/checks/LIGHT/kerb2",
+"settle": 120,
+"measure": 20,
+"shots": [
+{
+"name": "tsr",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16"
+],
+"settle": 300,
+"ev": -2.4
+},
+{
+"name": "taa8",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16",
+"r.AntiAliasingMethod 2"
+],
+"settle": 150,
+"ev": -2.4
+},
+{
+"name": "taa32",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16",
+"r.AntiAliasingMethod 2",
+"r.TemporalAASamples 32"
+],
+"settle": 150,
+"ev": -2.4
+},
+{
+"name": "tsr71",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16",
+"r.ScreenPercentage 71"
+],
+"settle": 150,
+"ev": -2.4
+},
+{
+"name": "tsr59",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16",
+"r.ScreenPercentage 59"
+],
+"settle": 150,
+"ev": -2.4
+},
+{
+"name": "tsr140",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16",
+"r.ScreenPercentage 140"
+],
+"settle": 150,
+"ev": -2.4
+},
+{
+"name": "tsr_h32",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3849,
+-0.1746,
+-0.9063
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 72,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16",
+"r.TSR.History.SampleCount 32"
+],
+"settle": 150,
+"ev": -2.4
+},
+{
+"name": "near",
+"pos": [
+112.0,
+-288.75,
+-3.561
+],
+"fwd": [
+0.3,
+-0.1,
+-0.95
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 12,
+"cmds": [
+"r.AntiAliasingMethod 4",
+"r.ScreenPercentage 100",
+"r.TemporalAASamples 8",
+"r.TSR.History.SampleCount 16"
+],
+"settle": 150,
+"ev": -2.4
+}
+]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Backyard: a walk through a small town in spring</title>
+<meta name="description" content="A quiet first-person walk for Windows: a house, its garden, the street and a grocer on Main Street. Watch the film or download the game.">
+<meta name="theme-color" content="#1d2417">
+<meta property="og:title" content="Backyard">
+<meta property="og:description" content="Get out of the armchair, open the back door and walk.">
+<meta property="og:image" content="https://rezait00.github.io/backyard/pictures/home_garden.jpg">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="hero">
+  <video id="film" src="film.mp4" poster="pictures/home_garden.jpg" muted loop playsinline autoplay preload="metadata"></video>
+  <div class="shade"></div>
+  <div class="words">
+    <h1>Backyard</h1>
+    <p>Get out of the armchair, open the back door and walk.</p>
+    <div class="buttons">
+      <a class="main" href="https://github.com/RezAIT00/backyard/releases/tag/v1.0.0">Download for Windows</a>
+      <button id="sound" type="button">Watch with sound</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="intro">
+    <h2>No tasks, no enemies, just a spring day</h2>
+    <p>Backyard is a first-person walk made in Unreal Engine 5.8. You walk, run, open doors, sit down, pick things up and listen. It grew out of a one-minute film rendered in Blender, and the goal was a game that looks like that film.</p>
+  </section>
+  <section class="place">
+    <figure><img src="pictures/home_street.jpg" width="1920" height="1080" loading="lazy" alt="Linden Street: a house with a red bench and a red bicycle at the fence"></figure>
+    <div><h2>Home</h2><p>The living room and kitchen, the garden behind them, Linden Street in front and the house across it.</p></div>
+  </section>
+  <section class="place other">
+    <figure><img src="pictures/store_inside.jpg" width="1920" height="1080" loading="lazy" alt="Inside the store: full shelves, a soda sign and the fridges at the back"></figure>
+    <div><h2>The store</h2><p>Greengage, the grocer, with every shelf filled, and the part of Main Street around it.</p></div>
+  </section>
+  <section class="wide"><img src="pictures/store_front.jpg" width="1920" height="1080" loading="lazy" alt="Greengage, the grocer on Main Street, seen from across the road"></section>
+  <section class="facts">
+    <div>
+      <h2>Install</h2>
+      <ol>
+        <li>Download all the Backyard-Windows ZIP files (about 12.7 GB together).</li>
+        <li>Extract every one into the same folder.</li>
+        <li>Open Backyard.exe. If Windows warns you, click More info, then Run anyway.</li>
+      </ol>
+      <p>You need 64-bit Windows, DirectX 12 and a graphics card with about 15 GB of free memory. It has been run on one PC so far, with a GeForce RTX 5090.</p>
+    </div>
+    <div>
+      <h2>Controls</h2>
+      <dl>
+        <div><dt>Walk, look</dt><dd>WASD, mouse</dd></div>
+        <div><dt>Run</dt><dd>Shift</dd></div>
+        <div><dt>Open, sit, pick up</dt><dd>E</dd></div>
+        <div><dt>Crouch, hop</dt><dd>C, Space</dd></div>
+        <div><dt>Places, menu</dt><dd>M, Esc</dd></div>
+      </dl>
+      <p>A gamepad works too.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <a href="https://github.com/RezAIT00/backyard">Source code</a>
+  <a href="https://github.com/RezAIT00/backyard/blob/main/docs/CREDITS.md">Credits and licences</a>
+  <a href="https://github.com/RezAIT00/backyard/issues">Report a fault</a>
+  <p>Backyard uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.</p>
+</footer>
+<script>
+const film = document.getElementById("film"), button = document.getElementById("sound");
+button.onclick = () => { const on = film.muted; if (on) film.currentTime = 0; film.muted = !on; film.play(); document.body.classList.toggle("watching", on); button.textContent = on ? "Sound off" : "Watch with sound"; };
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) { film.autoplay = false; film.pause(); }
+</script>
+</body>
+</html>

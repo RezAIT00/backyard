@@ -1,0 +1,57 @@
+"""Wall and window posters of the grocer on their own sheet, sharp enough for 0.4 m. python posters.py -> tex/POSTER_base/_orm.png + POSTER.json {key: [u0,v0,u1,v1,w_mm,h_mm]}
+Needs tex/SHOT_*.png (packshot.py)."""
+from pk import *; import labels as lb; import sys
+W, H = 640, 914; K = 2; r = random.Random(12); w, h = W * K, H * K; SCRIPT = "Lobster-Regular.ttf"; T = {}
+def shot(im, n, cx, cy, wd, hg, shadow=.5):
+    """my own product photograph, its shadow on the ground under it"""
+    p = Image.open(TEX + f"SHOT_{n}.png").convert("RGBA"); p = p.crop(p.getchannel("A").point(lambda v: 255 if v > 12 else 0).getbbox()); k = min(wd / p.width, hg / p.height); p = p.resize((int(p.width * k), int(p.height * k)), Image.LANCZOS); x, y = int(cx - p.width / 2), int(cy - p.height / 2)
+    s = Image.new("L", im.size, 0); d = ImageDraw.Draw(s); d.ellipse((x + p.width * .02, y + p.height * .945, x + p.width * 1.04, y + p.height * 1.03), fill=int(255 * shadow)); im.paste((20, 10, 6), (0, 0), s.filter(ImageFilter.GaussianBlur(w * .014)))
+    a = p.getchannel("A"); q = ImageEnhance.Contrast(ImageEnhance.Color(p.convert("RGB")).enhance(1.12)).enhance(1.08); im.paste(q, (x, y), a)
+def burst(im, cx, cy, R, n, col, lines, tc, rot=-10):
+    k = 2; S = int(R * 2 * k); L = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(L); c = S / 2; d.polygon([(c + math.cos(math.pi * i / n) * c * (.98 if i % 2 else .84), c + math.sin(math.pi * i / n) * c * (.98 if i % 2 else .84)) for i in range(2 * n)], fill=C(col) + (255,)); q = Image.new("RGB", (S, S), C(col))
+    for s, y, f, hh in lines: text(q, (c, S * y), s, f, None, C(tc), w=S * .66, h=S * hh)
+    L.paste(q, (0, 0), L.getchannel("A")); L = L.resize((S // k, S // k), Image.LANCZOS).rotate(rot, Image.BICUBIC); im.paste(L, (int(cx - L.width / 2), int(cy - L.height / 2)), L)
+def frame(im, m, lw, col): ImageDraw.Draw(im).rectangle((m, m, w - m, h - m), outline=C(col), width=lw)
+def cola():
+    im = glowbg(w, h, "#e0282c", "#8c0c14", .5, .55, .75); d = ImageDraw.Draw(im); q = Image.new("L", im.size, 0); ImageDraw.Draw(q).ellipse((w * .11, h * .30, w * .89, h * .30 + w * .78), fill=255); im.paste(C("#f7ecd2"), (0, 0), q.filter(ImageFilter.GaussianBlur(1.5))); d.ellipse((w * .135, h * .30 + w * .025, w * .865, h * .30 + w * .755), outline=C("#b8141c"), width=int(w * .008))
+    shot(im, "cola", w * .5, h * .575, w * .60, h * .57); logo(im, w * .5, h * .125, w * .84, h * .13, "Sparkwell", SCRIPT, "#fff8e6", "#5a060a", .05, drop="#3a0206", rot=5); text(im, (w * .5, h * .245), "C O L A", "Limelight-Regular.ttf", None, C("#ffd98a"), w=w * .50, h=h * .046)
+    d.rectangle((0, h * .885, w, h), fill=C("#f7ecd2")); d.rectangle((0, h * .885, w, h * .892), fill=C("#5a060a")); text(im, (w * .5, h * .943), "Ask for it cold", SCRIPT, None, C("#b8141c"), w=w * .62, h=h * .062); burst(im, w * .82, h * .80, w * .125, 16, "#ffd21f", (("2 LITER", .36, NB, .13), ("99¢", .60, NB, .26)), "#7a0a10"); return im
+def juice():
+    im = rays(w, h, "#ffe59a", "#ffd25a", .5, .60, 14); swoosh(im, [.80, .62, .86, .70], "#f08a1c", "#fff6d8", int(h * .008)); shot(im, "oj", w * .5, h * .60, w * .74, h * .58); logo(im, w * .5, h * .105, w * .86, h * .12, "Sungrove", "LilitaOne-Regular.ttf", "#f07c12", "#fffaf0", .09, "#2f7a2a", .14, bend=.18); text(im, (w * .5, h * .205), "ALL ORANGE. NOTHING ELSE.", NB, None, C("#7a2408"), w=w * .80, h=h * .048)
+    text(im, (w * .5, h * .942), "good every morning", SCRIPT, None, (255, 250, 235), w=w * .70, h=h * .060); return im
+def dew():
+    im = rays(w, h, "#3a9af0", "#1a6cc8", .5, .58, 20); q = Image.new("L", im.size, 0); ImageDraw.Draw(q).ellipse((w * .06, h * .33, w * .94, h * .33 + w * .88), fill=150); im.paste((235, 246, 255), (0, 0), q.filter(ImageFilter.GaussianBlur(w * .07))); lb.brand(im, "DEW", w * .5, h * .135, w * .72, h * .20); text(im, (w * .5, h * .275), "WASHING POWDER", NB, None, (255, 255, 255), w=w * .80, h=h * .062); shot(im, "dew", w * .5, h * .615, w * .78, h * .52)
+    burst(im, w * .19, h * .43, w * .14, 14, "#ffe03a", (("NOW", .32, NB, .15), ("1/3 MORE", .56, NB, .17)), "#c81818", 12); d = ImageDraw.Draw(im); d.rectangle((0, h * .895, w, h), fill=C("#0b3f8c")); text(im, (w * .5, h * .947), "Whites stay white", SCRIPT, None, (255, 255, 255), w=w * .70, h=h * .056); return im
+def milk():
+    im = grad(w, h, "#a9d4f2", "#eef7fb"); q = fnoise(w, h, 4, 5, 8); a = np.asarray(im, np.float32); m = np.clip(q * 2.6 - 1.15, 0, 1)[..., None] * np.clip(1.1 - np.linspace(0, 1.6, h), 0, 1)[:, None, None]; im = Image.fromarray(np.clip(a * (1 - m) + 252 * m, 0, 255).astype(np.uint8)); swoosh(im, [.66, .56, .74, .60], "#6fa84a", "#8fc062", int(h * .004)); swoosh(im, [.74, .80, .66, .74], "#4f8c38"); swoosh(im, [.86, .78, .88, .84], "#3a7430")
+    photo(im, "milk", w * .5, h * .575, w * .56, h * .50, .5); logo(im, w * .5, h * .115, w * .80, h * .13, "Dunmore", "DMSerifDisplay-Italic.ttf", "#12408a", "#ffffff", .07); text(im, (w * .5, h * .225), "FRESH MILK", NB, None, C("#c81a20"), w=w * .62, h=h * .060); text(im, (w * .5, h * .935), "from down the road", SCRIPT, None, (255, 255, 255), w=w * .70, h=h * .058); return im
+def coffee():
+    im = glowbg(w, h, "#a8642c", "#2c1208", .5, .55, .72); frame(im, int(w * .035), int(w * .006), "#ffd98a"); frame(im, int(w * .050), int(w * .002), "#ffd98a"); shot(im, "coffee", w * .5, h * .565, w * .76, h * .50, .7); lb.brand(im, "MORNING BELL", w * .5, h * .155, w * .80, h * .15); text(im, (w * .5, h * .265), "roasted dark, ground fresh", SCRIPT, None, C("#ffe9c0"), w=w * .70, h=h * .044)
+    text(im, (w * .5, h * .875), "WAKES THE WHOLE STREET", NB, None, C("#ffd98a"), w=w * .80, h=h * .056); return im
+def flyer():
+    """the shop's own weekly sheet: ten things with a price, printed cheaply in two colours and photographs"""
+    im = Image.new("RGB", (w, h), C("#fbf8ee")); d = ImageDraw.Draw(im); d.rectangle((0, 0, w, h * .145), fill=C("#1f5a34")); text(im, (w * .5, h * .062), "Greengage", "DMSerifDisplay-Regular.ttf", None, C("#fff6dc"), w=w * .62, h=h * .075); text(im, (w * .5, h * .122), "THIS WEEK  ·  WHILE IT LASTS", NF, None, C("#ffe03a"), w=w * .56, h=h * .024)
+    L = [("BANANAS", "59¢", "lb", "banana_bunch"), ("RED APPLES", "1.49", "lb", "apple"), ("SLICED BREAD", "2.49", "each", "bread"), ("SWEET CORN", "4/$2", "", "corn"), ("TOMATOES", "1.99", "lb", "tomato"), ("PANCAKE MIX", "1.49", "2 lb", "pancake"), ("CLEMENTINES", "1.79", "lb", "tangerine"), ("WHOLE MILK", "3.29", "gal", "milk"), ("CARROTS", ".99", "lb", "carrot")]
+    for i, (n, p, u, f) in enumerate(L):
+        cx, cy = w * (.18 + .32 * (i % 3)), h * (.285 + .245 * (i // 3)); d.rectangle((cx - w * .15, cy - h * .115, cx + w * .15, cy + h * .115), outline=C("#1f5a34"), width=int(w * .003)); photo(im, f, cx, cy - h * .028, w * .24, h * .125, .3); d.rectangle((cx - w * .15, cy + h * .062, cx + w * .15, cy + h * .115), fill=C("#ffe03a")); text(im, (cx - w * .14, cy + h * .089), p, NB, None, C("#c81010"), "lm", w=w * .15, h=h * .038); u and text(im, (cx + w * .14, cy + h * .098), u, NF, None, C("#c81010"), "rm", w=w * .08, h=h * .016); text(im, (cx, cy + h * .048), n, NF, None, (25, 25, 25), w=w * .26, h=h * .017)
+    text(im, (w * .5, h * .932), "Open Mon to Sat, 9 to 5:30, Thursdays till 8", NR, None, (40, 40, 40), w=w * .72, h=h * .020); text(im, (w * .5, h * .968), "We reserve the right to run out.", "ArchivoNarrow-Italic[wght].ttf@500", None, (70, 70, 70), w=w * .42, h=h * .015); return im
+def header(t1, t2, price, title):
+    """card on top of a hanging strip, 70 x 85 mm"""
+    W_, H_ = 728, 884; im = grad(W_, H_, "#d42020", "#a80f12"); d = ImageDraw.Draw(im); text(im, (W_ / 2, H_ * .185), t1, NB, None, (255, 250, 236), w=W_ * .82, h=H_ * .155); text(im, (W_ / 2, H_ * .365), t2, NB, None, C("#ffe03a"), w=W_ * .82, h=H_ * .135); d.rounded_rectangle((W_ * .07, H_ * .47, W_ * .93, H_ * .80), H_ * .03, fill=C("#ffe03a")); text(im, (W_ * .5, H_ * .635), price, NB, None, C("#b01010"), w=W_ * .60, h=H_ * .245); text(im, (W_ / 2, H_ * .895), title, NF, None, (255, 250, 236), w=W_ * .84, h=H_ * .060); d.ellipse((W_ * .465, H_ * .022, W_ * .535, H_ * .080), fill=(40, 34, 30)); return im
+def paper(im, s, fade, folds, glossy, W=W, H=H):
+    """print on thin paper: ink grain, sun, folds, a crease, drips, corners rubbed white, a hole of a pin or yellowed tape"""
+    im = im.resize((W, H), Image.LANCZOS); a = arr(printed(im, s, .012, .25)); g = a.mean(-1, keepdims=True); a = a * (1 - fade) + fade * (.30 + .68 * (g * .55 + a * .45) * np.array([.90, .98, 1.04])); n = fnoise(W, H, 5, 5, s + 40); y, x = np.mgrid[0:H, 0:W].astype(np.float32); hh = 1.6 * fnoise(W, H, 3, 3, s + 3); rn = np.random.default_rng(s); ro = np.full((H, W), .34 if glossy else .72, np.float32) + .08 * (n - .5)
+    for ax, p in folds:
+        q = (y / H if ax else x / W) - p - .002 * (fnoise(W, H, 6, 2, s + int(p * 90)) - .5); t = q * (H if ax else W); c = np.exp(-(t / 1.0) ** 2) * (.35 + .65 * fnoise(W, H, 60, 3, s + 7 + int(p * 50))); a = a * (1 - .55 * c[..., None]) + .86 * .55 * c[..., None]; hh += 1.5 * np.exp(-np.abs(t) / 5); a = a * (1 - .05 * np.exp(-((t - 5) / 9) ** 2)[..., None]); ro += .3 * c
+    e = np.minimum.reduce([x, W - 1 - x, y, H - 1 - y]); rub = np.clip(1 - e / (.6 + 8 * W / 640 * np.clip(n * 2 - 1.1, 0, 1)), 0, 1)[..., None]; a = a * (1 - .8 * rub) + np.array((.90, .88, .82)) * .8 * rub; a = a * (1 - .10 * np.clip(n - .5, 0, 1)[..., None] * np.array([.5, .8, 1.4]))
+    return np.clip(a, 0, 1), np.clip(ro, .2, 1), hh
+if __name__ == "__main__":
+    S = 2048; B = np.full((S, S, 3), .8, np.float32); R_ = np.full((S, S), .7, np.float32); Hh = np.zeros((S, S), np.float32); J = {}; P_ = []
+    for i, (f, fade, fo, gl) in enumerate(((cola, .20, ((1, .5), (0, .5)), 1), (juice, .16, ((1, .5),), 1), (dew, .34, ((1, .334), (1, .667)), 1), (milk, .20, ((0, .5),), 1), (coffee, .08, (), 1), (flyer, .06, ((1, .5), (0, .5)), 0))):
+        X, Y = 20 + (i % 3) * (W + 36), 20 + (i // 3) * (H + 36); P_.append((f"poster{i}", f(), X, Y, *((W, H) if i < 5 else (448, 640)), i + 3, fade, fo, gl, *((420, 600) if i < 5 else (280, 400))))
+    PK, PP = json.load(open(TEX + "PAKS.json")), json.load(open(TEX + "TICKP.json"))
+    for i, (k, t1, t2) in enumerate((("candy1", "GRAB", "A BAG"), ("candy2", "SWEET", "TOOTH?"), ("candy3", "TAKE ONE", "HOME"), ("ram_beef", "HUNGRY", "NOW?"))): P_.append(("poster_" + k, header(t1, t2, f"{PP.get(k, .99):.2f}".lstrip("0"), PK[k]["title"].upper()[:26]), 1846, 970 + i * 234, 182, 221, i + 20, .06, (), 1, 70, 85))
+    for k, im, X, Y, w_, h_, sd, fade, fo, gl, mw, mh in P_:
+        a, ro, hh = paper(im, sd, fade, fo, gl, w_, h_); q = 6; B[Y - q:Y + h_ + q, X - q:X + w_ + q] = np.pad(a, ((q, q), (q, q), (0, 0)), mode="edge"); R_[Y:Y + h_, X:X + w_] = ro; Hh[Y - q:Y + h_ + q, X - q:X + w_ + q] = np.pad(hh, q, mode="edge"); J[k] = [(X + 1) / S, 1 - (Y + h_ - 1) / S, (X + w_ - 1) / S, 1 - (Y + 1) / S, mw, mh]
+    pic(B).save(TEX + "POSTER_base.png", compress_level=1); o = np.zeros((S, S, 3), np.float32); o[..., 0] = 1; o[..., 1] = R_; pic(o).resize((1024, 1024), Image.BOX).save(TEX + "POSTER_orm.png"); gy, gx = np.gradient(Hh); n = np.dstack([-gx, gy, np.ones_like(gx)]); n /= np.linalg.norm(n, axis=2, keepdims=True); pic(n * .5 + .5).resize((1024, 1024), Image.BOX).save(TEX + "POSTER_n.png")
+    json.dump(J, open(TEX + "POSTER.json", "w")); q = pic(B); q.thumbnail((1900, 1900)); q.save(ROOT + "/checks/SHOPS/z_posters.jpg", quality=92); print("posters", len(J))

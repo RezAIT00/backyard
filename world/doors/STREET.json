@@ -1,0 +1,124 @@
+{
+"doors": [
+{
+"id": "STREET_N1_gate",
+"hinge": [
+-73.18,
+-16.67,
+-0.465
+],
+"open": 100,
+"parts": [
+"STREET_N1_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 92
+},
+{
+"id": "STREET_N3_gate",
+"hinge": [
+-35.08,
+-16.67,
+-0.245
+],
+"open": 86,
+"parts": [
+"STREET_N3_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 0
+},
+{
+"id": "STREET_N9_gate",
+"hinge": [
+130.32,
+-16.67,
+-0.904
+],
+"open": 86,
+"parts": [
+"STREET_N9_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 0
+},
+{
+"id": "STREET_S3_gate",
+"hinge": [
+-43.62,
+-29.83,
+-0.27
+],
+"open": 86,
+"parts": [
+"STREET_S3_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 0
+},
+{
+"id": "STREET_S5_gate",
+"hinge": [
+-1.32,
+-29.83,
+-0.22
+],
+"open": 86,
+"parts": [
+"STREET_S5_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 0
+},
+{
+"id": "STREET_S8_gate",
+"hinge": [
+76.68,
+-29.83,
+-0.526
+],
+"open": 100,
+"parts": [
+"STREET_S8_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 92
+},
+{
+"id": "STREET_E3_gate",
+"hinge": [
+278.202,
+-95.323,
+-3.329
+],
+"open": 86,
+"parts": [
+"STREET_E3_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 0
+},
+{
+"id": "STREET_E5_gate",
+"hinge": [
+285.039,
+-139.33,
+-4.147
+],
+"open": 86,
+"parts": [
+"STREET_E5_gate"
+],
+"kind": "gate",
+"weight": 0.6,
+"start": 0
+}
+]
+}

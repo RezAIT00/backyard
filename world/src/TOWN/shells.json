@@ -1,0 +1,764 @@
+{
+ "bookshop": {
+  "id": "bookshop",
+  "matrix_uvw_to_film": [
+   [
+    0.993884,
+    -0.110432,
+    0.0,
+    95.4
+   ],
+   [
+    0.110432,
+    0.993884,
+    0.0,
+    -276.202
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    -5.252
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_z_deg": 6.3402,
+  "floor_z": -5.252,
+  "pavement_z_at_door": -5.282,
+  "width": 9.055,
+  "depth": 17,
+  "storey_height": 4.35,
+  "interior": {
+   "u": [
+    0.3,
+    8.755
+   ],
+   "v": [
+    0.24,
+    16.7
+   ],
+   "w": [
+    0,
+    3.75
+   ],
+   "note": "this box is yours. TOWN's brick starts right outside it. Finished floor top at w=0, finished ceiling underside at w=H"
+  },
+  "door": {
+   "center_uv": [
+    4.628,
+    1.37
+   ],
+   "width": 0.96,
+   "height": 2.2,
+   "thickness": 0.045,
+   "hinge": "left seen from the street",
+   "opens": "inwards",
+   "film_hinge": [
+    99.3692,
+    -274.3599,
+    -5.244
+   ],
+   "film_threshold": [
+    99.8487,
+    -274.3293,
+    -5.252
+   ],
+   "note": "leaf, frame, glass and transom are TOWN's, in world/doors/TOWN.json"
+  },
+  "front": {
+   "line": [
+    {
+     "kind": "pier",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.45,
+      0
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      0.45,
+      0.12
+     ],
+     "b": [
+      3.358,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      3.358,
+      0.12
+     ],
+     "b": [
+      4.108,
+      1.37
+     ]
+    },
+    {
+     "kind": "door",
+     "a": [
+      4.108,
+      1.37
+     ],
+     "b": [
+      5.148,
+      1.37
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      5.148,
+      1.37
+     ],
+     "b": [
+      5.898,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      5.898,
+      0.12
+     ],
+     "b": [
+      8.605,
+      0.12
+     ]
+    },
+    {
+     "kind": "pier",
+     "a": [
+      8.605,
+      0
+     ],
+     "b": [
+      9.055,
+      0
+     ]
+    }
+   ],
+   "stall_riser": 0.55,
+   "glass_from": 0.62,
+   "glass_to": 2.62,
+   "transom": [
+    2.72,
+    3.35
+   ],
+   "glass_v": "v of the line = outer face of the glass, frame 5 cm deep behind it",
+   "window_floor": "a window board (your display floor) can sit at w = stall_riser, from the glass inwards"
+  },
+  "rear_window": {
+   "u": 2.928,
+   "width": 1.6,
+   "sill": 0.9,
+   "head": 2.6,
+   "v": 16.7,
+   "note": "only cafe and bookshop, sun comes in here"
+  },
+  "sign_band": {
+   "w": [
+    3.5,
+    4.2299999999999995
+   ],
+   "u": [
+    0.5,
+    8.555
+   ],
+   "v": -0.1,
+   "note": "fascia board front face, TOWN makes the empty painted board, SHOPS puts letters on it"
+  },
+  "back_door": {
+   "u": [
+    7.305,
+    8.255
+   ],
+   "w": [
+    0,
+    2.1
+   ],
+   "v": 16.7,
+   "note": "closed steel door in the back wall, hide it or show it"
+  }
+ },
+ "cafe": {
+  "id": "cafe",
+  "matrix_uvw_to_film": [
+   [
+    0.993884,
+    -0.110432,
+    0.0,
+    191.2
+   ],
+   [
+    0.110432,
+    0.993884,
+    0.0,
+    -265.5576
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    -5.335
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_z_deg": 6.3402,
+  "floor_z": -5.335,
+  "pavement_z_at_door": -5.365,
+  "width": 9.659,
+  "depth": 16,
+  "storey_height": 4.3,
+  "interior": {
+   "u": [
+    0.3,
+    9.359
+   ],
+   "v": [
+    0.24,
+    15.7
+   ],
+   "w": [
+    0,
+    3.7
+   ],
+   "note": "this box is yours. TOWN's brick starts right outside it. Finished floor top at w=0, finished ceiling underside at w=H"
+  },
+  "door": {
+   "center_uv": [
+    4.83,
+    1.37
+   ],
+   "width": 0.96,
+   "height": 2.2,
+   "thickness": 0.045,
+   "hinge": "left seen from the street",
+   "opens": "inwards",
+   "film_hinge": [
+    195.3692,
+    -263.6933,
+    -5.327
+   ],
+   "film_threshold": [
+    195.8487,
+    -263.6626,
+    -5.335
+   ],
+   "note": "leaf, frame, glass and transom are TOWN's, in world/doors/TOWN.json"
+  },
+  "front": {
+   "line": [
+    {
+     "kind": "pier",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.45,
+      0
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      0.45,
+      0.12
+     ],
+     "b": [
+      3.56,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      3.56,
+      0.12
+     ],
+     "b": [
+      4.31,
+      1.37
+     ]
+    },
+    {
+     "kind": "door",
+     "a": [
+      4.31,
+      1.37
+     ],
+     "b": [
+      5.35,
+      1.37
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      5.35,
+      1.37
+     ],
+     "b": [
+      6.1,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      6.1,
+      0.12
+     ],
+     "b": [
+      9.209,
+      0.12
+     ]
+    },
+    {
+     "kind": "pier",
+     "a": [
+      9.209,
+      0
+     ],
+     "b": [
+      9.659,
+      0
+     ]
+    }
+   ],
+   "stall_riser": 0.55,
+   "glass_from": 0.62,
+   "glass_to": 2.62,
+   "transom": [
+    2.72,
+    3.35
+   ],
+   "glass_v": "v of the line = outer face of the glass, frame 5 cm deep behind it",
+   "window_floor": "a window board (your display floor) can sit at w = stall_riser, from the glass inwards"
+  },
+  "rear_window": {
+   "u": 3.23,
+   "width": 1.6,
+   "sill": 0.9,
+   "head": 2.6,
+   "v": 15.7,
+   "note": "only cafe and bookshop, sun comes in here"
+  },
+  "sign_band": {
+   "w": [
+    3.5,
+    4.18
+   ],
+   "u": [
+    0.5,
+    9.159
+   ],
+   "v": -0.1,
+   "note": "fascia board front face, TOWN makes the empty painted board, SHOPS puts letters on it"
+  },
+  "back_door": {
+   "u": [
+    7.909,
+    8.859
+   ],
+   "w": [
+    0,
+    2.1
+   ],
+   "v": 15.7,
+   "note": "closed steel door in the back wall, hide it or show it"
+  }
+ },
+ "hardware": {
+  "id": "hardware",
+  "matrix_uvw_to_film": [
+   [
+    -0.993884,
+    0.110432,
+    0.0,
+    183.2
+   ],
+   [
+    -0.110432,
+    -0.993884,
+    0.0,
+    -283.9535
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    -5.207
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_z_deg": -173.6598,
+  "floor_z": -5.207,
+  "pavement_z_at_door": -5.237,
+  "width": 13.885,
+  "depth": 20,
+  "storey_height": 4.4,
+  "interior": {
+   "u": [
+    0.3,
+    13.585
+   ],
+   "v": [
+    0.24,
+    19.7
+   ],
+   "w": [
+    0,
+    3.8
+   ],
+   "note": "this box is yours. TOWN's brick starts right outside it. Finished floor top at w=0, finished ceiling underside at w=H"
+  },
+  "door": {
+   "center_uv": [
+    7.244,
+    1.37
+   ],
+   "width": 0.96,
+   "height": 2.2,
+   "thickness": 0.045,
+   "hinge": "left seen from the street",
+   "opens": "inwards",
+   "film_hinge": [
+    176.6308,
+    -286.0845,
+    -5.199
+   ],
+   "film_threshold": [
+    176.1513,
+    -286.1152,
+    -5.207
+   ],
+   "note": "leaf, frame, glass and transom are TOWN's, in world/doors/TOWN.json"
+  },
+  "front": {
+   "line": [
+    {
+     "kind": "pier",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.45,
+      0
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      0.45,
+      0.12
+     ],
+     "b": [
+      5.774,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      5.774,
+      0.12
+     ],
+     "b": [
+      6.724,
+      1.37
+     ]
+    },
+    {
+     "kind": "door",
+     "a": [
+      6.724,
+      1.37
+     ],
+     "b": [
+      7.764,
+      1.37
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      7.764,
+      1.37
+     ],
+     "b": [
+      8.714,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      8.714,
+      0.12
+     ],
+     "b": [
+      13.435,
+      0.12
+     ]
+    },
+    {
+     "kind": "pier",
+     "a": [
+      13.435,
+      0
+     ],
+     "b": [
+      13.885,
+      0
+     ]
+    }
+   ],
+   "stall_riser": 0.45,
+   "glass_from": 0.52,
+   "glass_to": 2.62,
+   "transom": [
+    2.72,
+    3.35
+   ],
+   "glass_v": "v of the line = outer face of the glass, frame 5 cm deep behind it",
+   "window_floor": "a window board (your display floor) can sit at w = stall_riser, from the glass inwards"
+  },
+  "rear_window": null,
+  "sign_band": {
+   "w": [
+    3.5,
+    4.28
+   ],
+   "u": [
+    0.5,
+    13.385
+   ],
+   "v": -0.1,
+   "note": "fascia board front face, TOWN makes the empty painted board, SHOPS puts letters on it"
+  },
+  "back_door": {
+   "u": [
+    12.135,
+    13.085
+   ],
+   "w": [
+    0,
+    2.1
+   ],
+   "v": 19.7,
+   "note": "closed steel door in the back wall, hide it or show it"
+  }
+ },
+ "grocer": {
+  "id": "grocer",
+  "matrix_uvw_to_film": [
+   [
+    -0.993884,
+    0.110432,
+    0.0,
+    125.2
+   ],
+   [
+    -0.110432,
+    -0.993884,
+    0.0,
+    -290.398
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    -5.167
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "rot_z_deg": -173.6598,
+  "floor_z": -5.167,
+  "pavement_z_at_door": -5.197,
+  "width": 13.08,
+  "depth": 18,
+  "storey_height": 4.2,
+  "interior": {
+   "u": [
+    0.3,
+    12.78
+   ],
+   "v": [
+    0.24,
+    17.7
+   ],
+   "w": [
+    0,
+    3.65
+   ],
+   "note": "this box is yours. TOWN's brick starts right outside it. Finished floor top at w=0, finished ceiling underside at w=H"
+  },
+  "door": {
+   "center_uv": [
+    7.244,
+    1.37
+   ],
+   "width": 0.96,
+   "height": 2.2,
+   "thickness": 0.045,
+   "hinge": "left seen from the street",
+   "opens": "inwards",
+   "film_hinge": [
+    118.6308,
+    -292.529,
+    -5.159
+   ],
+   "film_threshold": [
+    118.1513,
+    -292.5596,
+    -5.167
+   ],
+   "note": "leaf, frame, glass and transom are TOWN's, in world/doors/TOWN.json"
+  },
+  "front": {
+   "line": [
+    {
+     "kind": "pier",
+     "a": [
+      0,
+      0
+     ],
+     "b": [
+      0.45,
+      0
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      0.45,
+      0.12
+     ],
+     "b": [
+      5.774,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      5.774,
+      0.12
+     ],
+     "b": [
+      6.724,
+      1.37
+     ]
+    },
+    {
+     "kind": "door",
+     "a": [
+      6.724,
+      1.37
+     ],
+     "b": [
+      7.764,
+      1.37
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      7.764,
+      1.37
+     ],
+     "b": [
+      8.714,
+      0.12
+     ]
+    },
+    {
+     "kind": "glass",
+     "a": [
+      8.714,
+      0.12
+     ],
+     "b": [
+      12.63,
+      0.12
+     ]
+    },
+    {
+     "kind": "pier",
+     "a": [
+      12.63,
+      0
+     ],
+     "b": [
+      13.08,
+      0
+     ]
+    }
+   ],
+   "stall_riser": 0.55,
+   "glass_from": 0.62,
+   "glass_to": 2.62,
+   "transom": [
+    2.72,
+    3.35
+   ],
+   "glass_v": "v of the line = outer face of the glass, frame 5 cm deep behind it",
+   "window_floor": "a window board (your display floor) can sit at w = stall_riser, from the glass inwards"
+  },
+  "rear_window": null,
+  "sign_band": {
+   "w": [
+    3.5,
+    4.08
+   ],
+   "u": [
+    0.5,
+    12.58
+   ],
+   "v": -0.1,
+   "note": "fascia board front face, TOWN makes the empty painted board, SHOPS puts letters on it"
+  },
+  "back_door": {
+   "u": [
+    11.33,
+    12.28
+   ],
+   "w": [
+    0,
+    2.1
+   ],
+   "v": 17.7,
+   "note": "closed steel door in the back wall, hide it or show it"
+  }
+ }
+}

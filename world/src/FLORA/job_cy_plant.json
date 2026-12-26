@@ -1,0 +1,2 @@
+{"out":"C:/Backyard/checks/FLORA/cy","plant":[],"world":[],"ground":"soil","far":9,"near":9,"put":[["W_plantain_a",0,0,0,0,1.0],["W_plantain_b",0.42,0.02,0,40,1.0],["W_plantain_a",0.05,0.45,0,130,0.8]],"shots":[
+{"name":"pl_a","pos":[-0.10,-0.52,0.40],"fwd":[0.2,1.0,-0.62],"up":[0,0,1],"hfov":46,"ev":-2.44},{"name":"pl_b","pos":[0.40,-0.36,0.42],"fwd":[0.05,0.8,-0.85],"up":[0,0,1],"hfov":46,"ev":-2.44}]}

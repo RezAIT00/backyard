@@ -1,0 +1,23 @@
+"""prev.py SHOTS.json OUT.jpg [files=WOBJ,WGEO] [near=70]   quick look without Unreal (Workbench, vertex colours, no textures):  ./bl.sh - ../../world/src/WORLD/prev.py ../../checks/WORLD/p1.json ../../checks/WORLD/pv.jpg"""
+import bpy, sys, json, math, numpy as np, os, time; from mathutils import Matrix, Vector
+a = sys.argv[sys.argv.index("--") + 1:]; kv = dict(x.split("=", 1) for x in a if "=" in x); R = "C:/Backyard/"; E = R + "unreal/export/"; S = [s for s in json.load(open(a[0]))["shots"] if s["name"] != "_warm"]; near = float(kv.get("near", 70)); cams = np.array([s["pos"] for s in S]); bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; t0 = time.time()
+TINT = dict(pole=(.42, .36, .30), wood=(.45, .40, .33), signs=(.8, .7, .3), cable=(.03, .03, .03), wire=(.02, .02, .02), porcelain=(.2, .08, .05), P_hyd=(.5, .05, .04), P_galv=(.5, .5, .52), P_lamp=(.03, .06, .045), P_blue=(.03, .08, .25), P_shelter=(.05, .15, .09), leaves=(.3, .2, .1), lawn=(.20, .22, .09), meadow=(.24, .24, .10), asphalt=(.09, .09, .09), kerb=(.45, .44, .42), slab=(.5, .49, .47), seal=(.01, .01, .01), brick=(.35, .12, .08), P_red=(.6, .04, .03), P_=(.3, .3, .3), leaf=(.10, .16, .05))
+col = lambda n: next((v for k, v in TINT.items() if k in n), (.6, .6, .6))
+for fn in kv.get("files", "WOBJ,WGEO").split(","):
+    J = json.load(open(E + fn + ".json")); f = open(E + fn + ".bin", "rb")
+    for r in J["meshes"]:
+        at = np.array(r.get("at", (0, 0, 0))) * (.01, -.01, .01); X = np.fromfile(E + r["name"] + ".inst", "<f4").reshape(-1, 4, 4).astype(float) if "inst" in r else None
+        if X is None:
+            if (np.linalg.norm(cams[:, :2] - at[:2], axis=1) - max(r["size"]) * .7).min() > near: continue
+        else:
+            p = X[:, :3, 3] * (.01, -.01, .01); X = X[np.linalg.norm(p[:, None, :2] - cams[None, :, :2], axis=2).min(1) < near]
+            if not len(X): continue
+        f.seek(r["off"]); rd = lambda n, t: np.frombuffer(f.read(n * 4), t); nv, nt = r["nv"], r["nt"]; P = rd(nv * 3, "<f4").reshape(-1, 3) * (.01, -.01, .01) + (0 if X is not None else at); I = rd(nt * 3, "<i4"); N = rd(nt * 9, "<f4").reshape(-1, 3) * (1, -1, 1); rd(nt * 6, "<f4"); C = rd(nt * 12, "<f4").reshape(-1, 4).copy(); M = rd(nt, "<i4"); me = bpy.data.meshes.new(r["name"]); me.vertices.add(nv); me.vertices.foreach_set("co", P.astype("f4").ravel()); me.loops.add(nt * 3); me.loops.foreach_set("vertex_index", I); me.polygons.add(nt); me.polygons.foreach_set("loop_start", np.arange(nt, dtype="i4") * 3); me.update(calc_edges=True)
+        k = np.repeat(M, 3); T = np.array([col(s[1]) for s in r["slots"]])[k]; paint = np.array(["P_" in s[1] for s in r["slots"]])[k]; own = np.array(["ground" in s[1] or "asphalt" in s[1] for s in r["slots"]])[k]; sh = np.where(paint[:, None], C[:, :1] * (1 - .5 * C[:, 1:2]), C[:, :3]); sh = np.where(own[:, None], 1 + 4 * C[:, :1] * np.array(["asphalt" in s[1] for s in r["slots"]])[k][:, None], sh); q = me.color_attributes.new("Col", "FLOAT_COLOR", "CORNER"); q.data.foreach_set("color", np.concatenate([np.clip(T * sh, 0, 1), np.ones((nt * 3, 1))], 1).astype("f4").ravel()); me.polygons.foreach_set("use_smooth", np.ones(nt, bool)); me.normals_split_custom_set(N.astype("f4"))
+        if X is None: sc.collection.objects.link(bpy.data.objects.new(r["name"], me))
+        else:
+            F = np.diag([1., -1, 1, 1])
+            for m in X: m = F @ m @ F; m[:3, 3] *= .01; o = bpy.data.objects.new(r["name"], me); o.matrix_world = Matrix(m.tolist()); sc.collection.objects.link(o)
+print("PV loaded", round(time.time() - t0), len(bpy.data.objects)); c = bpy.data.cameras.new("c"); co = bpy.data.objects.new("c", c); sc.collection.objects.link(co); sc.camera = co; c.angle = math.radians(78); c.clip_end = 3000; c.clip_start = .05; sc.render.engine = "BLENDER_WORKBENCH"; d = sc.display.shading; d.light = "STUDIO"; d.color_type = "VERTEX"; d.show_shadows = True; d.show_cavity = True; d.cavity_type = "BOTH"; sc.display.light_direction = (-.5, .4, .77); sc.render.resolution_x, sc.render.resolution_y = 960, 540; sc.render.image_settings.file_format = "PNG"; sc.world = bpy.data.worlds.new("w"); sc.world.color = (.35, .5, .75); d.background_type = "WORLD"; fs = []
+for s in S: co.matrix_world = Matrix.Translation(s["pos"]) @ Vector(s["fwd"]).to_track_quat("-Z", "Y").to_matrix().to_4x4(); sc.render.filepath = f"{os.environ.get('TEMP', 'C:/Temp')}/wpv_{s['name']}.png".replace("\\", "/"); bpy.ops.render.render(write_still=True); fs.append(sc.render.filepath)
+import subprocess; subprocess.run(["C:/Python314/python.exe", R + "world/src/WORLD/walk.py", "sheet", "x", a[1], *fs]); print("PV done", round(time.time() - t0))

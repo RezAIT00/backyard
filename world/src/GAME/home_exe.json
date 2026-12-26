@@ -1,0 +1,540 @@
+{
+"out": "C:/Backyard/checks/GAME/homeexe",
+"cues": [
+{
+"t": 1.0,
+"shot": "01_start.png"
+},
+{
+"t": 1.4,
+"key": "Down"
+},
+{
+"t": 1.6,
+"key": "Enter"
+},
+{
+"t": 2.5,
+"shot": "02_places.png"
+},
+{
+"t": 2.8,
+"key": "Escape"
+},
+{
+"t": 3.3,
+"key": "Enter"
+},
+{
+"t": 5.5,
+"shot": "03_up.png",
+"say": "stood up"
+},
+{
+"t": 5.9,
+"place": [
+0.1,
+-1.6,
+0,
+88
+]
+},
+{
+"t": 6.2,
+"look": [
+88,
+-4
+]
+},
+{
+"t": 7.7,
+"shot": "10_backdoora.png"
+},
+{
+"t": 7.8,
+"key": "E"
+},
+{
+"t": 9.4,
+"shot": "10_backdoorb.png"
+},
+{
+"t": 9.5,
+"key": "W",
+"hold": 2.2
+},
+{
+"t": 11.7,
+"shot": "10_backdoorz.png",
+"say": "10_backdoor end"
+},
+{
+"t": 12.1,
+"place": [
+0,
+9,
+-0.2,
+90
+]
+},
+{
+"t": 12.4,
+"look": [
+90,
+-4
+]
+},
+{
+"t": 13.9,
+"shot": "11_gardena.png"
+},
+{
+"t": 13.95,
+"key": "LeftShift",
+"hold": 3.0
+},
+{
+"t": 14.0,
+"key": "W",
+"hold": 3.0
+},
+{
+"t": 17.0,
+"shot": "11_gardenz.png",
+"say": "11_garden end"
+},
+{
+"t": 17.4,
+"place": [
+1.2,
+-7.9,
+0,
+-90
+]
+},
+{
+"t": 17.7,
+"look": [
+-90,
+-4
+]
+},
+{
+"t": 19.2,
+"shot": "12_frontdoora.png"
+},
+{
+"t": 19.3,
+"key": "E"
+},
+{
+"t": 20.9,
+"shot": "12_frontdoorb.png"
+},
+{
+"t": 21.0,
+"key": "W",
+"hold": 2.5
+},
+{
+"t": 23.5,
+"shot": "12_frontdoorz.png",
+"say": "12_frontdoor end"
+},
+{
+"t": 23.9,
+"place": [
+-6.4,
+-2,
+-0.2,
+90
+]
+},
+{
+"t": 24.2,
+"look": [
+90,
+-4
+]
+},
+{
+"t": 25.7,
+"shot": "13_sidegatea.png"
+},
+{
+"t": 25.8,
+"key": "E"
+},
+{
+"t": 27.4,
+"shot": "13_sidegateb.png"
+},
+{
+"t": 27.5,
+"key": "W",
+"hold": 2.5
+},
+{
+"t": 30.0,
+"shot": "13_sidegatez.png",
+"say": "13_sidegate end"
+},
+{
+"t": 30.4,
+"place": [
+12,
+-17.7,
+-0.27,
+0
+]
+},
+{
+"t": 30.7,
+"look": [
+0,
+-4
+]
+},
+{
+"t": 32.2,
+"shot": "20_easta.png"
+},
+{
+"t": 32.25,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 32.3,
+"key": "W",
+"hold": 4
+},
+{
+"t": 36.3,
+"shot": "20_eastz.png",
+"say": "20_east end"
+},
+{
+"t": 36.7,
+"place": [
+12,
+-23,
+-0.27,
+0
+]
+},
+{
+"t": 37.0,
+"look": [
+0,
+-4
+]
+},
+{
+"t": 38.5,
+"shot": "21_east_roada.png"
+},
+{
+"t": 38.55,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 38.6,
+"key": "W",
+"hold": 4
+},
+{
+"t": 42.6,
+"shot": "21_east_roadz.png",
+"say": "21_east_road end"
+},
+{
+"t": 43.0,
+"place": [
+-12,
+-17.7,
+-0.27,
+180
+]
+},
+{
+"t": 43.3,
+"look": [
+180,
+-4
+]
+},
+{
+"t": 44.8,
+"shot": "22_westa.png"
+},
+{
+"t": 44.85,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 44.9,
+"key": "W",
+"hold": 4
+},
+{
+"t": 48.9,
+"shot": "22_westz.png",
+"say": "22_west end"
+},
+{
+"t": 49.3,
+"place": [
+-12,
+-23,
+-0.27,
+180
+]
+},
+{
+"t": 49.6,
+"look": [
+180,
+-4
+]
+},
+{
+"t": 51.1,
+"shot": "23_west_roada.png"
+},
+{
+"t": 51.15,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 51.2,
+"key": "W",
+"hold": 4
+},
+{
+"t": 55.2,
+"shot": "23_west_roadz.png",
+"say": "23_west_road end"
+},
+{
+"t": 55.6,
+"place": [
+14,
+-24,
+-0.27,
+-50
+]
+},
+{
+"t": 55.9,
+"look": [
+-50,
+-4
+]
+},
+{
+"t": 57.4,
+"shot": "24_corner_sea.png"
+},
+{
+"t": 57.45,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 57.5,
+"key": "W",
+"hold": 4
+},
+{
+"t": 61.5,
+"shot": "24_corner_sez.png",
+"say": "24_corner_se end"
+},
+{
+"t": 61.9,
+"place": [
+-14,
+-24,
+-0.27,
+-130
+]
+},
+{
+"t": 62.2,
+"look": [
+-130,
+-4
+]
+},
+{
+"t": 63.7,
+"shot": "25_corner_swa.png"
+},
+{
+"t": 63.75,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 63.8,
+"key": "W",
+"hold": 4
+},
+{
+"t": 67.8,
+"shot": "25_corner_swz.png",
+"say": "25_corner_sw end"
+},
+{
+"t": 68.2,
+"place": [
+-7.2,
+-34,
+-0.3,
+-90
+]
+},
+{
+"t": 68.5,
+"look": [
+-90,
+-4
+]
+},
+{
+"t": 70.0,
+"shot": "26_s5_sidea.png"
+},
+{
+"t": 70.05,
+"key": "LeftShift",
+"hold": 3
+},
+{
+"t": 70.1,
+"key": "W",
+"hold": 3
+},
+{
+"t": 73.1,
+"shot": "26_s5_sidez.png",
+"say": "26_s5_side end"
+},
+{
+"t": 73.5,
+"place": [
+-1.0,
+-32.6,
+-0.25,
+-90
+]
+},
+{
+"t": 73.8,
+"look": [
+-90,
+-4
+]
+},
+{
+"t": 75.3,
+"shot": "27_s5_doora.png"
+},
+{
+"t": 75.4,
+"key": "W",
+"hold": 2
+},
+{
+"t": 77.4,
+"shot": "27_s5_doorz.png",
+"say": "27_s5_door end"
+},
+{
+"t": 77.8,
+"place": [
+12,
+-14,
+-0.27,
+90
+]
+},
+{
+"t": 78.1,
+"look": [
+90,
+-4
+]
+},
+{
+"t": 79.6,
+"shot": "28_north_ea.png"
+},
+{
+"t": 79.65,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 79.7,
+"key": "W",
+"hold": 4
+},
+{
+"t": 83.7,
+"shot": "28_north_ez.png",
+"say": "28_north_e end"
+},
+{
+"t": 84.1,
+"place": [
+-12,
+-14,
+-0.27,
+90
+]
+},
+{
+"t": 84.4,
+"look": [
+90,
+-4
+]
+},
+{
+"t": 85.9,
+"shot": "29_north_wa.png"
+},
+{
+"t": 85.95,
+"key": "LeftShift",
+"hold": 4
+},
+{
+"t": 86.0,
+"key": "W",
+"hold": 4
+},
+{
+"t": 90.0,
+"shot": "29_north_wz.png",
+"say": "29_north_w end"
+},
+{
+"t": 90.5,
+"key": "Escape"
+},
+{
+"t": 91.3,
+"shot": "40_pause.png"
+},
+{
+"t": 91.6,
+"say": "end"
+}
+]
+}

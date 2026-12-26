@@ -1,0 +1,1 @@
+import json; d = json.load(open("film.json")); L = d if isinstance(d, list) else d["shots"]; q = [s for s in L if s["name"] in ("c_table", "c_dine", "c_sink", "h_kit", "f0330", "f0005", "h_door")]; json.dump(q if isinstance(d, list) else dict(d, shots=q), open("r4.json", "w")); print(len(q))

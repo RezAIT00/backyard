@@ -1,0 +1,1 @@
+{"out": "C:/Backyard/checks/ue", "settle": 60, "measure": 30, "shots": [{"name": "door_in", "pos": [0, -2, 1.5], "fwd": [0, 1, -0.1], "up": [0, 0.1, 1], "hfov": 78, "ev": 0}, {"name": "door_out", "pos": [0.8, 2, 1.5], "fwd": [-0.35, -1, -0.1], "up": [0, 0, 1], "hfov": 78, "ev": 0}]}

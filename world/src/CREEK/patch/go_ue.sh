@@ -1,0 +1,4 @@
+#!/bin/bash
+# go_ue.sh [mats] [plants] [map]    one finished batch of the hero patch into Unreal in ONE turn of the queue: bake + (materials) + area + (planting) + (test map /Game/Maps/Test_CREEKP)
+cd /c/Backyard/unreal/tools; ./bake.sh CREEKP; s="ue_area.py CREEKP inc=1"; for a in "$@"; do case $a in flora) s="ue_flora.py mesh small_ck + ue_crk.py litter + $s";; trees) s="ue_flora.py trees T_ck + $s";; feet) s="ue_flora.py mesh small_ckfeet + ue_crk.py foot footmats + $s";; bark) s="ue_crk.py bark + $s";; mats) s="ue_crk.py x + $s";; water) s="ue_crk.py water + $s";; plants) s="$s + ue_flora.py plant FL_CREEKP";; map) s="$s + ue_main.py Test_CREEKP CREEKP WORLD FL_CREEKP";; esac; done
+MAXS=2400 ./ue.sh ue_chain.py CREEKP $s 2>&1 | grep -E "BY |FAILED|Error|not saved|could not" | cut -c1-240 | tail -40

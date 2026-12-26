@@ -1,0 +1,12 @@
+"""the feet with trunk and ground, quick pictures without Blender -> checks/CREEK/crops/pfeet.jpg.   WORLD_py pfeet_view.py [n]"""
+import sys, os, json, numpy as np; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import pfeet as pf, pg; from rayview import picture; from PIL import Image, ImageDraw; from concurrent.futures import ThreadPoolExecutor
+J = json.load(open(pf.DST + "plants.json")); L = []
+for r in J["plants"]:
+    if r["mesh"] in pf.SCAN: X = np.fromfile(pf.DST + r["file"] + ".inst", "f4").reshape(-1, 4, 4).astype(float); X = pf.Y @ X @ pf.Y; X[:, :3, 3] *= .01; e = pf.path_near(X[:, 0, 3], X[:, 1, 3]); L += [(q, r["mesh"], M) for q, M in zip(e, X) if pg.inside(M[0, 3:4], M[1, 3:4], 1.5)[0]]
+L.sort(key=lambda t: t[0]); n = int(sys.argv[1]) if len(sys.argv) > 1 else 20; L = L[:n]; W = 400; S = Image.new("RGB", (W * 5, W * ((n + 4) // 5)))
+def shot(t):
+    e, nm, M = t; V, T, N, U, C, slot, k, _ = pf.one(nm, M, 1); o = M[:3, 3].copy(); Wg, Ug, Cg, _ = pf.grid(nm); m = Wg.shape; q = Wg.reshape(-1, 3) @ M[:3, :3].T + M[:3, 3]; i = (np.arange(m[0] - 1)[:, None] * m[1] + np.arange(m[1] - 1)[None]).ravel(); Tt = np.concatenate([np.stack([i, i + 1, i + m[1] + 1], 1), np.stack([i, i + m[1] + 1, i + m[1]], 1)]); x = np.arange(-1.6, 1.61, .04); gx, gy = np.meshgrid(o[0] + x, o[1] + x, indexing="ij"); gz = pg.HZ(gx.ravel(), gy.ravel()); G = np.c_[gx.ravel(), gy.ravel(), gz]; a = len(x); i = (np.arange(a - 1)[:, None] * a + np.arange(a - 1)[None]).ravel(); Tg = np.concatenate([np.stack([i, i + a, i + a + 1], 1), np.stack([i, i + a + 1, i + 1], 1)])
+    VV = np.concatenate([V, q, G]) - o; TT = np.concatenate([T, Tt + len(V), Tg + len(V) + len(q)]); CC = np.concatenate([C * .22, Cg.reshape(-1, 3) * .22, np.tile([.13, .10, .07], (len(G), 1))]); g = np.array([float(pg.at("gx", o[0], o[1])), float(pg.at("gy", o[0], o[1]))]); d = -g / np.linalg.norm(g) if np.linalg.norm(g) > .15 else np.array([.8, .6]); d = np.array([d[0] * .9 - d[1] * .5, d[1] * .9 + d[0] * .5]); eye = np.r_[d * 2.1, 1.15]; im = Image.fromarray(picture(VV, TT, CC, eye, (0, 0, .32), (W, W), 52)); ImageDraw.Draw(im).text((6, 6), f"{nm[4:]} {k} {o[0]:.1f} {o[1]:.1f}  {e:.1f} m", fill=(200, 0, 0)); return im
+with ThreadPoolExecutor(6) as ex:
+    for i, im in enumerate(ex.map(shot, L)): S.paste(im, (i % 5 * W, i // 5 * W))
+S.save(pg.R + "/checks/CREEK/crops/pfeet.jpg", quality=90)

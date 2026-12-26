@@ -1,0 +1,437 @@
+{
+ "things": [
+  {
+   "id": "HOUSE_armchair",
+   "type": "sit",
+   "eye": [
+    -1.757,
+    -4.178,
+    1.11
+   ],
+   "yaw": 98,
+   "stand": [
+    -1.7,
+    -3.6
+   ],
+   "pitch": -12
+  },
+  {
+   "id": "HOUSE_sofa_a",
+   "type": "sit",
+   "eye": [
+    -3.05,
+    -3.04,
+    1.17
+   ],
+   "yaw": 0,
+   "stand": [
+    -2.2,
+    -3.5
+   ],
+   "pitch": -6
+  },
+  {
+   "id": "HOUSE_sofa_b",
+   "type": "sit",
+   "eye": [
+    -3.05,
+    -2.19,
+    1.17
+   ],
+   "yaw": 0,
+   "stand": [
+    -2.2,
+    -1.8
+   ],
+   "pitch": -6
+  },
+  {
+   "id": "HOUSE_lounge",
+   "type": "sit",
+   "eye": [
+    -2.9,
+    -6.47,
+    1.13
+   ],
+   "yaw": -40,
+   "stand": [
+    -2.15,
+    -6.95
+   ],
+   "pitch": -6
+  },
+  {
+   "id": "HOUSE_desk",
+   "type": "sit",
+   "eye": [
+    -2.09,
+    -8.24,
+    1.19
+   ],
+   "yaw": -90,
+   "stand": [
+    -1.55,
+    -8.05
+   ],
+   "pitch": -10
+  },
+  {
+   "id": "HOUSE_floorlamp",
+   "type": "lamp",
+   "at": [
+    -2.441,
+    -4.878,
+    1.376
+   ],
+   "parts": [],
+   "lights": [
+    {
+     "pos": [
+      -2.45,
+      -4.9,
+      1.4
+     ],
+     "lumens": 700,
+     "kelvin": 2750,
+     "radius": 0.03
+    }
+   ],
+   "on": false
+  },
+  {
+   "id": "HOUSE_pendant",
+   "type": "lamp",
+   "at": [
+    2.02,
+    -3.28,
+    2.0
+   ],
+   "parts": [],
+   "lights": [
+    {
+     "pos": [
+      2.02,
+      -3.28,
+      2.02
+     ],
+     "lumens": 800,
+     "kelvin": 2750,
+     "radius": 0.03
+    }
+   ],
+   "on": false
+  },
+  {
+   "id": "HOUSE_desklamp",
+   "type": "lamp",
+   "at": [
+    -2.73,
+    -8.97,
+    1.1
+   ],
+   "parts": [],
+   "lights": [
+    {
+     "pos": [
+      -2.6,
+      -8.8,
+      1.28
+     ],
+     "lumens": 450,
+     "kelvin": 2900,
+     "radius": 0.03,
+     "cone": 110,
+     "dir": [
+      0.15,
+      0.1,
+      -1
+     ]
+    }
+   ],
+   "on": false
+  },
+  {
+   "id": "HOUSE_living_light",
+   "type": "lamp",
+   "at": [
+    -0.615,
+    -0.17,
+    1.18
+   ],
+   "parts": [
+    "SHELL_lamp_living"
+   ],
+   "lights": [
+    {
+     "pos": [
+      -1.45,
+      -2.7,
+      2.46
+     ],
+     "lumens": 1100,
+     "kelvin": 2750,
+     "radius": 0.1
+    }
+   ],
+   "on": false
+  },
+  {
+   "id": "HOUSE_hall_light",
+   "type": "lamp",
+   "at": [
+    0.34,
+    -6.4,
+    1.18
+   ],
+   "parts": [
+    "SHELL_lamp_hall"
+   ],
+   "lights": [
+    {
+     "pos": [
+      -0.2,
+      -6.75,
+      2.34
+     ],
+     "lumens": 3000,
+     "kelvin": 3000,
+     "radius": 0.08,
+     "shadow": true,
+     "range": 4.5,
+     "boost": 1.5
+    }
+   ],
+   "on": true
+  },
+  {
+   "id": "HOUSE_entry_light",
+   "type": "lamp",
+   "at": [
+    1.86,
+    -9.23,
+    1.18
+   ],
+   "parts": [
+    "HALL_lamp_entry"
+   ],
+   "lights": [
+    {
+     "pos": [
+      1.25,
+      -7.35,
+      2.33
+     ],
+     "lumens": 3000,
+     "kelvin": 3000,
+     "radius": 0.1,
+     "shadow": true,
+     "range": 4.5,
+     "boost": 1.5
+    },
+    {
+     "kelvin": 3000,
+     "radius": 0.1,
+     "shadow": true,
+     "range": 3.2,
+     "boost": 1.5,
+     "pos": [
+      2.72,
+      -5.55,
+      4.1
+     ],
+     "lumens": 1600
+    }
+   ],
+   "on": true
+  },
+  {
+   "id": "HOUSE_study_light",
+   "type": "lamp",
+   "at": [
+    -0.88,
+    -6.54,
+    1.18
+   ],
+   "parts": [
+    "HALL_lamp_study"
+   ],
+   "lights": [
+    {
+     "pos": [
+      -2.25,
+      -7.45,
+      2.33
+     ],
+     "lumens": 900,
+     "kelvin": 2750,
+     "radius": 0.1
+    }
+   ],
+   "on": false
+  },
+  {
+   "id": "HOUSE_postcard",
+   "type": "look",
+   "parts": [
+    "PROPS_postcard"
+   ],
+   "at": [
+    -1.178,
+    -5.362,
+    1.114
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "HOUSE_mug",
+   "type": "look",
+   "parts": [
+    "PROPS_mug"
+   ],
+   "at": [
+    -1.943,
+    -2.897,
+    0.471
+   ],
+   "hold": 0.32,
+   "text": "Cold."
+  },
+  {
+   "id": "HOUSE_remote",
+   "type": "look",
+   "parts": [
+    "PROPS_remote"
+   ],
+   "at": [
+    -1.922,
+    -2.632,
+    0.432
+   ],
+   "hold": 0.32
+  },
+  {
+   "id": "HOUSE_phone",
+   "type": "look",
+   "parts": [
+    "PROPS_phone"
+   ],
+   "at": [
+    -2.234,
+    -3.046,
+    0.427
+   ],
+   "hold": 0.3,
+   "text": "Three missed calls, all from the dentist."
+  },
+  {
+   "id": "HOUSE_jar",
+   "type": "look",
+   "parts": [
+    "PROPS_jar"
+   ],
+   "at": [
+    -1.017,
+    -5.425,
+    1.44
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "HOUSE_mug_red",
+   "type": "look",
+   "parts": [
+    "KITCHEN_mug_red"
+   ],
+   "at": [
+    2.969,
+    -0.6,
+    0.787
+   ],
+   "hold": 0.32
+  },
+  {
+   "id": "HOUSE_mug_yellow",
+   "type": "look",
+   "parts": [
+    "KITCHEN_mug_yel"
+   ],
+   "at": [
+    2.517,
+    -0.562,
+    0.994
+   ],
+   "hold": 0.32
+  },
+  {
+   "id": "HOUSE_mug_study",
+   "type": "look",
+   "parts": [
+    "HALL_mug"
+   ],
+   "at": [
+    -1.838,
+    -9.007,
+    0.816
+   ],
+   "hold": 0.32,
+   "text": "The tea bag is still in it."
+  },
+  {
+   "id": "HOUSE_globe",
+   "type": "look",
+   "parts": [
+    "HALL_globe_1"
+   ],
+   "at": [
+    -1.635,
+    -8.972,
+    0.955
+   ],
+   "hold": 0.6,
+   "text": "Two of the countries on it no longer exist."
+  },
+  {
+   "id": "HOUSE_radio",
+   "type": "look",
+   "parts": [
+    "HALL_radio_1"
+   ],
+   "at": [
+    -2.18,
+    -6.05,
+    0.668
+   ],
+   "hold": 0.5
+  },
+  {
+   "id": "HOUSE_map",
+   "type": "read",
+   "at": [
+    2.193,
+    -6.49,
+    1.55
+   ],
+   "text": "The town and the creek. Someone has marked this house in pencil."
+  },
+  {
+   "id": "HOUSE_post",
+   "type": "read",
+   "at": [
+    1.352,
+    -5.979,
+    0.805
+   ],
+   "text": "Mostly bills. One hand-written envelope."
+  },
+  {
+   "id": "HOUSE_calendar",
+   "type": "read",
+   "at": [
+    1.02,
+    -5.655,
+    1.5
+   ],
+   "text": "Saturday: mow the lawn."
+  }
+ ]
+}

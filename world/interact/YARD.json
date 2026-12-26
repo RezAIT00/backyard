@@ -1,0 +1,64 @@
+{
+ "things": [
+  {
+   "id": "YARD_chair_fold_a",
+   "type": "sit",
+   "eye": [
+    2.911,
+    1.569,
+    0.988
+   ],
+   "yaw": 128,
+   "pitch": -3,
+   "stand": [
+    2.37,
+    1.91
+   ]
+  },
+  {
+   "id": "YARD_chair_fold_b",
+   "type": "sit",
+   "eye": [
+    2.158,
+    3.081,
+    0.988
+   ],
+   "yaw": 118,
+   "pitch": -3,
+   "stand": [
+    1.94,
+    3.68
+   ]
+  },
+  {
+   "id": "YARD_chair_plastic_a",
+   "type": "sit",
+   "eye": [
+    1.546,
+    1.811,
+    1.061
+   ],
+   "yaw": -19,
+   "pitch": -3,
+   "stand": [
+    2.15,
+    1.6
+   ]
+  },
+  {
+   "id": "YARD_chair_plastic_b",
+   "type": "sit",
+   "eye": [
+    4.54,
+    5.069,
+    1.005
+   ],
+   "yaw": 117,
+   "pitch": -3,
+   "stand": [
+    4.25,
+    5.64
+   ]
+  }
+ ]
+}

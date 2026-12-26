@@ -1,0 +1,2 @@
+using UnrealBuildTool;
+public class BackyardEditor : ModuleRules { public BackyardEditor(ReadOnlyTargetRules Target) : base(Target) { PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs; PublicDependencyModuleNames.AddRange(new string[]{"Core","CoreUObject","Engine","Backyard"}); PrivateDependencyModuleNames.AddRange(new string[]{"UnrealEd","MeshDescription","StaticMeshDescription","MeshUtilitiesCommon","AssetRegistry","Json","PhysicsCore","RHI","RenderCore"}); } }

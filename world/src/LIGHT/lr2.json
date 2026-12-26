@@ -1,0 +1,397 @@
+{
+"out": "C:/Backyard/checks/LIGHT/lr2",
+"settle": 90,
+"measure": 40,
+"shots": [
+{
+"name": "rev_10075_l4",
+"pos": [
+1.19839,
+-9.12353,
+1.68247
+],
+"fwd": [
+-0.1918991260598461,
+0.9807998211580983,
+-0.034733790949302325
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 0.184,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 260
+},
+{
+"name": "rev_10075_l2",
+"pos": [
+1.19839,
+-9.12353,
+1.68247
+],
+"fwd": [
+-0.1918991260598461,
+0.9807998211580983,
+-0.034733790949302325
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 0.184,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 90
+},
+{
+"name": "rev_10075_l4b",
+"pos": [
+1.19839,
+-9.12353,
+1.68247
+],
+"fwd": [
+-0.1918991260598461,
+0.9807998211580983,
+-0.034733790949302325
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 0.184,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 90
+},
+{
+"name": "rev_10175_l4",
+"pos": [
+0.744,
+-7.79346,
+1.66809
+],
+"fwd": [
+-0.14078723579898708,
+0.9891607985082276,
+-0.04171173612601207
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 1.334,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 260
+},
+{
+"name": "rev_10175_l2",
+"pos": [
+0.744,
+-7.79346,
+1.66809
+],
+"fwd": [
+-0.14078723579898708,
+0.9891607985082276,
+-0.04171173612601207
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 1.334,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 90
+},
+{
+"name": "rev_10175_l4b",
+"pos": [
+0.744,
+-7.79346,
+1.66809
+],
+"fwd": [
+-0.14078723579898708,
+0.9891607985082276,
+-0.04171173612601207
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 1.334,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 90
+},
+{
+"name": "stairs_l4",
+"pos": [
+1.35,
+-8.95,
+1.68
+],
+"fwd": [
+0.75,
+1,
+0.12
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 0.6,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 260
+},
+{
+"name": "stairs_l2",
+"pos": [
+1.35,
+-8.95,
+1.68
+],
+"fwd": [
+0.75,
+1,
+0.12
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 0.6,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 90
+},
+{
+"name": "stairs_l4b",
+"pos": [
+1.35,
+-8.95,
+1.68
+],
+"fwd": [
+0.75,
+1,
+0.12
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 0.6,
+"open": [
+"HOUSE_front"
+],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 90
+},
+{
+"name": "fwd_3400_l4",
+"pos": [
+0.22601,
+-6.96179,
+1.64682
+],
+"fwd": [
+-0.009255679332419933,
+-0.9982985088335022,
+-0.057570996698868525
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 1.254,
+"open": [],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 260
+},
+{
+"name": "fwd_3400_l2",
+"pos": [
+0.22601,
+-6.96179,
+1.64682
+],
+"fwd": [
+-0.009255679332419933,
+-0.9982985088335022,
+-0.057570996698868525
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 1.254,
+"open": [],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 90
+},
+{
+"name": "fwd_3400_l4b",
+"pos": [
+0.22601,
+-6.96179,
+1.64682
+],
+"fwd": [
+-0.009255679332419933,
+-0.9982985088335022,
+-0.057570996698868525
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"ev": 1.254,
+"open": [],
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 90
+},
+{
+"name": "h_kit_l4",
+"pos": [
+-0.6,
+-4.6,
+1.68
+],
+"fwd": [
+1,
+0.72,
+-0.1
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 260,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+},
+{
+"name": "h_kit_l2",
+"pos": [
+-0.6,
+-4.6,
+1.68
+],
+"fwd": [
+1,
+0.72,
+-0.1
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+]
+},
+{
+"name": "h_kit_l4b",
+"pos": [
+-0.6,
+-4.6,
+1.68
+],
+"fwd": [
+1,
+0.72,
+-0.1
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"ev": 0.9,
+"settle": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+}
+]
+}

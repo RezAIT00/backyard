@@ -1,0 +1,33 @@
+{
+ "doors": [
+  {
+   "id": "TOWN_hardware",
+   "hinge": [
+    176.6264,
+    -286.0623,
+    -5.185
+   ],
+   "open": 88,
+   "both": false,
+   "parts": [
+    "HS_B5_door_hardware",
+    "HS_B5_door_hardware_glass",
+    "HS_B5_door_hardware_paint",
+    "HS_B5_door_hardware_peel",
+    "SIGNS_door_hardware",
+    "HS_B5_door_hardware_closed"
+   ],
+   "kind": "shop",
+   "weight": 1.6,
+   "autoclose": 4,
+   "needs": "HARDWARE",
+   "iflocked": [
+    "HS_B5_door_hardware_closed",
+    "HS_B5_closed_hardware"
+   ],
+   "ifopen": [
+    "SIGNS_door_hardware"
+   ]
+  }
+ ]
+}

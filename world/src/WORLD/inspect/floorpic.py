@@ -1,0 +1,2 @@
+import sys,numpy as np,cv2; sys.path.insert(0,'.'); import load
+P=sys.argv[1]; O=load.ROOT+'/checks/WORLD/inspect/'; f=np.load(O+P+'_floor.npy'); lo,hi=load.BOX[P]; im=np.zeros((int((hi[1]-lo[1])*4)+1,int((hi[0]-lo[0])*4)+1,3),np.uint8); x=((f[:,0]-lo[0])*4).astype(int); y=((hi[1]-f[:,1])*4).astype(int); z=(f[:,2]-f[:,2].min())/(np.ptp(f[:,2])+1e-6); im[y,x]=np.c_[255*z,z*0+150,255-255*z].astype(np.uint8); cv2.imwrite(O+P+'_floor.png',cv2.resize(im,None,fx=4,fy=4,interpolation=0)); print(P,len(f),f.min(0),f.max(0))

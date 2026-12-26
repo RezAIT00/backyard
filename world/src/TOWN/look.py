@@ -1,0 +1,20 @@
+"""Cycles picture of a .blend with the film's sun:  ./bl.sh ../../world/blend/TOWN.blend ../../world/src/TOWN/look.py cams.json [name ...] [w=1280] [s=48]
+cams: {"name": {"pos": [x,y,z] or "eye": [x,y] (1.68 m above ground), "to": [x,y,z], "fov": 78}}"""
+import bpy, sys, json, math; sys.path.insert(0, r"C:/Backyard/world"); import plan; from mathutils import Vector
+av = sys.argv[sys.argv.index("--") + 1:]; J = json.load(open(av[0])); kv = dict(a.split("=") for a in av[1:] if "=" in a); nm = [a for a in av[1:] if "=" not in a and a in J] or list(J); sc = bpy.context.scene; sc.render.engine = "CYCLES"; p = bpy.context.preferences.addons["cycles"].preferences; p.compute_device_type = "OPTIX"; p.refresh_devices()
+for d in p.devices: d.use = d.type == "OPTIX"
+sc.cycles.device = "GPU"; sc.cycles.samples = int(kv.get("s", 48)); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6; sc.cycles.transparent_max_bounces = 8; w = sc.world = bpy.data.worlds.new("w"); w.use_nodes = True; bg = next(n for n in w.node_tree.nodes if n.type == "BACKGROUND"); bg.inputs[0].default_value = (.50, .68, 1., 1); bg.inputs[1].default_value = 1.6
+az, el = math.radians(32), math.radians(35); to = Vector((-math.sin(az) * math.cos(el), math.cos(az) * math.cos(el), math.sin(el))); l = bpy.data.lights.new("s", "SUN"); l.energy = 16; l.color = (1, .9, .77); l.angle = .0093; o = bpy.data.objects.new("s", l); sc.collection.objects.link(o); o.rotation_euler = to.to_track_quat("Z", "Y").to_euler()
+import numpy as np; X, Y = np.meshgrid(np.arange(-60, 360, 3.), np.arange(-360, -150, 3.)); Z = plan.z(X, Y) - .02; n = X.shape[1]; me = bpy.data.meshes.new("gr"); i = (np.arange(n - 1)[None] + np.arange(len(X) - 1)[:, None] * n).ravel()
+def inb(x, y):
+    import block; return any(abs(((x - b.p0[0]) * b.eu[0] + (y - b.p0[1]) * b.eu[1]) - b.W / 2) < b.W / 2 + 0 and 0 < ((x - b.p0[0]) * b.ev[0] + (y - b.p0[1]) * b.ev[1]) < b.D for b in block.LIST)
+sys.path.insert(0, r"C:/Backyard/world/src/TOWN"); Z = np.where(np.vectorize(inb)(X, Y), Z - .8, Z); me.from_pydata(np.c_[X.ravel(), Y.ravel(), Z.ravel()].tolist(), [], np.stack([i, i + 1, i + 1 + n, i + n], 1).tolist()); g = bpy.data.materials.new("gr"); g.use_nodes = True; q = next(x for x in g.node_tree.nodes if x.type == "BSDF_PRINCIPLED"); q.inputs["Base Color"].default_value = (.22, .21, .19, 1); q.inputs["Roughness"].default_value = .9; me.materials.append(g)
+if not kv.get("noground"): sc.collection.objects.link(bpy.data.objects.new("gr", me))
+for m in bpy.data.materials:                                      # clear glass in Cycles
+    if m.get("ue") == "glass": q = next(x for x in m.node_tree.nodes if x.type == "BSDF_PRINCIPLED"); t = m.node_tree; o_ = next(x for x in t.nodes if x.type == "OUTPUT_MATERIAL"); a, b = t.nodes.new("ShaderNodeBsdfTransparent"), t.nodes.new("ShaderNodeBsdfGlossy"); b.inputs["Roughness"].default_value = .01; f = t.nodes.new("ShaderNodeFresnel"); f.inputs[0].default_value = 1.5; x = t.nodes.new("ShaderNodeMixShader"); t.links.new(f.outputs[0], x.inputs[0]); t.links.new(a.outputs[0], x.inputs[1]); t.links.new(b.outputs[0], x.inputs[2]); t.links.new(x.outputs[0], o_.inputs[0])
+try:
+    for L in json.load(open(bpy.path.abspath("//../lights/TOWN.json")))["lights"][:0]: pass
+except Exception: pass
+cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam; cam.data.clip_start = .02; cam.data.clip_end = 900; W = int(kv.get("w", 1280)); sc.render.resolution_x, sc.render.resolution_y = W, W * 9 // 16; sc.view_settings.view_transform = "AgX"
+for k in nm:
+    c = J[k]; pos = Vector(c["pos"]) if "pos" in c else Vector((*c["eye"], plan.z(*c["eye"]) + c.get("h", 1.68))); cam.location = pos; cam.rotation_euler = (Vector(c["to"]) - pos).to_track_quat("-Z", "Y").to_euler(); cam.data.angle = math.radians(c.get("fov", 78)); sc.view_settings.exposure = c.get("ev", -2.4) + float(kv.get("ev", 0)); sc.render.filepath = r"C:/Backyard/checks/TOWN/" + kv.get("pre", "c_") + k + ".jpg"; sc.render.image_settings.file_format = "JPEG"; bpy.ops.render.render(write_still=True); print("shot", k, flush=True)

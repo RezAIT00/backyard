@@ -1,0 +1,566 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/pf2",
+ "settle": 110,
+ "measure": 60,
+ "profile": true,
+ "shots": [
+  {
+   "name": "ra_base",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 300
+  },
+  {
+   "name": "ra_allow0",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 0",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_gi2",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 2",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_chk",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 2",
+    "r.Lumen.Reflections.DownsampleCheckerboard 1"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_int2",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 2",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 2",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_st0",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 0",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_sm1",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_loc4",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 4",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "ra_base2",
+   "pos": [
+    122.2,
+    -294.6,
+    -3.48
+   ],
+   "fwd": [
+    0.05,
+    -1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_base",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_allow0",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 0",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_gi2",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 2",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_chk",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 2",
+    "r.Lumen.Reflections.DownsampleCheckerboard 1"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_int2",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 2",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 2",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_st0",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 0",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_sm1",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_loc4",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 4",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  },
+  {
+   "name": "rb_base2",
+   "pos": [
+    118.6,
+    -298.6,
+    -3.48
+   ],
+   "fwd": [
+    0.95,
+    -0.1,
+    -0.08
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 90,
+   "cmds": [
+    "r.Shadow.Virtual.SMRT.RayCountLocal 8",
+    "r.Lumen.HardwareRayTracing.LightingMode 1",
+    "r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowMode 2",
+    "r.Lumen.HardwareRayTracing.HitLighting.ShadowTranslucencyMode 1",
+    "r.Lumen.ScreenProbeGather.IntegrateDownsampleFactor 1",
+    "r.Lumen.ScreenProbeGather.ShortRangeAO.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleFactor 1",
+    "r.Lumen.Reflections.DownsampleCheckerboard 0"
+   ],
+   "settle": 110
+  }
+ ]
+}

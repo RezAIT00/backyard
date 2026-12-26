@@ -1,0 +1,106 @@
+{
+ "doors": [
+  {
+   "id": "HOUSE_back",
+   "hinge": [
+    0.4575,
+    -0.1665,
+    0.03
+   ],
+   "open": 98,
+   "start": 0,
+   "kind": "wood",
+   "parts": [
+    "DOOR_leaf_all",
+    "DOOR_glass_in",
+    "DOOR_glass_out",
+    "DOOR_dirt_in",
+    "DOOR_dirt_out",
+    "DOOR_latch_all"
+   ],
+   "handles": [
+    {
+     "parts": [
+      "DOOR_lever_in_all",
+      "DOOR_lever_out_all"
+     ],
+     "pivot": [
+      -0.385,
+      -0.14,
+      0.96
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "turn": 38
+    }
+   ]
+  },
+  {
+   "id": "HOUSE_study",
+   "hinge": [
+    -0.873,
+    -7.598999999999999,
+    0.009
+   ],
+   "open": 88,
+   "kind": "wood",
+   "parts": [
+    "HALL_study_leaf"
+   ]
+  },
+  {
+   "id": "HOUSE_laundry",
+   "hinge": [
+    -0.5805,
+    -8.297,
+    0.01
+   ],
+   "open": 94,
+   "kind": "wood",
+   "parts": [
+    "HALL_laundry_leaf"
+   ],
+   "walk": false
+  },
+  {
+   "id": "HOUSE_front",
+   "hinge": [
+    0.7425000667572021,
+    -9.233499526977539,
+    0.029999999329447746
+   ],
+   "open": 98,
+   "kind": "glass",
+   "parts": [
+    "HALL_front_dirt_in",
+    "HALL_front_dirt_out",
+    "HALL_front_glass_in",
+    "HALL_front_glass_out",
+    "HALL_front_leaf_all",
+    "HALL_front_latch_all"
+   ],
+   "handles": [
+    {
+     "parts": [
+      "HALL_front_lever_in_all",
+      "HALL_front_lever_out_all"
+     ],
+     "pivot": [
+      1.5850000381469727,
+      -9.25999927520752,
+      0.9599999785423279
+     ],
+     "axis": [
+      0,
+      -1,
+      0
+     ],
+     "turn": 38
+    }
+   ]
+  }
+ ]
+}

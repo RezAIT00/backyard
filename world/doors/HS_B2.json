@@ -1,0 +1,33 @@
+{
+ "doors": [
+  {
+   "id": "TOWN_bookshop",
+   "hinge": [
+    99.3736,
+    -274.3821,
+    -5.23
+   ],
+   "open": 88,
+   "both": false,
+   "parts": [
+    "HS_B2_door_bookshop",
+    "HS_B2_door_bookshop_glass",
+    "HS_B2_door_bookshop_paint",
+    "HS_B2_door_bookshop_peel",
+    "SIGNS_door_bookshop",
+    "HS_B2_door_bookshop_closed"
+   ],
+   "kind": "shop",
+   "weight": 1.6,
+   "autoclose": 4,
+   "needs": "BOOKS",
+   "iflocked": [
+    "HS_B2_door_bookshop_closed",
+    "HS_B2_closed_bookshop"
+   ],
+   "ifopen": [
+    "SIGNS_door_bookshop"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+"out": "C:/Backyard/checks/GAME/two/b",
+"cues": [
+{
+"t": 1.0,
+"shot": "01_arrived.png",
+"say": "01_arrived"
+},
+{
+"t": 1.6,
+"key": "W",
+"say": "W",
+"hold": 2.5
+},
+{
+"t": 4.6,
+"shot": "02_walked.png",
+"say": "02_walked"
+},
+{
+"t": 5.2,
+"key": "LeftShift",
+"say": "LeftShift",
+"hold": 4
+},
+{
+"t": 5.2,
+"key": "W",
+"say": "W",
+"hold": 4
+},
+{
+"t": 9.6,
+"shot": "03_ran.png",
+"say": "03_ran"
+},
+{
+"t": 10.2,
+"key": "Escape",
+"say": "Escape"
+},
+{
+"t": 11.0,
+"shot": "04_pause.png",
+"say": "04_pause"
+},
+{
+"t": 11.6,
+"key": "Down",
+"say": "Down"
+},
+{
+"t": 12.0,
+"key": "Enter",
+"say": "Enter"
+},
+{
+"t": 12.8,
+"shot": "05_places.png",
+"say": "05_places"
+},
+{
+"t": 13.4,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 13.8,
+"key": "Up",
+"say": "Up"
+},
+{
+"t": 14.2,
+"shot": "06_on_the_house.png",
+"say": "06_on_the_house"
+},
+{
+"t": 14.8,
+"key": "Enter",
+"say": "Enter"
+}
+],
+"after": "C:/Backyard/world/src/GAME/two_c.json"
+}

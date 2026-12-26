@@ -1,0 +1,8 @@
+"""materials of the kit cars, the same in HS_CARS (Main Street) and HH_S5 (drive across the street)"""
+import os
+def car_mats(MT, U, mats, ROOT):
+    C_ = ROOT + "/assets/conv/tex/car_sedan60_"; f = lambda i: dict(base=C_ + f"{i}_base.png", orm=C_ + f"{i}_orm.png", **(dict(n=C_ + f"{i}_n.png") if os.path.exists(C_ + f"{i}_n.png") else {}))
+    MT["carpaint"] = U.tile("STREET_old_car_enamel", files=mats.own("carpaint"), size=1., rough_mul=.72, rough_add=-.02, var=0.); MT["carchrome"] = U.tile("STREET_old_chrome_metal", files=mats.own("oldchrome"), size=.5, tint=(.90, .925, .965), var=0.); MT["under"] = U.tile("STREET_sedan_under", files=f(0), size=1., tint=(1.3, 1.25, 1.15), var=0.); MT["lamp"] = U.tile("STREET_sedan_lamp", files=f(1), size=1., tint=(.62, .62, .64), var=0.); MT["carseat"] = U.tile("STREET_sedan_seat", files=f(2), size=1., tint=(6.3, 5.9, 5.1), var=0.); MT["cglass"] = U.glass("STREET_car_glass", .02); MT["plate"] = U.flat("STREET_car_plate_metal", (1, 1, 1), .42, 0., 0.); MT["clod"] = U.flat("STREET_plain_mud_crumb", (1, 1, 1), .95, 0., 0.)
+    MT["enamel"] = U.tile("STREET_enamel", files=mats.own("smooth"), size=.7, rough_add=.02, var=.0); MT["tyre"] = U.tile("STREET_car_tyre_rubber", files=mats.own("tyre"), size=.4, tint=(1.75, 1.85, 1.95), var=0.); MT["whitewall"] = U.flat("STREET_whitewall_rubber", (1, 1, 1), .62, 0., 0.); MT["lampplastic"] = U.flat("STREET_lamp_glossy_plastic", (1, 1, 1), .10, 0., 0.); MT["vinyl"] = U.tile("STREET_vinyl_roof", files=mats.own("smooth"), size=.25, rough_add=.12, var=0.)
+    MT["carrubber"] = U.flat("STREET_car_rubber", (.085, .084, .082), .58, 0., 0.)
+    MT.setdefault("leaf_dry", U.tile("STREET_dead_leaf_scan", files=mats.own("leafscan"), size=1., tint=(2., 1.9, 2.1), var=.0)); return MT

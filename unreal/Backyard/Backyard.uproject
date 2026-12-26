@@ -1,0 +1,35 @@
+{
+ "FileVersion": 3,
+ "EngineAssociation": "5.8",
+ "Category": "",
+ "Description": "Walkable backyard at film quality",
+ "Modules": [
+  {
+   "Name": "Backyard",
+   "Type": "Runtime",
+   "LoadingPhase": "Default"
+  },
+  {
+   "Name": "BackyardEditor",
+   "Type": "Editor",
+   "LoadingPhase": "Default"
+  }
+ ],
+ "Plugins": [
+  {
+   "Name": "PythonScriptPlugin",
+   "Enabled": true
+  },
+  {
+   "Name": "EditorScriptingUtilities",
+   "Enabled": true
+  },
+  {
+   "Name": "NaniteAssemblyEditorUtils",
+   "Enabled": true,
+   "TargetAllowList": [
+    "Editor"
+   ]
+  }
+ ]
+}

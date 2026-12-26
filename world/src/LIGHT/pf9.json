@@ -1,0 +1,204 @@
+{
+"out": "C:/Backyard/checks/LIGHT/pf9",
+"settle": 60,
+"measure": 60,
+"profile": true,
+"shots": [
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_new",
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 260
+},
+{
+"pos": [
+-0.811,
+-3.555,
+1.62
+],
+"fwd": [
+0.9699,
+0.2435,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"name": "room_newb",
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+0.0,
+-0.01,
+1.557
+],
+"fwd": [
+0.0,
+1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_back"
+],
+"name": "kdoor_new",
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+0.0,
+-0.01,
+1.557
+],
+"fwd": [
+0.0,
+1.0,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_back"
+],
+"name": "kdoor_newb",
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_new",
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 200
+},
+{
+"pos": [
+0.799,
+-7.35,
+1.62
+],
+"fwd": [
+0.3839,
+-0.9234,
+-0.05
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"open": [
+"HOUSE_front"
+],
+"name": "hall_newb",
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 60
+},
+{
+"name": "h_far",
+"pos": [
+1.2,
+-1.0,
+1.68
+],
+"fwd": [
+-0.45,
+-1,
+-0.12
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+},
+{
+"name": "h_kit",
+"pos": [
+-0.6,
+-4.6,
+1.68
+],
+"fwd": [
+1,
+0.72,
+-0.1
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+}
+]
+}

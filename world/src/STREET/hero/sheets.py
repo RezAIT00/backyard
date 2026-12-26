@@ -1,0 +1,12 @@
+"""our picture between two real photos.   python hero/sheets.py FOLDER/PRE OUT [view ...]   e.g.  python hero/sheets.py checks/STREET/hero/t3_ r3"""
+import sys, os, glob; from PIL import Image; R = "C:/Backyard/"; PH = R + "checks/STREET/photos/"; pre, out = sys.argv[1:3]; W = sys.argv[3:]
+REF = dict(a_door=("h_ewing_cape", "h_blue_cape"), b_six=("h_ewing_cape", "h_yellow_cape"), c_porch=("p_door1", "p_door2"), d_car=("car_rambler55", "car_old_blue"), g_drive=("h_mercer_drive", "h_white_cape"), f_patio=("p_door1", "h_ranch_fence"), h_over=("h_ewing_cape", "h_ranch_lawn"), e_gable=("h_white_cape", "h_mercer_drive")); H = 760
+REF.update(n_front=("h_ewing_cape", "h_blue_cape"), o_front=("h_ewing_cape", "h_yellow_cape")); REF.update(s60_a=("car_biscayne", "car_rambler55"), s60_dent=("car_old_green", "car_c10_side"), s60_wheel=("car_rambler55", "car_old_green"), s60_win=("car_biscayne", "car_old_blue"), s60_road=("car_old_blue", "car_old_white"), s80_a=("car_street_grey", "car_old_white"), s80_front=("car_caprice", "car_biscayne"), s80_side=("car_street_grey", "car_caprice"), s80_tail=("car_old_white", "car_street_grey"), van_a=("car_econoline", "car_caprice"), van_door=("car_econoline", "car_c10_side"), van_tail=("car_street_grey", "car_econoline"), pu_a=("car_stepside65", "car_rambler55"), pu_front=("car_stepside65", "car_c10_front"), pu_bed=("car_stepside65", "car_old_blue"), pu_door=("car_c10_side", "car_stepside65"), street_w=("../../WORLD/photos/st_main", "../../WORLD/photos/st_main2"), street_e=("../../WORLD/photos/st_main2", "../../WORLD/photos/st_main"))
+def fit(p, crop=None): a = Image.open(p).convert("RGB"); w = int(a.width * H / a.height); a = a.resize((w, H), Image.LANCZOS); m = int(H * 1.5); return a.crop(((w - m) // 2, 0, (w + m) // 2, H)) if w > m else a
+for v, (a, b) in REF.items():
+    if W and v not in W: continue
+    f = next((q for q in (R + pre + v + ".jpg", R + pre + v + ".png") if os.path.exists(q)), None); ref = [next((q for q in glob.glob(PH + n + ".*") if q.endswith((".jpg", ".png"))), None) for n in (a, b)]
+    if not f: continue
+    o = [fit(q) if q else Image.new("RGB", (400, H), (60, 0, 0)) for q in (ref[0], f, ref[1])]; s = Image.new("RGB", (sum(x.width for x in o) + 20, H), (0, 0, 0)); x = 0
+    for q in o: s.paste(q, (x, 0)); x += q.width + 10
+    D = R + ("checks/STREET/cars/sheets" if "/cars/" in pre else "checks/STREET/hero/sheets"); os.makedirs(D, exist_ok=True); s.save(f"{D}/{out}_{v}.jpg", quality=90); print(v, s.size)

@@ -1,0 +1,342 @@
+{
+ "out": "C:/Backyard/checks/LIGHT/sh",
+ "settle": 150,
+ "measure": 60,
+ "profile": false,
+ "shots": [
+  {
+   "name": "w2",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4,
+   "settle": 260
+  },
+  {
+   "name": "shelf_b",
+   "pos": [
+    118.4692,
+    -296.3779,
+    -3.567
+   ],
+   "fwd": [
+    -0.9884,
+    -0.1098,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 60,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "aisle_b",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "counter_b",
+   "pos": [
+    116.498,
+    -293.5784,
+    -3.487
+   ],
+   "fwd": [
+    -0.7879,
+    -0.5796,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "door_b",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "shelf_s",
+   "pos": [
+    118.4692,
+    -296.3779,
+    -3.567
+   ],
+   "fwd": [
+    -0.9884,
+    -0.1098,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 60,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows True"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "aisle_s",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows True"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "counter_s",
+   "pos": [
+    116.498,
+    -293.5784,
+    -3.487
+   ],
+   "fwd": [
+    -0.7879,
+    -0.5796,
+    -0.2079
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows True"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "door_s",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows True"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "aisle_n",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows False"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "door_n",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows False"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "aisle_s2",
+   "pos": [
+    118.3687,
+    -294.4773,
+    -3.487
+   ],
+   "fwd": [
+    0.1094,
+    -0.9842,
+    -0.1392
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows True"
+   ],
+   "ev": 0.4
+  },
+  {
+   "name": "door_s2",
+   "pos": [
+    118.181,
+    -292.7877,
+    -3.487
+   ],
+   "fwd": [
+    0.1098,
+    -0.9884,
+    -0.1045
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "hfov": 78,
+   "cmds": [
+    "ShowFlag.PointLights 1",
+    "ShowFlag.SpotLights 1",
+    "ShowFlag.RectLights 1",
+    "set RectLightComponent CastShadows True"
+   ],
+   "ev": 0.4
+  }
+ ]
+}

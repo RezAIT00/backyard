@@ -1,0 +1,53 @@
+{
+"out": "C:/Backyard/checks/GAME/two/b",
+"cues": [
+{
+"t": 1,
+"shot": "1_arrived.png",
+"say": "arrived"
+},
+{
+"t": 1.2,
+"key": "W",
+"hold": 3
+},
+{
+"t": 4.4,
+"shot": "2_walked.png",
+"say": "walked"
+},
+{
+"t": 4.6,
+"place": [
+136.4,
+-280,
+-5.2,
+6
+],
+"say": "to the road, no tub in the way"
+},
+{
+"t": 4.7,
+"look": [
+6,
+-3
+]
+},
+{
+"t": 5,
+"key": "W",
+"hold": 7.5
+},
+{
+"t": 11.8,
+"shot": "3_prompt.png",
+"say": "prompt"
+},
+{
+"t": 12.2,
+"key": "E",
+"say": "E"
+}
+],
+"after": "C:/Backyard/world/src/GAME/on_c.json"
+}

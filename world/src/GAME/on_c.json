@@ -1,0 +1,37 @@
+{
+"out": "C:/Backyard/checks/GAME/two/c",
+"cues": [
+{
+"t": 1,
+"shot": "1_back.png",
+"say": "back"
+},
+{
+"t": 1.2,
+"key": "W",
+"hold": 3
+},
+{
+"t": 4.4,
+"shot": "2_walked.png",
+"say": "walked"
+},
+{
+"t": 5,
+"key": "Escape"
+},
+{
+"t": 5.6,
+"shot": "3_pause.png",
+"say": "pause"
+},
+{
+"t": 6,
+"key": "Up"
+},
+{
+"t": 6.6,
+"key": "Enter"
+}
+]
+}

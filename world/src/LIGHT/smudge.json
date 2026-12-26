@@ -1,0 +1,691 @@
+{
+"out": "C:/Backyard/checks/LIGHT/smudge",
+"settle": 100,
+"measure": 10,
+"shots": [
+{
+"name": "f0372_base",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 240
+},
+{
+"name": "f0372_noao",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_hwao",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_bitmask",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_bent0",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_ds8",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 8",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_ds8noao",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 8",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_noscreen",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 0",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0372_base2",
+"pos": [
+-0.48648,
+-0.98059,
+1.64773
+],
+"fwd": [
+0.0966560612,
+0.9410710826,
+-0.3241096454
+],
+"up": [
+0.021139171599999992,
+0.32361992539999995,
+0.9459532342
+],
+"hfov": 78.0,
+"ev": 0.22,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_base",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 240
+},
+{
+"name": "f0388_noao",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_hwao",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_bitmask",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_bent0",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_ds8",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 8",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_ds8noao",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 8",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_noscreen",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 0",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+},
+{
+"name": "f0388_base2",
+"pos": [
+-0.45107,
+-1.00602,
+1.6666
+],
+"fwd": [
+0.3071080114,
+0.9502704554000001,
+-0.05180885179999983
+],
+"up": [
+0.01234335020000002,
+0.05045811319999993,
+0.9986566306000002
+],
+"hfov": 78.0,
+"ev": 0.14,
+"open": [
+"HOUSE_back"
+],
+"cmds": [
+"r.Lumen.ScreenProbeGather.ShortRangeAO 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HardwareRayTracing 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.BentNormal 1",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.HorizonSearch.VisibilityBitmask 0",
+"r.Lumen.ScreenProbeGather.ShortRangeAO.SlopeCompareToleranceScale 0.5",
+"r.Lumen.ScreenProbeGather.DownsampleFactor 16",
+"r.Lumen.ScreenProbeGather.NumAdaptiveProbes 8",
+"r.Lumen.ScreenProbeGather.ScreenTraces 1",
+"r.Lumen.HardwareRayTracing.LightingMode 1",
+"r.Lumen.ScreenProbeGather.SpatialFilterProbes 1",
+"r.Lumen.ScreenProbeGather.RadianceCache 1"
+],
+"warm": 1.0,
+"settle": 100
+}
+]
+}

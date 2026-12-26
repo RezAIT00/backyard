@@ -1,0 +1,175 @@
+{
+"out": "C:/Backyard/checks/LIGHT/low2",
+"settle": 90,
+"measure": 40,
+"shots": [
+{
+"name": "win_gi1",
+"up": [
+0,
+0,
+1
+],
+"settle": 200,
+"cmds": [
+"sg.GlobalIlluminationQuality 0",
+"sg.ReflectionQuality 0",
+"sg.ShadowQuality 0",
+"sg.PostProcessQuality 0",
+"sg.EffectsQuality 0",
+"sg.AntiAliasingQuality 0",
+"sg.ShadingQuality 0",
+"sg.GlobalIlluminationQuality 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Allow 0",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+],
+"pos": [
+-1.7,
+-3.7,
+1.6
+],
+"fwd": [
+-0.1,
+1,
+-0.08
+],
+"hfov": 80
+},
+{
+"name": "win_gi1_fix",
+"up": [
+0,
+0,
+1
+],
+"settle": 110,
+"cmds": [
+"r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+],
+"pos": [
+-1.7,
+-3.7,
+1.6
+],
+"fwd": [
+-0.1,
+1,
+-0.08
+],
+"hfov": 80
+},
+{
+"name": "kit_gi1",
+"up": [
+0,
+0,
+1
+],
+"settle": 200,
+"cmds": [
+"sg.GlobalIlluminationQuality 0",
+"sg.ReflectionQuality 0",
+"sg.ShadowQuality 0",
+"sg.PostProcessQuality 0",
+"sg.EffectsQuality 0",
+"sg.AntiAliasingQuality 0",
+"sg.ShadingQuality 0",
+"sg.GlobalIlluminationQuality 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Allow 0",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+],
+"pos": [
+-0.6,
+-4.6,
+1.68
+],
+"fwd": [
+1,
+0.72,
+-0.1
+],
+"hfov": 78
+},
+{
+"name": "kit_gi1_fix",
+"up": [
+0,
+0,
+1
+],
+"settle": 110,
+"cmds": [
+"r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+],
+"pos": [
+-0.6,
+-4.6,
+1.68
+],
+"fwd": [
+1,
+0.72,
+-0.1
+],
+"hfov": 78
+},
+{
+"name": "street_gi1",
+"up": [
+0,
+0,
+1
+],
+"settle": 200,
+"cmds": [
+"sg.GlobalIlluminationQuality 0",
+"sg.ReflectionQuality 0",
+"sg.ShadowQuality 0",
+"sg.PostProcessQuality 0",
+"sg.EffectsQuality 0",
+"sg.AntiAliasingQuality 0",
+"sg.ShadingQuality 0",
+"sg.GlobalIlluminationQuality 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Allow 0",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 0"
+],
+"pos": [
+1.2,
+-16,
+1.68
+],
+"fwd": [
+-1,
+0.35,
+-0.02
+],
+"hfov": 78
+},
+{
+"name": "street_gi1_fix",
+"up": [
+0,
+0,
+1
+],
+"settle": 110,
+"cmds": [
+"r.Lumen.TranslucencyReflections.FrontLayer.Allow 1",
+"r.Lumen.TranslucencyReflections.FrontLayer.Enable 1"
+],
+"pos": [
+1.2,
+-16,
+1.68
+],
+"fwd": [
+-1,
+0.35,
+-0.02
+],
+"hfov": 78
+}
+]
+}

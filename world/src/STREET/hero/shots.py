@@ -1,0 +1,4 @@
+"""hero/views.py -> job for the Unreal picture server.   python hero/shots.py PRE [view ...]   writes hero/ue_PRE.json, pictures land in checks/STREET/hero/ue/PRE_view.png"""
+import sys, json, os; ROOT = "C:/Backyard"; sys.path.insert(0, ROOT + "/world"); import plan; H = ROOT + "/world/src/STREET/hero"; exec(open(H + "/views.py").read()); O = ROOT + "/checks/STREET/hero/ue"; os.makedirs(O, exist_ok=True)
+def cam(n, x, y, tx, ty, tz, hf=66., h=1.68, ev=-2.4): z = float(plan.z(x, y)) + h; d = (tx - x, ty - y, float(plan.z(tx, ty)) + tz - z); l = sum(q * q for q in d) ** .5; return dict(name=n, pos=[round(q, 3) for q in (x, y, z)], fwd=[round(q / l, 5) for q in d], up=[0, 0, 1], hfov=hf, ev=ev)
+P = sys.argv[1]; W = sys.argv[2:]; S = [cam(f"{P}_{k}", *v) for k, v in VIEWS.items() if not W or k in W]; json.dump(dict(out=O, settle=240, measure=20, shots=[dict(S[0], name="_warm")] + S), open(f"{H}/ue_{P}.json", "w"), indent=1); print(len(S), "views")

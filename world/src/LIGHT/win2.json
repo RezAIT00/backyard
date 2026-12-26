@@ -1,0 +1,3420 @@
+{
+"out": "C:/Backyard/checks/LIGHT/win2",
+"settle": 60,
+"measure": 1,
+"profile": false,
+"shots": [
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "w0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 400,
+"measure": 1
+},
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_w",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 60,
+"measure": 1
+},
+{
+"pos": [
+0.721,
+-4.35745,
+1.67122
+],
+"fwd": [
+0.04874564366854085,
+0.9950042693567268,
+-0.08712270763254502
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_30",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.71314,
+-4.33598,
+1.67008
+],
+"fwd": [
+0.05007844359307353,
+0.9949207038561829,
+-0.08732091688486042
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_31",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.70557,
+-4.31425,
+1.66836
+],
+"fwd": [
+0.05144615461421542,
+0.9948397703702706,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_32",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69825,
+-4.29221,
+1.66613
+],
+"fwd": [
+0.0528383351231301,
+0.99476114257,
+-0.08751216814960029
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_33",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69117,
+-4.26984,
+1.66347
+],
+"fwd": [
+0.054244534063680724,
+0.9946843824455717,
+-0.08752433857554023
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_34",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.68431,
+-4.24713,
+1.66048
+],
+"fwd": [
+0.0556577615064512,
+0.9946087534779688,
+-0.08749652043991273
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_35",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67764,
+-4.22407,
+1.6573
+],
+"fwd": [
+0.05706404528791767,
+0.9945333429656047,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_36",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67114,
+-4.20067,
+1.65406
+],
+"fwd": [
+0.058458113177191504,
+0.9944572650768614,
+-0.08739220182379918
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_37",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.66479,
+-4.17698,
+1.65088
+],
+"fwd": [
+0.059831207697340905,
+0.9943797224737716,
+-0.0873452581338138
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_38",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.65856,
+-4.15301,
+1.64792
+],
+"fwd": [
+0.06117627417597887,
+0.9942994047727811,
+-0.08732787153273906
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "base_39",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_w",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 60,
+"measure": 1
+},
+{
+"pos": [
+0.721,
+-4.35745,
+1.67122
+],
+"fwd": [
+0.04874564366854085,
+0.9950042693567268,
+-0.08712270763254502
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_30",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.71314,
+-4.33598,
+1.67008
+],
+"fwd": [
+0.05007844359307353,
+0.9949207038561829,
+-0.08732091688486042
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_31",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.70557,
+-4.31425,
+1.66836
+],
+"fwd": [
+0.05144615461421542,
+0.9948397703702706,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_32",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69825,
+-4.29221,
+1.66613
+],
+"fwd": [
+0.0528383351231301,
+0.99476114257,
+-0.08751216814960029
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_33",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69117,
+-4.26984,
+1.66347
+],
+"fwd": [
+0.054244534063680724,
+0.9946843824455717,
+-0.08752433857554023
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_34",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.68431,
+-4.24713,
+1.66048
+],
+"fwd": [
+0.0556577615064512,
+0.9946087534779688,
+-0.08749652043991273
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_35",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67764,
+-4.22407,
+1.6573
+],
+"fwd": [
+0.05706404528791767,
+0.9945333429656047,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_36",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67114,
+-4.20067,
+1.65406
+],
+"fwd": [
+0.058458113177191504,
+0.9944572650768614,
+-0.08739220182379918
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_37",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.66479,
+-4.17698,
+1.65088
+],
+"fwd": [
+0.059831207697340905,
+0.9943797224737716,
+-0.0873452581338138
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_38",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.65856,
+-4.15301,
+1.64792
+],
+"fwd": [
+0.06117627417597887,
+0.9942994047727811,
+-0.08732787153273906
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "nofol_39",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"ShowFlag.InstancedFoliage 0",
+"ShowFlag.InstancedStaticMeshes 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_w",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 60,
+"measure": 1
+},
+{
+"pos": [
+0.721,
+-4.35745,
+1.67122
+],
+"fwd": [
+0.04874564366854085,
+0.9950042693567268,
+-0.08712270763254502
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_30",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.71314,
+-4.33598,
+1.67008
+],
+"fwd": [
+0.05007844359307353,
+0.9949207038561829,
+-0.08732091688486042
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_31",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.70557,
+-4.31425,
+1.66836
+],
+"fwd": [
+0.05144615461421542,
+0.9948397703702706,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_32",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69825,
+-4.29221,
+1.66613
+],
+"fwd": [
+0.0528383351231301,
+0.99476114257,
+-0.08751216814960029
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_33",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69117,
+-4.26984,
+1.66347
+],
+"fwd": [
+0.054244534063680724,
+0.9946843824455717,
+-0.08752433857554023
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_34",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.68431,
+-4.24713,
+1.66048
+],
+"fwd": [
+0.0556577615064512,
+0.9946087534779688,
+-0.08749652043991273
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_35",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67764,
+-4.22407,
+1.6573
+],
+"fwd": [
+0.05706404528791767,
+0.9945333429656047,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_36",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67114,
+-4.20067,
+1.65406
+],
+"fwd": [
+0.058458113177191504,
+0.9944572650768614,
+-0.08739220182379918
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_37",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.66479,
+-4.17698,
+1.65088
+],
+"fwd": [
+0.059831207697340905,
+0.9943797224737716,
+-0.0873452581338138
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_38",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.65856,
+-4.15301,
+1.64792
+],
+"fwd": [
+0.06117627417597887,
+0.9942994047727811,
+-0.08732787153273906
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "dil_39",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_w",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 60,
+"measure": 1
+},
+{
+"pos": [
+0.721,
+-4.35745,
+1.67122
+],
+"fwd": [
+0.04874564366854085,
+0.9950042693567268,
+-0.08712270763254502
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_30",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.71314,
+-4.33598,
+1.67008
+],
+"fwd": [
+0.05007844359307353,
+0.9949207038561829,
+-0.08732091688486042
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_31",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.70557,
+-4.31425,
+1.66836
+],
+"fwd": [
+0.05144615461421542,
+0.9948397703702706,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_32",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69825,
+-4.29221,
+1.66613
+],
+"fwd": [
+0.0528383351231301,
+0.99476114257,
+-0.08751216814960029
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_33",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69117,
+-4.26984,
+1.66347
+],
+"fwd": [
+0.054244534063680724,
+0.9946843824455717,
+-0.08752433857554023
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_34",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.68431,
+-4.24713,
+1.66048
+],
+"fwd": [
+0.0556577615064512,
+0.9946087534779688,
+-0.08749652043991273
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_35",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67764,
+-4.22407,
+1.6573
+],
+"fwd": [
+0.05706404528791767,
+0.9945333429656047,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_36",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67114,
+-4.20067,
+1.65406
+],
+"fwd": [
+0.058458113177191504,
+0.9944572650768614,
+-0.08739220182379918
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_37",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.66479,
+-4.17698,
+1.65088
+],
+"fwd": [
+0.059831207697340905,
+0.9943797224737716,
+-0.0873452581338138
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_38",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.65856,
+-4.15301,
+1.64792
+],
+"fwd": [
+0.06117627417597887,
+0.9942994047727811,
+-0.08732787153273906
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "stride_39",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 1",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 1"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_w",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 60,
+"measure": 1
+},
+{
+"pos": [
+0.721,
+-4.35745,
+1.67122
+],
+"fwd": [
+0.04874564366854085,
+0.9950042693567268,
+-0.08712270763254502
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_30",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.71314,
+-4.33598,
+1.67008
+],
+"fwd": [
+0.05007844359307353,
+0.9949207038561829,
+-0.08732091688486042
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_31",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.70557,
+-4.31425,
+1.66836
+],
+"fwd": [
+0.05144615461421542,
+0.9948397703702706,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_32",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69825,
+-4.29221,
+1.66613
+],
+"fwd": [
+0.0528383351231301,
+0.99476114257,
+-0.08751216814960029
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_33",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69117,
+-4.26984,
+1.66347
+],
+"fwd": [
+0.054244534063680724,
+0.9946843824455717,
+-0.08752433857554023
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_34",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.68431,
+-4.24713,
+1.66048
+],
+"fwd": [
+0.0556577615064512,
+0.9946087534779688,
+-0.08749652043991273
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_35",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67764,
+-4.22407,
+1.6573
+],
+"fwd": [
+0.05706404528791767,
+0.9945333429656047,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_36",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67114,
+-4.20067,
+1.65406
+],
+"fwd": [
+0.058458113177191504,
+0.9944572650768614,
+-0.08739220182379918
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_37",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.66479,
+-4.17698,
+1.65088
+],
+"fwd": [
+0.059831207697340905,
+0.9943797224737716,
+-0.0873452581338138
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_38",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.65856,
+-4.15301,
+1.64792
+],
+"fwd": [
+0.06117627417597887,
+0.9942994047727811,
+-0.08732787153273906
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "coarse_39",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 0",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 0"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.73769,
+-4.39977,
+1.67173
+],
+"fwd": [
+0.04623860729440763,
+0.9951782251986067,
+-0.08650023864721407
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_w",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 60,
+"measure": 1
+},
+{
+"pos": [
+0.721,
+-4.35745,
+1.67122
+],
+"fwd": [
+0.04874564366854085,
+0.9950042693567268,
+-0.08712270763254502
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_30",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.71314,
+-4.33598,
+1.67008
+],
+"fwd": [
+0.05007844359307353,
+0.9949207038561829,
+-0.08732091688486042
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_31",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.70557,
+-4.31425,
+1.66836
+],
+"fwd": [
+0.05144615461421542,
+0.9948397703702706,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_32",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69825,
+-4.29221,
+1.66613
+],
+"fwd": [
+0.0528383351231301,
+0.99476114257,
+-0.08751216814960029
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_33",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.69117,
+-4.26984,
+1.66347
+],
+"fwd": [
+0.054244534063680724,
+0.9946843824455717,
+-0.08752433857554023
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_34",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.68431,
+-4.24713,
+1.66048
+],
+"fwd": [
+0.0556577615064512,
+0.9946087534779688,
+-0.08749652043991273
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_35",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67764,
+-4.22407,
+1.6573
+],
+"fwd": [
+0.05706404528791767,
+0.9945333429656047,
+-0.08744783853839541
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_36",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.67114,
+-4.20067,
+1.65406
+],
+"fwd": [
+0.058458113177191504,
+0.9944572650768614,
+-0.08739220182379918
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_37",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.66479,
+-4.17698,
+1.65088
+],
+"fwd": [
+0.059831207697340905,
+0.9943797224737716,
+-0.0873452581338138
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_38",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+0.65856,
+-4.15301,
+1.64792
+],
+"fwd": [
+0.06117627417597887,
+0.9942994047727811,
+-0.08732787153273906
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78.0,
+"ev": 0.6,
+"name": "first_39",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 12"
+],
+"settle": 1,
+"measure": 1
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad1_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad0_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad0l4_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad1_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad0_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad0l4_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad1_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad0_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad0l4_0",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad1_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad0_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad0l4_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad1_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad0_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad0l4_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad1_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad0_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad0l4_1",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad1_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad0_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-1.30966,
+7.4612,
+1.47431
+],
+"fwd": [
+0.4024815224,
+-0.9139017110000001,
+-0.05297599579999979
+],
+"up": [
+0.008865903999999952,
+-0.0539915849999999,
+0.998509927
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f1240_ad0l4_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad1_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad0_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+-0.02983,
+0.99414,
+1.52976
+],
+"fwd": [
+-0.1424275204,
+0.9897665560000001,
+-0.008100399799999991
+],
+"up": [
+-0.007610332000000011,
+0.007088479999999953,
+0.999940436
+],
+"hfov": 78.0,
+"ev": -2.2,
+"open": [
+"HOUSE_back"
+],
+"name": "f0471_ad0l4_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad1_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad0_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0"
+],
+"settle": 60,
+"measure": 60
+},
+{
+"pos": [
+1.0,
+2.2,
+1.6
+],
+"fwd": [
+0.0956087611255097,
+-0.8872493032447301,
+-0.45127335251240586
+],
+"up": [
+0.04834869363145755,
+-0.448675876899926,
+0.8923857693353328
+],
+"hfov": 30,
+"ev": -2.4,
+"open": [],
+"name": "tap_ad0l4_2",
+"cmds": [
+"ShowFlag.InstancedFoliage 1",
+"ShowFlag.InstancedStaticMeshes 1",
+"r.Shadow.Virtual.PageDilationBorderSizeDirectional 0.05",
+"r.Shadow.Virtual.PageMarkingPixelStrideX 2",
+"r.Shadow.Virtual.PageMarkingPixelStrideY 2",
+"r.Shadow.Virtual.Clipmap.FirstCoarseLevel 15",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamic 16",
+"r.Shadow.Virtual.CoarsePagePixelThresholdStatic 1",
+"r.Shadow.Virtual.CoarsePagePixelThresholdDynamicNanite 4",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 1",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 8",
+"r.Shadow.Virtual.SMRT.AdaptiveRayCount 0",
+"r.Shadow.Virtual.SMRT.RayLengthScaleDirectional 4"
+],
+"settle": 60,
+"measure": 60
+}
+]
+}

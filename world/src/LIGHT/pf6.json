@@ -1,0 +1,261 @@
+{
+"out": "C:/Backyard/checks/LIGHT/pf6",
+"settle": 100,
+"measure": 60,
+"profile": true,
+"shots": [
+{
+"name": "ra_ship",
+"pos": [
+122.2,
+-294.6,
+-3.48
+],
+"fwd": [
+0.05,
+-1,
+-0.08
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 100
+},
+{
+"name": "ra_l2",
+"pos": [
+122.2,
+-294.6,
+-3.48
+],
+"fwd": [
+0.05,
+-1,
+-0.08
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 100
+},
+{
+"name": "ra_shipb",
+"pos": [
+122.2,
+-294.6,
+-3.48
+],
+"fwd": [
+0.05,
+-1,
+-0.08
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 100
+},
+{
+"name": "rb_ship",
+"pos": [
+118.6,
+-298.6,
+-3.48
+],
+"fwd": [
+0.95,
+-0.1,
+-0.08
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 100
+},
+{
+"name": "rb_l2",
+"pos": [
+118.6,
+-298.6,
+-3.48
+],
+"fwd": [
+0.95,
+-0.1,
+-0.08
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 2"
+],
+"settle": 100
+},
+{
+"name": "rb_shipb",
+"pos": [
+118.6,
+-298.6,
+-3.48
+],
+"fwd": [
+0.95,
+-0.1,
+-0.08
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 90,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+],
+"settle": 100
+},
+{
+"name": "aisle_ship",
+"pos": [
+118.3687,
+-294.4773,
+-3.487
+],
+"fwd": [
+0.1094,
+-0.9842,
+-0.1392
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+},
+{
+"name": "shelf_ship",
+"pos": [
+118.4692,
+-296.3779,
+-3.567
+],
+"fwd": [
+-0.9884,
+-0.1098,
+-0.1045
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 60,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+},
+{
+"name": "counter_ship",
+"pos": [
+116.498,
+-293.5784,
+-3.487
+],
+"fwd": [
+-0.7879,
+-0.5796,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+},
+{
+"name": "veg_ship",
+"pos": [
+123.4552,
+-292.8054,
+-3.487
+],
+"fwd": [
+0.3078,
+-0.9285,
+-0.2079
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+},
+{
+"name": "door_ship",
+"pos": [
+118.181,
+-292.7877,
+-3.487
+],
+"fwd": [
+0.1098,
+-0.9884,
+-0.1045
+],
+"up": [
+0,
+0,
+1
+],
+"hfov": 78,
+"settle": 200,
+"cmds": [
+"r.Shadow.Virtual.SMRT.RayCountLocal 4"
+]
+}
+]
+}

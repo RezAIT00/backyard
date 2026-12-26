@@ -1,0 +1,5 @@
+"""numbers of my materials, one place for Unreal (ue_flora.py) and Cycles (cyc.py)"""
+BARK = dict(maple=("tree_bark_03", (.80, .80, .82)), oak=("bark_willow_02", (.62, .60, .58)), linden=("bark_brown_02", (.8, .82, .85)), birch=(None, (1, 1, 1)), alder=("trident_maple_bark", (.7, .7, .72)), willow=("bark_willow", (.85, .85, .85)), cherry=("sakura_bark", (.75, .7, .7)), pine=("pine_bark", (.85, .85, .85)), platan=("bark_platanus", (.8, .8, .8)))
+RO = dict(maple=.55, oak=.42, linden=.5, birch=.5, willow=.45, alder=.42, cherry=.42, hazel=.62, laurel=.37, box=.4, ivy=.38, ivyy=.45, hosta=.45, msdan=.72, mscurb=.76, msros=.76, msdock=.71, mslet=.74, mscvar=.78, msclo=.80, msdl1=.60, msdl2=.57, msdl3=.60)      # ms*: measured, from the scans
+SSS = dict(leaf=(1.75, 1.80, .95), vc=(1.3, 1.3, .8), blade=(1.7, 1.75, .6))
+VC = dict(stone=dict(rough=.86, spec=.35, vary=.03, sss=(0., 0., 0.)), stem=dict(rough=.7, vary=.04), petal=dict(rough=.62, vary=.03, sss=(.95, .90, .92)), needle=dict(rough=.5, sss=(1.3, 1.4, .6)), blade=dict(rough=.58, spec=.28, vary=0., sss=SSS["blade"]))

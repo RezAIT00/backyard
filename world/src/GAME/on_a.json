@@ -1,0 +1,46 @@
+{
+"out": "C:/Backyard/checks/GAME/two/a",
+"cues": [
+{
+"t": 1,
+"key": "Enter"
+},
+{
+"t": 3.5,
+"place": [
+14.6,
+-17.65,
+-0.27,
+0
+]
+},
+{
+"t": 3.6,
+"look": [
+0,
+-3
+]
+},
+{
+"t": 6,
+"shot": "1_before.png",
+"say": "before"
+},
+{
+"t": 6.1,
+"key": "W",
+"hold": 6
+},
+{
+"t": 10.5,
+"shot": "2_prompt.png",
+"say": "prompt"
+},
+{
+"t": 11,
+"key": "E",
+"say": "E"
+}
+],
+"after": "C:/Backyard/world/src/GAME/on_b.json"
+}

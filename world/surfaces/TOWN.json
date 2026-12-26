@@ -1,0 +1,18 @@
+{
+ "map": {
+  "TOWN_matte": "concrete",
+  "TOWN_checker": "tile",
+  "TOWN_wtile": "tile",
+  "TOWN_tar": "asphalt",
+  "TOWN_planks": "planks",
+  "TOWN_plaster": "concrete",
+  "TOWN_ply": "wood",
+  "TOWN_linen": "rug",
+  "TOWN_cloth": "rug",
+  "TOWN_common": "stone",
+  "TOWN_window": "wood",
+  "TOWN_metal": "metal",
+  "TOWN_iron": "metal",
+  "TOWN_galv": "metal"
+ }
+}
