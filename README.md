@@ -1,6 +1,6 @@
 # BACKYARD
 
-**[Download for Windows](https://github.com/RezAIT00/backyard/releases/tag/v1.0.0)** (you need all ZIP files) · [Film with sound](https://github.com/RezAIT00/backyard/releases/download/v1.0.0/Backyard_Film.mp4)
+**[Download for Windows](https://github.com/RezAIT00/backyard/releases/download/v1.0.0/Backyard-Setup.exe)** · [Film with sound](https://github.com/RezAIT00/backyard/releases/download/v1.0.0/Backyard_Film.mp4)
 
 ![The back garden: a maple tree, the lawn in spots of sun and the blue house behind it](docs/pictures/home_garden.jpg)
 
@@ -18,15 +18,21 @@ There are no tasks and no enemies. You walk, run, open doors, sit down, pick thi
 
 ## Install
 
-1. Open the [release](https://github.com/RezAIT00/backyard/releases/tag/v1.0.0) and download **all** `Backyard-Windows` ZIP files (about 12.8 GB together). GitHub does not take files over 2 GB, so the game is cut into seven.
-2. Make a folder, for example `C:\Games\Backyard`.
-3. Extract every ZIP into that **same folder**.
-4. Double-click `Backyard.exe`.
+1. Download **[Backyard-Setup.exe](https://github.com/RezAIT00/backyard/releases/download/v1.0.0/Backyard-Setup.exe)** (4 MB) and open it.
+2. Choose a folder and click **Install**. Setup downloads the game (13 GB), checks it and puts it in the Start menu.
 
-- **"Windows protected your PC"** appears because the game is not signed. Click **More info**, then **Run anyway**.
-- **The game does not start or a place stays empty:** one of the ZIPs is missing or went into another folder. `Backyard\Content\Paks` must hold `Backyard-Windows.ucas` and `Backyard-Windows_s1.ucas` to `_s6.ucas`.
+You can stop at any time. The next time you open Setup, it goes on where it stopped. You need 15.4 GB of free space while it installs and 13 GB afterwards. To remove the game, use **Installed apps** in the Windows settings.
+
+- **"Windows protected your PC"** appears because Setup is not signed. Click **More info**, then **Run anyway**.
 - **`VCRUNTIME140.dll` or `MSVCP140.dll` is missing:** install the [Visual C++ runtime from Microsoft](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 - **The first start** takes longer, because the picture is prepared for your graphics card.
+
+<details>
+<summary>Install by hand instead</summary>
+
+Download all seven `Backyard-Windows` ZIP files from the [release](https://github.com/RezAIT00/backyard/releases/tag/v1.0.0) and extract every one into the **same folder**. Then open `Backyard.exe`. The checksums are in `SHA256.txt`.
+
+</details>
 
 **You need a strong PC:** 64-bit Windows, DirectX 12 and a graphics card with about **15 GB of free memory**. The game has only been run on one PC so far (Windows 11, GeForce RTX 5090, 64 GB of memory). There it runs at about 72 to 77 pictures a second in 2560 × 1440 at the best quality. If it is too slow, open Settings and lower **Picture quality**, or set **Sharpness** to Automatic or 67 %.
 
@@ -62,6 +68,7 @@ This repository holds what was written for the game:
 - [world/src](world/src): Python scripts that build the houses, plants, streets, shops, light and sounds, one folder per area
 - [world](world): the map ([plan.py](world/plan.py)) and the data for doors, lamps, sounds and things you can use, as JSON
 - [unreal/tools](unreal/tools): scripts that bring everything into Unreal, pack the game and test it
+- [setup](setup): the script of the installer, for [Inno Setup](https://jrsoftware.org/isinfo.php)
 - [unreal/Backyard/Config](unreal/Backyard/Config) and [Backyard.uproject](unreal/Backyard/Backyard.uproject): the settings for Unreal Engine 5.8
 
 The scripts also cover a creek, a mill road and the rest of a one-mile loop through the town. Those parts are not finished and not in the game.

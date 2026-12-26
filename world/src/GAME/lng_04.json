@@ -19,34 +19,18 @@
 },
 {
 "t": 4.0,
-"key": "Down",
-"say": "Down"
+"key": "Up",
+"say": "Up"
 },
 {
 "t": 4.4,
-"key": "Enter",
-"say": "Enter"
+"shot": "99_quit.png",
+"say": "99_quit"
 },
 {
-"t": 5.2,
-"key": "Up",
-"say": "Up"
-},
-{
-"t": 5.6,
-"key": "Up",
-"say": "Up"
-},
-{
-"t": 6.0,
-"shot": "04_go.png",
-"say": "04_go"
-},
-{
-"t": 6.6,
+"t": 5.0,
 "key": "Enter",
 "say": "Enter"
 }
-],
-"after": "C:/Backyard/world/src/GAME/lng_05.json"
+]
 }
